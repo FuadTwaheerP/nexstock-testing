@@ -1,0 +1,71 @@
+[
+  {
+    "source": "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\stage-d-retest-2026-12-01\\run-7\\artifacts\\documents.ui-B01-SD-DOC-00-10c03-nce-preview-and-preset-PDFs-chromium-stage-d\\canvas-invoice.pdf",
+    "pages": [
+      "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\output\\stage-d-retest-2026-12-01\\native-run7-preview-2\\01-canvas-invoice-1.png"
+    ]
+  },
+  {
+    "source": "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\stage-d-retest-2026-12-01\\run-7\\artifacts\\documents.ui-B01-SD-DOC-00-10c03-nce-preview-and-preset-PDFs-chromium-stage-d\\canvas-quotation.pdf",
+    "pages": [
+      "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\output\\stage-d-retest-2026-12-01\\native-run7-preview-2\\02-canvas-quotation-1.png"
+    ]
+  },
+  {
+    "source": "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\stage-d-retest-2026-12-01\\run-7\\artifacts\\documents.ui-B01-SD-DOC-00-10c03-nce-preview-and-preset-PDFs-chromium-stage-d\\classic-invoice.pdf",
+    "pages": [
+      "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\output\\stage-d-retest-2026-12-01\\native-run7-preview-2\\03-classic-invoice-1.png"
+    ]
+  },
+  {
+    "source": "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\stage-d-retest-2026-12-01\\run-7\\artifacts\\documents.ui-B01-SD-DOC-00-10c03-nce-preview-and-preset-PDFs-chromium-stage-d\\classic-quotation.pdf",
+    "pages": [
+      "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\output\\stage-d-retest-2026-12-01\\native-run7-preview-2\\04-classic-quotation-1.png"
+    ]
+  },
+  {
+    "source": "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\stage-d-retest-2026-12-01\\run-7\\artifacts\\documents.ui-B01-SD-DOC-00-10c03-nce-preview-and-preset-PDFs-chromium-stage-d\\modern-invoice.pdf",
+    "pages": [
+      "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\output\\stage-d-retest-2026-12-01\\native-run7-preview-2\\05-modern-invoice-1.png"
+    ]
+  },
+  {
+    "source": "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\stage-d-retest-2026-12-01\\run-7\\artifacts\\documents.ui-B01-SD-DOC-00-10c03-nce-preview-and-preset-PDFs-chromium-stage-d\\modern-quotation.pdf",
+    "pages": [
+      "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\output\\stage-d-retest-2026-12-01\\native-run7-preview-2\\06-modern-quotation-1.png"
+    ]
+  },
+  {
+    "source": "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\stage-d-retest-2026-12-01\\run-7\\artifacts\\documents.ui-B02-SD-DOC-00-b42ac-n-preset-and-canvas-layouts-chromium-stage-d\\modern-credit-note-browser-print.pdf",
+    "pages": [
+      "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\output\\stage-d-retest-2026-12-01\\native-run7-preview-2\\07-modern-credit-note-browser-print-1.png"
+    ]
+  },
+  {
+    "source": "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\stage-d-retest-2026-12-01\\run-7\\artifacts\\operations.ui-O05-SD-REG-0-cb361-s-after-movement-and-refund-chromium-stage-d\\x-report-a4.pdf",
+    "pages": [
+      "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\output\\stage-d-retest-2026-12-01\\native-run7-preview-2\\08-x-report-a4-1.png"
+    ]
+  },
+  {
+    "source": "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\stage-d-retest-2026-12-01\\run-7\\artifacts\\operations.ui-O05-SD-REG-0-cb361-s-after-movement-and-refund-chromium-stage-d\\x-report-roll.pdf",
+    "pages": [
+      "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\output\\stage-d-retest-2026-12-01\\native-run7-preview-2\\09-x-report-roll-1.png",
+      "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\output\\stage-d-retest-2026-12-01\\native-run7-preview-2\\09-x-report-roll-2.png"
+    ]
+  },
+  {
+    "source": "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\stage-d-retest-2026-12-01\\run-7\\artifacts\\operations.ui-O05-SD-REG-0-cb361-s-after-movement-and-refund-chromium-stage-d\\z-report-a4.pdf",
+    "pages": [
+      "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\output\\stage-d-retest-2026-12-01\\native-run7-preview-2\\10-z-report-a4-1.png",
+      "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\output\\stage-d-retest-2026-12-01\\native-run7-preview-2\\10-z-report-a4-2.png"
+    ]
+  },
+  {
+    "source": "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\stage-d-retest-2026-12-01\\run-7\\artifacts\\operations.ui-O05-SD-REG-0-cb361-s-after-movement-and-refund-chromium-stage-d\\z-report-roll.pdf",
+    "pages": [
+      "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\output\\stage-d-retest-2026-12-01\\native-run7-preview-2\\11-z-report-roll-1.png",
+      "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\output\\stage-d-retest-2026-12-01\\native-run7-preview-2\\11-z-report-roll-2.png"
+    ]
+  }
+]

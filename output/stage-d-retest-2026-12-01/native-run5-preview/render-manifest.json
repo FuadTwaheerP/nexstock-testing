@@ -1,0 +1,52 @@
+[
+  {
+    "source": "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\stage-d-retest-2026-12-01\\run-5\\artifacts\\reporting.ui-R03-categoryV-17c8a-standard-report-PDF-and-CSV-chromium-stage-d\\categoryValuation.pdf",
+    "pages": [
+      "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\output\\stage-d-retest-2026-12-01\\native-run5-preview\\01-categoryValuation-1.png"
+    ]
+  },
+  {
+    "source": "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\stage-d-retest-2026-12-01\\run-5\\artifacts\\reporting.ui-R03-lowStockS-c5153-standard-report-PDF-and-CSV-chromium-stage-d\\lowStockSummary.pdf",
+    "pages": [
+      "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\output\\stage-d-retest-2026-12-01\\native-run5-preview\\02-lowStockSummary-1.png",
+      "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\output\\stage-d-retest-2026-12-01\\native-run5-preview\\02-lowStockSummary-2.png",
+      "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\output\\stage-d-retest-2026-12-01\\native-run5-preview\\02-lowStockSummary-3.png",
+      "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\output\\stage-d-retest-2026-12-01\\native-run5-preview\\02-lowStockSummary-4.png",
+      "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\output\\stage-d-retest-2026-12-01\\native-run5-preview\\02-lowStockSummary-5.png",
+      "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\output\\stage-d-retest-2026-12-01\\native-run5-preview\\02-lowStockSummary-6.png",
+      "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\output\\stage-d-retest-2026-12-01\\native-run5-preview\\02-lowStockSummary-7.png",
+      "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\output\\stage-d-retest-2026-12-01\\native-run5-preview\\02-lowStockSummary-8.png",
+      "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\output\\stage-d-retest-2026-12-01\\native-run5-preview\\02-lowStockSummary-9.png"
+    ]
+  },
+  {
+    "source": "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\stage-d-retest-2026-12-01\\run-5\\artifacts\\reporting.ui-R03-salesByPr-fbc9d-standard-report-PDF-and-CSV-chromium-stage-d\\salesByProduct.pdf",
+    "pages": [
+      "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\output\\stage-d-retest-2026-12-01\\native-run5-preview\\03-salesByProduct-1.png"
+    ]
+  },
+  {
+    "source": "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\stage-d-retest-2026-12-01\\run-5\\artifacts\\reporting.ui-R03-salesSumm-51667-standard-report-PDF-and-CSV-chromium-stage-d\\salesSummary.pdf",
+    "pages": [
+      "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\output\\stage-d-retest-2026-12-01\\native-run5-preview\\04-salesSummary-1.png"
+    ]
+  },
+  {
+    "source": "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\stage-d-retest-2026-12-01\\run-5\\artifacts\\reporting.ui-R03-stockMove-13276-standard-report-PDF-and-CSV-chromium-stage-d\\stockMovement.pdf",
+    "pages": [
+      "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\output\\stage-d-retest-2026-12-01\\native-run5-preview\\05-stockMovement-1.png"
+    ]
+  },
+  {
+    "source": "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\stage-d-retest-2026-12-01\\run-5\\artifacts\\reporting.ui-R03-storeComp-4bb07-standard-report-PDF-and-CSV-chromium-stage-d\\storeComparison.pdf",
+    "pages": [
+      "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\output\\stage-d-retest-2026-12-01\\native-run5-preview\\06-storeComparison-1.png"
+    ]
+  },
+  {
+    "source": "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\stage-d-retest-2026-12-01\\run-5\\artifacts\\reporting.ui-R03-vatReturn-1362b-standard-report-PDF-and-CSV-chromium-stage-d\\vatReturn.pdf",
+    "pages": [
+      "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\output\\stage-d-retest-2026-12-01\\native-run5-preview\\07-vatReturn-1.png"
+    ]
+  }
+]

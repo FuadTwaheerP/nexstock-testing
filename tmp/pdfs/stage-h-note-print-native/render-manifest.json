@@ -1,0 +1,14 @@
+[
+  {
+    "source": "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\stage-h-2026-12-04\\run-2\\artifacts\\release.ui-H12-credit-debi-4c9c3-g-and-letterhead-regression-chromium-stage-h\\credit-note-secondary-release-print.pdf",
+    "pages": [
+      "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\tmp\\pdfs\\stage-h-note-print-native\\01-credit-note-secondary-release-print-1.png"
+    ]
+  },
+  {
+    "source": "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\stage-h-2026-12-04\\run-2\\artifacts\\release.ui-H12-credit-debi-4c9c3-g-and-letterhead-regression-chromium-stage-h\\debit-note-secondary-release-print.pdf",
+    "pages": [
+      "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\tmp\\pdfs\\stage-h-note-print-native\\02-debit-note-secondary-release-print-1.png"
+    ]
+  }
+]

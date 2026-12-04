@@ -1,0 +1,45 @@
+{
+  "status": "Complete: live retest, recovery audit and artifact validation finished",
+  "started": "2026-11-25T15:36:11.468Z",
+  "source": "docs/retest-2026-11-24/REMAINING-BUGS.md",
+  "originalTickets": 28,
+  "root": "blob-report/archive/retest-2026-11-25",
+  "physicalChecks": "Skipped at user request",
+  "delivery": "Blocked without controlled destinations",
+  "scope": "28 previously confirmed bugs plus related regression; keep platform backup observation separate",
+  "updatedAt": "2026-11-25T22:40:33.107629+00:00",
+  "activeSession": null,
+  "collection": {
+    "targetedModules": 19,
+    "totalCases": 67,
+    "functionalCases": 23,
+    "supportChecks": 44,
+    "note": "NOV25 target cases plus their setup/cleanup/recovery checks; historical cases excluded."
+  },
+  "next": [],
+  "completedAtUTC": "2026-11-25T22:40:33.107629+00:00",
+  "results": {
+    "originalTickets": 28,
+    "PASS": 18,
+    "PARTIAL": 9,
+    "FAIL": 1,
+    "newConfirmedTickets": 1,
+    "uniqueOpenTickets": 3,
+    "coverageOnlyPartialTickets": 7,
+    "unresolvedAutomationErrors": 0,
+    "localGuardChecksPassed": 69,
+    "deliveryVerified": true
+  },
+  "followUp": [
+    "Developer fixes: P3-EXP-003 disposal HTTP 500; RET-CANVAS-001 omitted customer fields; P3-HELP-001 unpublished video content.",
+    "Unverified components require controlled delivery destinations, scheduler/CI evidence, a restricted user/authorized second tenant and other scope-specific controls documented in the reports. Physical checks remain skipped at the user request."
+  ],
+  "artifacts": [
+    "docs/retest-2026-11-25/REMAINING-BUGS.md",
+    "docs/retest-2026-11-25/RETEST-STATUS.md",
+    "docs/retest-2026-11-25/SUMMARY.md",
+    "docs/retest-2026-11-25/OBSERVATIONS.md",
+    "output/retest-2026-11-25/NexStock-Production-Fix-Retest-Summary-2026-11-26.pdf",
+    "output/retest-2026-11-25/NexStock-Production-Fix-Retest-2026-11-26.zip"
+  ]
+}

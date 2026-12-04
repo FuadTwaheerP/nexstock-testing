@@ -1,0 +1,3745 @@
+{
+  "date": "29 November 2026",
+  "scope": "Stage A only; offline collection and repository checks",
+  "liveTestsExecuted": 0,
+  "browsersStarted": 0,
+  "applicationRequestsMade": 0,
+  "liveJournalUnchanged": true,
+  "environmentInventory": {
+    "target": "https://nexstock.stylotech.mu/app",
+    "targetEnvironment": "production",
+    "qaCompany": "Nexstock QA Company",
+    "qaCredentialsConfigured": true,
+    "allowlistedTarget": true,
+    "disposableAccountOptIn": true,
+    "productionModuleOptIn": true,
+    "onboardingCredentialsConfigured": false,
+    "isolatedSecurityHandoffConfigured": false,
+    "pinProvisionedFlag": false,
+    "backendAuditFileAvailable": false,
+    "credentialsValidatedLive": false
+  },
+  "localChecks": {
+    "exit": 0,
+    "tests": 79,
+    "pass": 79,
+    "fail": 0,
+    "skipped": 0,
+    "cancelled": 0,
+    "command": "node --test checks/document-colour.test.mjs checks/help-safety.test.mjs checks/phase2-assessment.test.mjs checks/release-finding-classification.test.mjs checks/safety.test.mjs checks/security-safety.test.mjs checks/settings-baseline.test.mjs checks/settings-safety.test.mjs"
+  },
+  "collection": [
+    {
+      "id": "chromium-onboarding",
+      "config": "playwright.config.ts",
+      "project": "chromium-onboarding",
+      "phase": 1,
+      "outcome": "COLLECTION PASS",
+      "exit": 0,
+      "totalCollected": 1,
+      "foreignPhaseCases": 0,
+      "errors": [],
+      "cases": [
+        {
+          "file": "phase1/auth/onboarding-process.ui.spec.ts",
+          "title": "Onboarding process @phase1 @auth @write",
+          "project": "chromium-onboarding"
+        }
+      ]
+    },
+    {
+      "id": "chromium-products",
+      "config": "playwright.config.ts",
+      "project": "chromium-products",
+      "phase": 1,
+      "outcome": "COLLECTION PASS",
+      "exit": 0,
+      "totalCollected": 21,
+      "foreignPhaseCases": 0,
+      "errors": [],
+      "cases": [
+        {
+          "file": "phase1/products/add-product.ui.spec.ts",
+          "title": "creates a standard inventory product with catalog, pricing and barcode data @phase1 @products",
+          "project": "chromium-products"
+        },
+        {
+          "file": "phase1/products/add-product.ui.spec.ts",
+          "title": "supports a separate wholesale price @phase1 @products",
+          "project": "chromium-products"
+        },
+        {
+          "file": "phase1/products/add-product.ui.spec.ts",
+          "title": "creates a service or labour item without inventory tracking @phase1 @products",
+          "project": "chromium-products"
+        },
+        {
+          "file": "phase1/products/archive-product.ui.spec.ts",
+          "title": "archives a product and removes it from the active product list @phase1 @products",
+          "project": "chromium-products"
+        },
+        {
+          "file": "phase1/products/archive-product.ui.spec.ts",
+          "title": "preserves an archived product as a recoverable historical record @phase1 @products",
+          "project": "chromium-products"
+        },
+        {
+          "file": "phase1/products/barcode-management.ui.spec.ts",
+          "title": "accepts manual barcode entry and finds the product by exact barcode @phase1 @products",
+          "project": "chromium-products"
+        },
+        {
+          "file": "phase1/products/barcode-management.ui.spec.ts",
+          "title": "scanner mode accepts keyboard-wedge barcode input @phase1 @products",
+          "project": "chromium-products"
+        },
+        {
+          "file": "phase1/products/categories-organization.ui.spec.ts",
+          "title": "creates a category and exposes it in the product form @phase1 @products",
+          "project": "chromium-products"
+        },
+        {
+          "file": "phase1/products/categories-organization.ui.spec.ts",
+          "title": "supports multi-level parent and child category hierarchy @phase1 @products",
+          "project": "chromium-products"
+        },
+        {
+          "file": "phase1/products/categories-organization.ui.spec.ts",
+          "title": "supports product tag grouping @phase1 @products",
+          "project": "chromium-products"
+        },
+        {
+          "file": "phase1/products/edit-product.ui.spec.ts",
+          "title": "updates product information, selling price and barcode @phase1 @products",
+          "project": "chromium-products"
+        },
+        {
+          "file": "phase1/products/edit-product.ui.spec.ts",
+          "title": "updates per-product VAT classification @phase1 @products",
+          "project": "chromium-products"
+        },
+        {
+          "file": "phase1/products/media-photography.ui.spec.ts",
+          "title": "uploads a product image and displays it in the product list @phase1 @products",
+          "project": "chromium-products"
+        },
+        {
+          "file": "phase1/products/pricing-taxes.ui.spec.ts",
+          "title": "persists product cost and standard selling price @phase1 @products",
+          "project": "chromium-products"
+        },
+        {
+          "file": "phase1/products/pricing-taxes.ui.spec.ts",
+          "title": "supports company-rate Standard VAT, Zero-Rated and Exempt classifications per product @phase1 @products",
+          "project": "chromium-products"
+        },
+        {
+          "file": "phase1/products/pricing-taxes.ui.spec.ts",
+          "title": "supports tax-inclusive and tax-exclusive product pricing @phase1 @products",
+          "project": "chromium-products"
+        },
+        {
+          "file": "phase1/products/product-full-flow.ui.spec.ts",
+          "title": "creates, enriches, finds, edits and archives a catalog product @phase1 @products @full-flow",
+          "project": "chromium-products"
+        },
+        {
+          "file": "phase1/products/release-persistence.ui.spec.ts",
+          "title": "release product description and barcode can be cleared after reload",
+          "project": "chromium-products"
+        },
+        {
+          "file": "phase1/products/release-persistence.ui.spec.ts",
+          "title": "release product inclusive VAT override survives save and full navigation",
+          "project": "chromium-products"
+        },
+        {
+          "file": "phase1/products/units-of-measure.ui.spec.ts",
+          "title": "adds pieces, boxes, kg, meters and liters and exposes them to products @phase1 @products",
+          "project": "chromium-products"
+        },
+        {
+          "file": "phase1/products/variants-attributes.ui.spec.ts",
+          "title": "creates Size, Color and Material combinations with independent SKUs and prices @phase1 @products",
+          "project": "chromium-products"
+        }
+      ]
+    },
+    {
+      "id": "chromium-stores",
+      "config": "playwright.config.ts",
+      "project": "chromium-stores",
+      "phase": 1,
+      "outcome": "COLLECTION PASS",
+      "exit": 0,
+      "totalCollected": 10,
+      "foreignPhaseCases": 0,
+      "errors": [],
+      "cases": [
+        {
+          "file": "phase1/stores/stores-auth.setup.ts",
+          "title": "authenticate Stores suite once",
+          "project": "stores-setup"
+        },
+        {
+          "file": "phase1/stores/add-branch.ui.spec.ts",
+          "title": "creates a branch with code, type, address and contact details @phase1 @stores",
+          "project": "chromium-stores"
+        },
+        {
+          "file": "phase1/stores/add-branch.ui.spec.ts",
+          "title": "captures branch tax registration details @phase1 @stores",
+          "project": "chromium-stores"
+        },
+        {
+          "file": "phase1/stores/add-branch.ui.spec.ts",
+          "title": "offers retail store, warehouse and workshop branch types @phase1 @stores",
+          "project": "chromium-stores"
+        },
+        {
+          "file": "phase1/stores/edit-branch-settings.ui.spec.ts",
+          "title": "updates branch contact information and address @phase1 @stores",
+          "project": "chromium-stores"
+        },
+        {
+          "file": "phase1/stores/edit-branch-settings.ui.spec.ts",
+          "title": "updates branch receipt header details @phase1 @stores",
+          "project": "chromium-stores"
+        },
+        {
+          "file": "phase1/stores/edit-branch-settings.ui.spec.ts",
+          "title": "assigns registers to a branch @phase1 @stores",
+          "project": "chromium-stores"
+        },
+        {
+          "file": "phase1/stores/independent-stock-levels.ui.spec.ts",
+          "title": "shows separate stock columns and branch-specific inventory views @phase1 @stores",
+          "project": "chromium-stores"
+        },
+        {
+          "file": "phase1/stores/independent-stock-levels.ui.spec.ts",
+          "title": "adjusting stock in one branch leaves the other branch unchanged @phase1 @stores",
+          "project": "chromium-stores"
+        },
+        {
+          "file": "phase1/stores/stores-full-flow.ui.spec.ts",
+          "title": "creates, edits and inspects branch inventory @phase1 @stores @full-flow",
+          "project": "chromium-stores"
+        }
+      ]
+    },
+    {
+      "id": "chromium-adjustments",
+      "config": "playwright.config.ts",
+      "project": "chromium-adjustments",
+      "phase": 1,
+      "outcome": "COLLECTION PASS",
+      "exit": 0,
+      "totalCollected": 14,
+      "foreignPhaseCases": 0,
+      "errors": [],
+      "cases": [
+        {
+          "file": "phase1/stock-adjustments/adjustments-auth.setup.ts",
+          "title": "authenticate Stock Adjustments suite once",
+          "project": "adjustments-setup"
+        },
+        {
+          "file": "phase1/stock-adjustments/create-adjustment.ui.spec.ts",
+          "title": "applies positive and negative quantities and persists exact balances @phase1 @stock-adjustments",
+          "project": "chromium-adjustments"
+        },
+        {
+          "file": "phase1/stock-adjustments/create-adjustment.ui.spec.ts",
+          "title": "rejects removal greater than available branch stock @phase1 @stock-adjustments",
+          "project": "chromium-adjustments"
+        },
+        {
+          "file": "phase1/stock-adjustments/create-adjustment.ui.spec.ts",
+          "title": "rejects a zero quantity without creating history @phase1 @stock-adjustments",
+          "project": "chromium-adjustments"
+        },
+        {
+          "file": "phase1/stock-adjustments/history-audit-trail.ui.spec.ts",
+          "title": "persists one completed history record with the correct user and timestamp @phase1 @stock-adjustments",
+          "project": "chromium-adjustments"
+        },
+        {
+          "file": "phase1/stock-adjustments/history-audit-trail.ui.spec.ts",
+          "title": "exposes product, signed quantity and before/after balances for an adjustment @phase1 @stock-adjustments",
+          "project": "chromium-adjustments"
+        },
+        {
+          "file": "phase1/stock-adjustments/inventory-valuation.ui.spec.ts",
+          "title": "updates stock-on-hand value at cost after positive and negative adjustments @phase1 @stock-adjustments",
+          "project": "chromium-adjustments"
+        },
+        {
+          "file": "phase1/stock-adjustments/reason-code-tracking.ui.spec.ts",
+          "title": "retains damaged stock as the adjustment reason @phase1 @stock-adjustments",
+          "project": "chromium-adjustments"
+        },
+        {
+          "file": "phase1/stock-adjustments/reason-code-tracking.ui.spec.ts",
+          "title": "retains shrinkage as the adjustment reason @phase1 @stock-adjustments",
+          "project": "chromium-adjustments"
+        },
+        {
+          "file": "phase1/stock-adjustments/reason-code-tracking.ui.spec.ts",
+          "title": "retains theft as the adjustment reason @phase1 @stock-adjustments",
+          "project": "chromium-adjustments"
+        },
+        {
+          "file": "phase1/stock-adjustments/reason-code-tracking.ui.spec.ts",
+          "title": "retains expired lot as the adjustment reason @phase1 @stock-adjustments",
+          "project": "chromium-adjustments"
+        },
+        {
+          "file": "phase1/stock-adjustments/reason-code-tracking.ui.spec.ts",
+          "title": "retains opening balance correction as the adjustment reason @phase1 @stock-adjustments",
+          "project": "chromium-adjustments"
+        },
+        {
+          "file": "phase1/stock-adjustments/reason-code-tracking.ui.spec.ts",
+          "title": "retains justification notes for later inspection @phase1 @stock-adjustments",
+          "project": "chromium-adjustments"
+        },
+        {
+          "file": "phase1/stock-adjustments/stock-adjustments-full-flow.ui.spec.ts",
+          "title": "adds opening stock, records a loss, checks valuation and verifies audit evidence @phase1 @stock-adjustments @full-flow",
+          "project": "chromium-adjustments"
+        }
+      ]
+    },
+    {
+      "id": "chromium-pos",
+      "config": "playwright.config.ts",
+      "project": "chromium-pos",
+      "phase": 1,
+      "outcome": "COLLECTION PASS",
+      "exit": 0,
+      "totalCollected": 34,
+      "foreignPhaseCases": 0,
+      "errors": [],
+      "cases": [
+        {
+          "file": "phase1/pos/pos-auth.setup.ts",
+          "title": "authenticate and prepare disposable POS fixtures",
+          "project": "pos-setup"
+        },
+        {
+          "file": "phase1/pos/barcode-search.ui.spec.ts",
+          "title": "finds the correct product by SKU and product name @phase1 @pos",
+          "project": "chromium-pos"
+        },
+        {
+          "file": "phase1/pos/barcode-search.ui.spec.ts",
+          "title": "one keyboard-wedge barcode scan adds exactly one unit @phase1 @pos",
+          "project": "chromium-pos"
+        },
+        {
+          "file": "phase1/pos/barcode-search.ui.spec.ts",
+          "title": "unknown barcode does not add an unrelated product @phase1 @pos",
+          "project": "chromium-pos"
+        },
+        {
+          "file": "phase1/pos/cart-operations.ui.spec.ts",
+          "title": "merges repeated items, changes quantity, removes the line and recalculates @phase1 @pos",
+          "project": "chromium-pos"
+        },
+        {
+          "file": "phase1/pos/cart-operations.ui.spec.ts",
+          "title": "allows an administrator to override the unit selling price @phase1 @pos",
+          "project": "chromium-pos"
+        },
+        {
+          "file": "phase1/pos/cart-operations.ui.spec.ts",
+          "title": "asks for confirmation before clearing and preserves cart on cancel @phase1 @pos",
+          "project": "chromium-pos"
+        },
+        {
+          "file": "phase1/pos/change-calculator.ui.spec.ts",
+          "title": "calculates cash change of 0 @phase1 @pos",
+          "project": "chromium-pos"
+        },
+        {
+          "file": "phase1/pos/change-calculator.ui.spec.ts",
+          "title": "calculates cash change of 50 @phase1 @pos",
+          "project": "chromium-pos"
+        },
+        {
+          "file": "phase1/pos/change-calculator.ui.spec.ts",
+          "title": "prevents completing an underpaid cash sale @phase1 @pos",
+          "project": "chromium-pos"
+        },
+        {
+          "file": "phase1/pos/customer-linking.ui.spec.ts",
+          "title": "starts a fresh order with the walk-in customer @phase1 @pos",
+          "project": "chromium-pos"
+        },
+        {
+          "file": "phase1/pos/customer-linking.ui.spec.ts",
+          "title": "finds and links an existing customer to checkout @phase1 @pos",
+          "project": "chromium-pos"
+        },
+        {
+          "file": "phase1/pos/customer-linking.ui.spec.ts",
+          "title": "offers customer quick-add from the POS customer picker @phase1 @pos",
+          "project": "chromium-pos"
+        },
+        {
+          "file": "phase1/pos/discounts-promotions.ui.spec.ts",
+          "title": "recalculates an overall percentage discount @phase1 @pos",
+          "project": "chromium-pos"
+        },
+        {
+          "file": "phase1/pos/discounts-promotions.ui.spec.ts",
+          "title": "recalculates an overall fixed amount discount @phase1 @pos",
+          "project": "chromium-pos"
+        },
+        {
+          "file": "phase1/pos/discounts-promotions.ui.spec.ts",
+          "title": "supports independent line percentage and fixed discounts @phase1 @pos",
+          "project": "chromium-pos"
+        },
+        {
+          "file": "phase1/pos/discounts-promotions.ui.spec.ts",
+          "title": "does not turn a negative discount into a surcharge @phase1 @pos",
+          "project": "chromium-pos"
+        },
+        {
+          "file": "phase1/pos/discounts-promotions.ui.spec.ts",
+          "title": "rejects an excessive discount instead of creating a negative payable total @phase1 @pos",
+          "project": "chromium-pos"
+        },
+        {
+          "file": "phase1/pos/multi-tender-payments.ui.spec.ts",
+          "title": "records a completed Cash sale @phase1 @pos",
+          "project": "chromium-pos"
+        },
+        {
+          "file": "phase1/pos/multi-tender-payments.ui.spec.ts",
+          "title": "records a completed Card sale @phase1 @pos",
+          "project": "chromium-pos"
+        },
+        {
+          "file": "phase1/pos/multi-tender-payments.ui.spec.ts",
+          "title": "records a completed MCB Juice sale @phase1 @pos",
+          "project": "chromium-pos"
+        },
+        {
+          "file": "phase1/pos/multi-tender-payments.ui.spec.ts",
+          "title": "records a completed Bank Transfer sale @phase1 @pos",
+          "project": "chromium-pos"
+        },
+        {
+          "file": "phase1/pos/multi-tender-payments.ui.spec.ts",
+          "title": "splits payment between card and cash and accounts for cash change @phase1 @pos",
+          "project": "chromium-pos"
+        },
+        {
+          "file": "phase1/pos/pos-full-flow.ui.spec.ts",
+          "title": "searches, builds an order, links a customer, discounts, checks out and reviews receipt @phase1 @pos @full-flow",
+          "project": "chromium-pos"
+        },
+        {
+          "file": "phase1/pos/release-catalogue-availability.ui.spec.ts",
+          "title": "release POS finds a QA catalogue item beyond the first product page",
+          "project": "chromium-pos"
+        },
+        {
+          "file": "phase1/pos/release-receipt-content.ui.spec.ts",
+          "title": "release till receipt prints branch header footer and inherited company VAT number",
+          "project": "chromium-pos"
+        },
+        {
+          "file": "phase1/pos/release-service-sale.ui.spec.ts",
+          "title": "release service can be sold without inventory and retains No stock kept",
+          "project": "chromium-pos"
+        },
+        {
+          "file": "phase1/pos/tax-engine.ui.spec.ts",
+          "title": "calculates the configured 15 percent VAT and restores company settings @phase1 @pos",
+          "project": "chromium-pos"
+        },
+        {
+          "file": "phase1/pos/tax-engine.ui.spec.ts",
+          "title": "offers tax exemption and recalculates the taxable order @phase1 @pos",
+          "project": "chromium-pos"
+        },
+        {
+          "file": "phase1/pos/thermal-receipt.ui.spec.ts",
+          "title": "previews 58mm receipt content and invokes printing @phase1 @pos",
+          "project": "chromium-pos"
+        },
+        {
+          "file": "phase1/pos/thermal-receipt.ui.spec.ts",
+          "title": "previews 80mm receipt content and invokes printing @phase1 @pos",
+          "project": "chromium-pos"
+        },
+        {
+          "file": "phase1/pos/visual-product-grid.ui.spec.ts",
+          "title": "uses the catalog category for product tiles and category navigation @phase1 @pos",
+          "project": "chromium-pos"
+        },
+        {
+          "file": "phase1/pos/visual-product-grid.ui.spec.ts",
+          "title": "marks out-of-stock tiles unavailable and keeps stocked items selectable @phase1 @pos",
+          "project": "chromium-pos"
+        },
+        {
+          "file": "phase1/pos/pos-cleanup.teardown.ts",
+          "title": "restore QA stock after POS tests",
+          "project": "pos-cleanup"
+        }
+      ]
+    },
+    {
+      "id": "chromium-invoicing",
+      "config": "playwright.config.ts",
+      "project": "chromium-invoicing",
+      "phase": 1,
+      "outcome": "COLLECTION PASS",
+      "exit": 0,
+      "totalCollected": 30,
+      "foreignPhaseCases": 0,
+      "errors": [],
+      "cases": [
+        {
+          "file": "phase1/invoicing/invoicing-auth.setup.ts",
+          "title": "authenticate and prepare disposable invoice fixtures",
+          "project": "invoicing-setup"
+        },
+        {
+          "file": "phase1/invoicing/branded-pdf-print.ui.spec.ts",
+          "title": "can clear previously saved invoice header and payment instructions @phase1 @invoicing",
+          "project": "chromium-invoicing"
+        },
+        {
+          "file": "phase1/invoicing/branded-pdf-print.ui.spec.ts",
+          "title": "exports a valid PDF matching the saved invoice identity and amounts @phase1 @invoicing",
+          "project": "chromium-invoicing"
+        },
+        {
+          "file": "phase1/invoicing/branded-pdf-print.ui.spec.ts",
+          "title": "includes configured banking instructions and payment notes in the exported PDF @phase1 @invoicing",
+          "project": "chromium-invoicing"
+        },
+        {
+          "file": "phase1/invoicing/branded-pdf-print.ui.spec.ts",
+          "title": "invokes browser printing for a saved invoice without a physical print job @phase1 @invoicing",
+          "project": "chromium-invoicing"
+        },
+        {
+          "file": "phase1/invoicing/create-tax-invoice.ui.spec.ts",
+          "title": "builds two units at 100 and recalculates quantity, price and cart discount @phase1 @invoicing",
+          "project": "chromium-invoicing"
+        },
+        {
+          "file": "phase1/invoicing/create-tax-invoice.ui.spec.ts",
+          "title": "requires a customer before saving @phase1 @invoicing",
+          "project": "chromium-invoicing"
+        },
+        {
+          "file": "phase1/invoicing/create-tax-invoice.ui.spec.ts",
+          "title": "requires invoice items before saving @phase1 @invoicing",
+          "project": "chromium-invoicing"
+        },
+        {
+          "file": "phase1/invoicing/create-tax-invoice.ui.spec.ts",
+          "title": "requires a due date before saving @phase1 @invoicing",
+          "project": "chromium-invoicing"
+        },
+        {
+          "file": "phase1/invoicing/create-tax-invoice.ui.spec.ts",
+          "title": "persists a draft with its fiscal reference, customer and total after reload @phase1 @invoicing",
+          "project": "chromium-invoicing"
+        },
+        {
+          "file": "phase1/invoicing/create-tax-invoice.ui.spec.ts",
+          "title": "supports customer BRN for fiscal invoice identity @phase1 @invoicing",
+          "project": "chromium-invoicing"
+        },
+        {
+          "file": "phase1/invoicing/create-tax-invoice.ui.spec.ts",
+          "title": "persists a paid invoice using record-only Mark Paid and Save @phase1 @invoicing",
+          "project": "chromium-invoicing"
+        },
+        {
+          "file": "phase1/invoicing/create-tax-invoice.ui.spec.ts",
+          "title": "calculates 15 percent VAT and persists the taxable total @phase1 @invoicing",
+          "project": "chromium-invoicing"
+        },
+        {
+          "file": "phase1/invoicing/due-dates-payment-terms.ui.spec.ts",
+          "title": "calculates Due on receipt across a month boundary @phase1 @invoicing",
+          "project": "chromium-invoicing"
+        },
+        {
+          "file": "phase1/invoicing/due-dates-payment-terms.ui.spec.ts",
+          "title": "calculates Net 15 across a month boundary @phase1 @invoicing",
+          "project": "chromium-invoicing"
+        },
+        {
+          "file": "phase1/invoicing/due-dates-payment-terms.ui.spec.ts",
+          "title": "calculates Net 30 across a month boundary @phase1 @invoicing",
+          "project": "chromium-invoicing"
+        },
+        {
+          "file": "phase1/invoicing/due-dates-payment-terms.ui.spec.ts",
+          "title": "calculates Net 60 across a month boundary @phase1 @invoicing",
+          "project": "chromium-invoicing"
+        },
+        {
+          "file": "phase1/invoicing/due-dates-payment-terms.ui.spec.ts",
+          "title": "persists a manually selected due date @phase1 @invoicing",
+          "project": "chromium-invoicing"
+        },
+        {
+          "file": "phase1/invoicing/due-dates-payment-terms.ui.spec.ts",
+          "title": "rejects a due date earlier than the issue date @phase1 @invoicing",
+          "project": "chromium-invoicing"
+        },
+        {
+          "file": "phase1/invoicing/installment-partial-payments.ui.spec.ts",
+          "title": "retains a 50 deposit and settles the remaining 150 after reload @phase1 @invoicing",
+          "project": "chromium-invoicing"
+        },
+        {
+          "file": "phase1/invoicing/installment-partial-payments.ui.spec.ts",
+          "title": "rejects invalid installment 0 on a 200 invoice @phase1 @invoicing",
+          "project": "chromium-invoicing"
+        },
+        {
+          "file": "phase1/invoicing/installment-partial-payments.ui.spec.ts",
+          "title": "rejects invalid installment -10 on a 200 invoice @phase1 @invoicing",
+          "project": "chromium-invoicing"
+        },
+        {
+          "file": "phase1/invoicing/invoice-lifecycle.ui.spec.ts",
+          "title": "progresses draft to unpaid, partially paid and paid @phase1 @invoicing",
+          "project": "chromium-invoicing"
+        },
+        {
+          "file": "phase1/invoicing/invoice-lifecycle.ui.spec.ts",
+          "title": "cancels a draft while preserving its invoice reference @phase1 @invoicing",
+          "project": "chromium-invoicing"
+        },
+        {
+          "file": "phase1/invoicing/invoice-lifecycle.ui.spec.ts",
+          "title": "marks an issued unpaid invoice overdue using persisted past dates @phase1 @invoicing",
+          "project": "chromium-invoicing"
+        },
+        {
+          "file": "phase1/invoicing/invoice-lifecycle.ui.spec.ts",
+          "title": "allocates increasing references and never reuses a cancelled number @phase1 @invoicing",
+          "project": "chromium-invoicing"
+        },
+        {
+          "file": "phase1/invoicing/invoicing-full-flow.ui.spec.ts",
+          "title": "creates a Net 30 tax invoice, issues, part-pays, settles and exports/prints @phase1 @invoicing @full-flow",
+          "project": "chromium-invoicing"
+        },
+        {
+          "file": "phase1/invoicing/release-accounts-receivable.ui.spec.ts",
+          "title": "release non-zero AR reconciles issued invoice payment aging statement CSV and print",
+          "project": "chromium-invoicing"
+        },
+        {
+          "file": "phase1/invoicing/release-quotations.ui.spec.ts",
+          "title": "release quotation saves after reload and uses Valid Until rather than invoice Due Date",
+          "project": "chromium-invoicing"
+        },
+        {
+          "file": "phase1/invoicing/invoicing-cleanup.teardown.ts",
+          "title": "restore invoice QA stock and company VAT settings",
+          "project": "invoicing-cleanup"
+        }
+      ]
+    },
+    {
+      "id": "chromium-suppliers",
+      "config": "playwright.config.ts",
+      "project": "chromium-suppliers",
+      "phase": 1,
+      "outcome": "COLLECTION PASS",
+      "exit": 0,
+      "totalCollected": 21,
+      "foreignPhaseCases": 0,
+      "errors": [],
+      "cases": [
+        {
+          "file": "phase1/suppliers/suppliers-auth.setup.ts",
+          "title": "authenticate Suppliers suite and select disposable company",
+          "project": "suppliers-setup"
+        },
+        {
+          "file": "phase1/suppliers/add-supplier.ui.spec.ts",
+          "title": "stores optional BRN separately from Tax ID on creation @phase1 @suppliers",
+          "project": "chromium-suppliers"
+        },
+        {
+          "file": "phase1/suppliers/add-supplier.ui.spec.ts",
+          "title": "persists company, contact, identifier, address and commercial details @phase1 @suppliers",
+          "project": "chromium-suppliers"
+        },
+        {
+          "file": "phase1/suppliers/add-supplier.ui.spec.ts",
+          "title": "supports name-only creation as advertised by the form @phase1 @suppliers",
+          "project": "chromium-suppliers"
+        },
+        {
+          "file": "phase1/suppliers/add-supplier.ui.spec.ts",
+          "title": "rejects a missing supplier name @phase1 @suppliers",
+          "project": "chromium-suppliers"
+        },
+        {
+          "file": "phase1/suppliers/add-supplier.ui.spec.ts",
+          "title": "rejects a malformed email before creating a supplier @phase1 @suppliers",
+          "project": "chromium-suppliers"
+        },
+        {
+          "file": "phase1/suppliers/add-supplier.ui.spec.ts",
+          "title": "cancel leaves no new supplier record @phase1 @suppliers",
+          "project": "chromium-suppliers"
+        },
+        {
+          "file": "phase1/suppliers/credit-terms-payment-conditions.ui.spec.ts",
+          "title": "persists Net 15 and its allowed credit period @phase1 @suppliers",
+          "project": "chromium-suppliers"
+        },
+        {
+          "file": "phase1/suppliers/credit-terms-payment-conditions.ui.spec.ts",
+          "title": "persists Net 30 and its allowed credit period @phase1 @suppliers",
+          "project": "chromium-suppliers"
+        },
+        {
+          "file": "phase1/suppliers/credit-terms-payment-conditions.ui.spec.ts",
+          "title": "persists Net 60 and its allowed credit period @phase1 @suppliers",
+          "project": "chromium-suppliers"
+        },
+        {
+          "file": "phase1/suppliers/credit-terms-payment-conditions.ui.spec.ts",
+          "title": "persists a credit limit when adding a supplier @phase1 @suppliers",
+          "project": "chromium-suppliers"
+        },
+        {
+          "file": "phase1/suppliers/credit-terms-payment-conditions.ui.spec.ts",
+          "title": "persists an edited supplier credit limit @phase1 @suppliers",
+          "project": "chromium-suppliers"
+        },
+        {
+          "file": "phase1/suppliers/credit-terms-payment-conditions.ui.spec.ts",
+          "title": "observes negative credit days without assuming configured terms equal overdue days @phase1 @suppliers",
+          "project": "chromium-suppliers"
+        },
+        {
+          "file": "phase1/suppliers/edit-deactivate-supplier.ui.spec.ts",
+          "title": "edits and clears optional BRN independently of Tax ID @phase1 @suppliers",
+          "project": "chromium-suppliers"
+        },
+        {
+          "file": "phase1/suppliers/edit-deactivate-supplier.ui.spec.ts",
+          "title": "updates name, contact, fiscal identifier and address after reload @phase1 @suppliers",
+          "project": "chromium-suppliers"
+        },
+        {
+          "file": "phase1/suppliers/edit-deactivate-supplier.ui.spec.ts",
+          "title": "clears optional contact and address fields without restoring stale values @phase1 @suppliers",
+          "project": "chromium-suppliers"
+        },
+        {
+          "file": "phase1/suppliers/edit-deactivate-supplier.ui.spec.ts",
+          "title": "deactivates without deleting identity and respects status filters @phase1 @suppliers",
+          "project": "chromium-suppliers"
+        },
+        {
+          "file": "phase1/suppliers/edit-deactivate-supplier.ui.spec.ts",
+          "title": "reactivates the same supplier identity rather than creating a duplicate @phase1 @suppliers",
+          "project": "chromium-suppliers"
+        },
+        {
+          "file": "phase1/suppliers/release-vendor-availability.ui.spec.ts",
+          "title": "release purchase-order vendor picker excludes inactive supplier with an active positive control",
+          "project": "chromium-suppliers"
+        },
+        {
+          "file": "phase1/suppliers/suppliers-full-flow.ui.spec.ts",
+          "title": "creates, edits, configures commercial terms, selects and deactivates a vendor @phase1 @suppliers @full-flow",
+          "project": "chromium-suppliers"
+        },
+        {
+          "file": "phase1/suppliers/suppliers-cleanup.teardown.ts",
+          "title": "verify newly created QA suppliers are retained inactive",
+          "project": "suppliers-cleanup"
+        }
+      ]
+    },
+    {
+      "id": "chromium-customers",
+      "config": "playwright.config.ts",
+      "project": "chromium-customers",
+      "phase": 1,
+      "outcome": "COLLECTION PASS",
+      "exit": 0,
+      "totalCollected": 22,
+      "foreignPhaseCases": 0,
+      "errors": [],
+      "cases": [
+        {
+          "file": "phase1/customers/customers-auth.setup.ts",
+          "title": "authenticate Customers suite and select disposable company",
+          "project": "customers-setup"
+        },
+        {
+          "file": "phase1/customers/add-customer.ui.spec.ts",
+          "title": "@phase1 F19-a create Individual and reopen identity/contact/address",
+          "project": "chromium-customers"
+        },
+        {
+          "file": "phase1/customers/add-customer.ui.spec.ts",
+          "title": "@phase1 F19-a create Business and reopen identity/contact/address",
+          "project": "chromium-customers"
+        },
+        {
+          "file": "phase1/customers/add-customer.ui.spec.ts",
+          "title": "@phase1 F19-a corporate BRN and VAT identifiers are separate persisted fields",
+          "project": "chromium-customers"
+        },
+        {
+          "file": "phase1/customers/add-customer.ui.spec.ts",
+          "title": "@phase1 F19-a missing name and malformed email are rejected",
+          "project": "chromium-customers"
+        },
+        {
+          "file": "phase1/customers/add-customer.ui.spec.ts",
+          "title": "@phase1 F19-a cancelling customer creation creates no record",
+          "project": "chromium-customers"
+        },
+        {
+          "file": "phase1/customers/customers-full-flow.ui.spec.ts",
+          "title": "@phase1 @full-flow Customers and AR create edit history balances archive lifecycle",
+          "project": "chromium-customers"
+        },
+        {
+          "file": "phase1/customers/edit-archive-customer.ui.spec.ts",
+          "title": "@phase1 F19-b update customer identity contact address and type",
+          "project": "chromium-customers"
+        },
+        {
+          "file": "phase1/customers/edit-archive-customer.ui.spec.ts",
+          "title": "@phase1 F19-b clear optional company phone and address",
+          "project": "chromium-customers"
+        },
+        {
+          "file": "phase1/customers/edit-archive-customer.ui.spec.ts",
+          "title": "@phase1 F19-b retain inactive customer filter and reactivate",
+          "project": "chromium-customers"
+        },
+        {
+          "file": "phase1/customers/edit-archive-customer.ui.spec.ts",
+          "title": "@phase1 F19-b inactive customer is not offered for a new invoice",
+          "project": "chromium-customers"
+        },
+        {
+          "file": "phase1/customers/edit-archive-customer.ui.spec.ts",
+          "title": "@phase1 F19-b later-sorting active customer remains selectable for billing",
+          "project": "chromium-customers"
+        },
+        {
+          "file": "phase1/customers/edit-archive-customer.ui.spec.ts",
+          "title": "@phase1 F19-b inactive customer retains its historical draft invoice",
+          "project": "chromium-customers"
+        },
+        {
+          "file": "phase1/customers/outstanding-balances-statements.ui.spec.ts",
+          "title": "@phase1 F19-c customer-specific outstanding balance",
+          "project": "chromium-customers"
+        },
+        {
+          "file": "phase1/customers/outstanding-balances-statements.ui.spec.ts",
+          "title": "@phase1 F19-c empty profile export or named statement has an explicit empty state",
+          "project": "chromium-customers"
+        },
+        {
+          "file": "phase1/customers/outstanding-balances-statements.ui.spec.ts",
+          "title": "@phase1 F19-c aging buckets are available for the customer",
+          "project": "chromium-customers"
+        },
+        {
+          "file": "phase1/customers/outstanding-balances-statements.ui.spec.ts",
+          "title": "@phase1 F19-c reconcile independently seeded invoice payment and overdue balances",
+          "project": "chromium-customers"
+        },
+        {
+          "file": "phase1/customers/purchase-history.ui.spec.ts",
+          "title": "@phase1 F19-d fresh customer has no purchase history or spend",
+          "project": "chromium-customers"
+        },
+        {
+          "file": "phase1/customers/purchase-history.ui.spec.ts",
+          "title": "@phase1 F19-d saved invoice history is scoped to its customer",
+          "project": "chromium-customers"
+        },
+        {
+          "file": "phase1/customers/purchase-history.ui.spec.ts",
+          "title": "@phase1 F19-d existing QA POS receipt appears in customer history",
+          "project": "chromium-customers"
+        },
+        {
+          "file": "phase1/customers/purchase-history.ui.spec.ts",
+          "title": "@phase1 F19-d saved QA quotation appears in customer history",
+          "project": "chromium-customers"
+        },
+        {
+          "file": "phase1/customers/customers-cleanup.teardown.ts",
+          "title": "retain synthetic customers inactive without deleting history",
+          "project": "customers-cleanup"
+        }
+      ]
+    },
+    {
+      "id": "chromium-security",
+      "config": "playwright.config.ts",
+      "project": "chromium-security",
+      "phase": 1,
+      "outcome": "COLLECTION PASS",
+      "exit": 0,
+      "totalCollected": 31,
+      "foreignPhaseCases": 0,
+      "errors": [],
+      "cases": [
+        {
+          "file": "phase1/security/security-auth.setup.ts",
+          "title": "validate disposable security scope without rotating credentials",
+          "project": "security-setup"
+        },
+        {
+          "file": "phase1/security/password-reset-update.ui.spec.ts",
+          "title": "@phase1 release SEC-004 removes unenforced company security controls",
+          "project": "chromium-security"
+        },
+        {
+          "file": "phase1/security/password-reset-update.ui.spec.ts",
+          "title": "@phase1 F24-b self-service reset form and return to login are accessible",
+          "project": "chromium-security"
+        },
+        {
+          "file": "phase1/security/password-reset-update.ui.spec.ts",
+          "title": "@phase1 F24-b empty and malformed reset emails are rejected without dispatch",
+          "project": "chromium-security"
+        },
+        {
+          "file": "phase1/security/password-reset-update.ui.spec.ts",
+          "title": "@phase1 F24-b password update controls are masked and remain untouched",
+          "project": "chromium-security"
+        },
+        {
+          "file": "phase1/security/password-reset-update.ui.spec.ts",
+          "title": "@phase1 F24-b self-service security profile belongs to the signed-in account",
+          "project": "chromium-security"
+        },
+        {
+          "file": "phase1/security/password-reset-update.ui.spec.ts",
+          "title": "@phase1 F24-b reset completion and update require isolated-account human handoff",
+          "project": "chromium-security"
+        },
+        {
+          "file": "phase1/security/secure-authentication-password-policies.ui.spec.ts",
+          "title": "@phase1 F24-a valid sign-in selects QA company survives refresh and protected deep link",
+          "project": "chromium-security"
+        },
+        {
+          "file": "phase1/security/secure-authentication-password-policies.ui.spec.ts",
+          "title": "@phase1 F24-a anonymous protected UI and API are denied",
+          "project": "chromium-security"
+        },
+        {
+          "file": "phase1/security/secure-authentication-password-policies.ui.spec.ts",
+          "title": "@phase1 F24-a empty login is rejected without authentication POST",
+          "project": "chromium-security"
+        },
+        {
+          "file": "phase1/security/secure-authentication-password-policies.ui.spec.ts",
+          "title": "@phase1 F24-a malformed email is rejected locally",
+          "project": "chromium-security"
+        },
+        {
+          "file": "phase1/security/secure-authentication-password-policies.ui.spec.ts",
+          "title": "@phase1 F24-a one wrong password is rejected by server without imposing new-password length on login",
+          "project": "chromium-security"
+        },
+        {
+          "file": "phase1/security/secure-authentication-password-policies.ui.spec.ts",
+          "title": "@phase1 F24-a login password is masked and optional reveal can be reversed",
+          "project": "chromium-security"
+        },
+        {
+          "file": "phase1/security/secure-authentication-password-policies.ui.spec.ts",
+          "title": "@phase1 F24-a login uses POST without credentials in URL or response password fields",
+          "project": "chromium-security"
+        },
+        {
+          "file": "phase1/security/secure-authentication-password-policies.ui.spec.ts",
+          "title": "@phase1 F24-a logout blocks back reload and direct protected navigation",
+          "project": "chromium-security"
+        },
+        {
+          "file": "phase1/security/secure-authentication-password-policies.ui.spec.ts",
+          "title": "@phase1 F24-a logout removes access from another tab in the same browser context",
+          "project": "chromium-security"
+        },
+        {
+          "file": "phase1/security/secure-authentication-password-policies.ui.spec.ts",
+          "title": "@phase1 F24-a signup feedback seven characters fail minimum",
+          "project": "chromium-security"
+        },
+        {
+          "file": "phase1/security/secure-authentication-password-policies.ui.spec.ts",
+          "title": "@phase1 F24-a signup feedback eight compliant characters pass published checklist",
+          "project": "chromium-security"
+        },
+        {
+          "file": "phase1/security/secure-authentication-password-policies.ui.spec.ts",
+          "title": "@phase1 F24-a signup feedback missing uppercase fails uppercase",
+          "project": "chromium-security"
+        },
+        {
+          "file": "phase1/security/secure-authentication-password-policies.ui.spec.ts",
+          "title": "@phase1 F24-a signup feedback missing number fails number",
+          "project": "chromium-security"
+        },
+        {
+          "file": "phase1/security/secure-authentication-password-policies.ui.spec.ts",
+          "title": "@phase1 F24-a signup feedback eight characters without optional symbol satisfy mandatory indicators",
+          "project": "chromium-security"
+        },
+        {
+          "file": "phase1/security/secure-authentication-password-policies.ui.spec.ts",
+          "title": "@phase1 F24-a signup feedback requires lowercase and rejects uppercase-only candidate",
+          "project": "chromium-security"
+        },
+        {
+          "file": "phase1/security/secure-authentication-password-policies.ui.spec.ts",
+          "title": "@phase1 F24-a signup communicates symbols as optional rather than mandatory",
+          "project": "chromium-security"
+        },
+        {
+          "file": "phase1/security/secure-authentication-password-policies.ui.spec.ts",
+          "title": "@phase1 F24-a signup strength bar increases to strongest when symbol is added",
+          "project": "chromium-security"
+        },
+        {
+          "file": "phase1/security/secure-authentication-password-policies.ui.spec.ts",
+          "title": "@phase1 F24-a backend bcrypt verification needs deployment-matched audit evidence",
+          "project": "chromium-security"
+        },
+        {
+          "file": "phase1/security/security-full-flow.ui.spec.ts",
+          "title": "@phase1 @full-flow Security authentication account recovery inactivity and logout lifecycle",
+          "project": "chromium-security"
+        },
+        {
+          "file": "phase1/security/session-inactivity-timeout.ui.spec.ts",
+          "title": "@phase1 F24-c read inactivity policy without changing security settings",
+          "project": "chromium-security"
+        },
+        {
+          "file": "phase1/security/session-inactivity-timeout.ui.spec.ts",
+          "title": "@phase1 F24-c obsolete Auto-logout control is removed",
+          "project": "chromium-security"
+        },
+        {
+          "file": "phase1/security/session-inactivity-timeout.ui.spec.ts",
+          "title": "@phase1 F24-c user security settings expose configurable inactivity PIN lock",
+          "project": "chromium-security"
+        },
+        {
+          "file": "phase1/security/session-inactivity-timeout.ui.spec.ts",
+          "title": "@phase1 F24-c user-provisioned PIN lock after 30 minutes with activity calibration and reload",
+          "project": "chromium-security"
+        },
+        {
+          "file": "phase1/security/security-cleanup.teardown.ts",
+          "title": "verify unattended run did not attempt credential or policy changes",
+          "project": "security-cleanup"
+        }
+      ]
+    },
+    {
+      "id": "chromium-hardware",
+      "config": "playwright.config.ts",
+      "project": "chromium-hardware",
+      "phase": 1,
+      "outcome": "COLLECTION PASS",
+      "exit": 0,
+      "totalCollected": 19,
+      "foreignPhaseCases": 0,
+      "errors": [],
+      "cases": [
+        {
+          "file": "phase1/hardware/hardware-auth.setup.ts",
+          "title": "authenticate Hardware suite and discover existing read-only QA fixtures",
+          "project": "hardware-setup"
+        },
+        {
+          "file": "phase1/hardware/barcode-scanner-compatibility.ui.spec.ts",
+          "title": "@phase1 release basic-variant customization Add to Order remains reachable on desktop",
+          "project": "chromium-hardware"
+        },
+        {
+          "file": "phase1/hardware/barcode-scanner-compatibility.ui.spec.ts",
+          "title": "@phase1 release basic-variant customization remains reachable at 1440 x 900",
+          "project": "chromium-hardware"
+        },
+        {
+          "file": "phase1/hardware/barcode-scanner-compatibility.ui.spec.ts",
+          "title": "@phase1 @hardware F27-b keyboard HID emulation 0ms key cadence retains leading zeros and adds one unit",
+          "project": "chromium-hardware"
+        },
+        {
+          "file": "phase1/hardware/barcode-scanner-compatibility.ui.spec.ts",
+          "title": "@phase1 @hardware F27-b keyboard HID emulation 5ms key cadence retains leading zeros and adds one unit",
+          "project": "chromium-hardware"
+        },
+        {
+          "file": "phase1/hardware/barcode-scanner-compatibility.ui.spec.ts",
+          "title": "@phase1 @hardware F27-b keyboard HID emulation 25ms key cadence retains leading zeros and adds one unit",
+          "project": "chromium-hardware"
+        },
+        {
+          "file": "phase1/hardware/barcode-scanner-compatibility.ui.spec.ts",
+          "title": "@phase1 @hardware F27-b repeated confirmed scan bursts merge to exactly three units",
+          "project": "chromium-hardware"
+        },
+        {
+          "file": "phase1/hardware/barcode-scanner-compatibility.ui.spec.ts",
+          "title": "@phase1 @hardware F27-b unknown barcode leaves the order empty",
+          "project": "chromium-hardware"
+        },
+        {
+          "file": "phase1/hardware/barcode-scanner-compatibility.ui.spec.ts",
+          "title": "@phase1 @hardware F27-b Scan action focuses the scanner input",
+          "project": "chromium-hardware"
+        },
+        {
+          "file": "phase1/hardware/barcode-scanner-compatibility.ui.spec.ts",
+          "title": "@phase1 @hardware F27-b manual keyboard search remains usable after a scanner input",
+          "project": "chromium-hardware"
+        },
+        {
+          "file": "phase1/hardware/barcode-scanner-compatibility.ui.spec.ts",
+          "title": "@phase1 @hardware F27-b manual product click calibration opens customization with one unit",
+          "project": "chromium-hardware"
+        },
+        {
+          "file": "phase1/hardware/barcode-scanner-compatibility.ui.spec.ts",
+          "title": "@phase1 @hardware F27-b real USB and Bluetooth devices need physical acceptance evidence",
+          "project": "chromium-hardware"
+        },
+        {
+          "file": "phase1/hardware/browser-thermal-printing.ui.spec.ts",
+          "title": "@phase1 @hardware F27-a select 58mm paper and render sample receipt preview without saving",
+          "project": "chromium-hardware"
+        },
+        {
+          "file": "phase1/hardware/browser-thermal-printing.ui.spec.ts",
+          "title": "@phase1 @hardware F27-a select 80mm paper and render sample receipt preview without saving",
+          "project": "chromium-hardware"
+        },
+        {
+          "file": "phase1/hardware/browser-thermal-printing.ui.spec.ts",
+          "title": "@phase1 @hardware F27-a unsaved width edits do not change persisted receipt configuration",
+          "project": "chromium-hardware"
+        },
+        {
+          "file": "phase1/hardware/browser-thermal-printing.ui.spec.ts",
+          "title": "@phase1 @hardware F27-a existing QA receipt requests browser printing exactly once",
+          "project": "chromium-hardware"
+        },
+        {
+          "file": "phase1/hardware/browser-thermal-printing.ui.spec.ts",
+          "title": "@phase1 @hardware F27-a actual 58mm 80mm native-dialog and paper acceptance needs hardware evidence",
+          "project": "chromium-hardware"
+        },
+        {
+          "file": "phase1/hardware/hardware-full-flow.ui.spec.ts",
+          "title": "@phase1 @hardware @full-flow Hardware paper widths HID scans existing receipt print and baseline verification",
+          "project": "chromium-hardware"
+        },
+        {
+          "file": "phase1/hardware/hardware-cleanup.teardown.ts",
+          "title": "verify unchanged configuration and stock no application writes then log out",
+          "project": "hardware-cleanup"
+        }
+      ]
+    },
+    {
+      "id": "chromium-settings",
+      "config": "playwright.config.ts",
+      "project": "chromium-settings",
+      "phase": 1,
+      "outcome": "COLLECTION PASS",
+      "exit": 0,
+      "totalCollected": 23,
+      "foreignPhaseCases": 0,
+      "errors": [],
+      "cases": [
+        {
+          "file": "phase1/settings/settings-auth.setup.ts",
+          "title": "authenticate Settings suite select QA company and capture recoverable baseline",
+          "project": "settings-setup"
+        },
+        {
+          "file": "phase1/settings/company-profile-legal-identity.ui.spec.ts",
+          "title": "F28-a saves company name contact and registered address then restores @phase1 @settings",
+          "project": "chromium-settings"
+        },
+        {
+          "file": "phase1/settings/company-profile-legal-identity.ui.spec.ts",
+          "title": "F28-a saves company email after reload @phase1 @settings",
+          "project": "chromium-settings"
+        },
+        {
+          "file": "phase1/settings/company-profile-legal-identity.ui.spec.ts",
+          "title": "F28-a saves independent BRN and Tax ID fields without changing tax registration @phase1 @settings",
+          "project": "chromium-settings"
+        },
+        {
+          "file": "phase1/settings/company-profile-legal-identity.ui.spec.ts",
+          "title": "F28-a exposes separate Tax ID and VAT number for a registered company @phase1 @settings",
+          "project": "chromium-settings"
+        },
+        {
+          "file": "phase1/settings/currency-financial-formatting.ui.spec.ts",
+          "title": "F28-b MUR currency agrees between company and localization and persists @phase1 @settings",
+          "project": "chromium-settings"
+        },
+        {
+          "file": "phase1/settings/currency-financial-formatting.ui.spec.ts",
+          "title": "F28-b QA two-decimal POS display places Rs before the amount @phase1 @settings",
+          "project": "chromium-settings"
+        },
+        {
+          "file": "phase1/settings/currency-financial-formatting.ui.spec.ts",
+          "title": "F28-b Company settings exposes decimal display enable disable control @phase1 @settings",
+          "project": "chromium-settings"
+        },
+        {
+          "file": "phase1/settings/fiscal-tax-settings.ui.spec.ts",
+          "title": "F28-c enables and persists default VAT 15 percent and POS reflects the rate @phase1 @settings",
+          "project": "chromium-settings"
+        },
+        {
+          "file": "phase1/settings/fiscal-tax-settings.ui.spec.ts",
+          "title": "F28-c disabling tax registration persists without deleting legal identity @phase1 @settings",
+          "project": "chromium-settings"
+        },
+        {
+          "file": "phase1/settings/fiscal-tax-settings.ui.spec.ts",
+          "title": "F28-c system settings expose tax inclusive exclusive pricing mode @phase1 @settings",
+          "project": "chromium-settings"
+        },
+        {
+          "file": "phase1/settings/multi-language-support.ui.spec.ts",
+          "title": "F28-e switches English French and translates main navigation and settings @phase1 @settings",
+          "project": "chromium-settings"
+        },
+        {
+          "file": "phase1/settings/multi-language-support.ui.spec.ts",
+          "title": "F28-e French persists on save reload and route navigation @phase1 @settings",
+          "project": "chromium-settings"
+        },
+        {
+          "file": "phase1/settings/multi-language-support.ui.spec.ts",
+          "title": "F28-e French interface updates document language for assistive technology @phase1 @settings",
+          "project": "chromium-settings"
+        },
+        {
+          "file": "phase1/settings/multi-language-support.ui.spec.ts",
+          "title": "F28-e French company form labels contain translated text not raw keys @phase1 @settings",
+          "project": "chromium-settings"
+        },
+        {
+          "file": "phase1/settings/release-persistence.ui.spec.ts",
+          "title": "release company website saves and optional Tax ID can be cleared",
+          "project": "chromium-settings"
+        },
+        {
+          "file": "phase1/settings/release-persistence.ui.spec.ts",
+          "title": "release decimal display off and on persists and changes POS amount formatting",
+          "project": "chromium-settings"
+        },
+        {
+          "file": "phase1/settings/release-persistence.ui.spec.ts",
+          "title": "release company inclusive VAT preference persists independently of registration",
+          "project": "chromium-settings"
+        },
+        {
+          "file": "phase1/settings/settings-full-flow.ui.spec.ts",
+          "title": "System Settings and Localization integrated flow @phase1 @settings @full-flow",
+          "project": "chromium-settings"
+        },
+        {
+          "file": "phase1/settings/theme-settings.ui.spec.ts",
+          "title": "F28-d light theme persists through reload and leaves forms usable @phase1 @settings",
+          "project": "chromium-settings"
+        },
+        {
+          "file": "phase1/settings/theme-settings.ui.spec.ts",
+          "title": "F28-d dark theme persists through reload and leaves forms usable @phase1 @settings",
+          "project": "chromium-settings"
+        },
+        {
+          "file": "phase1/settings/theme-settings.ui.spec.ts",
+          "title": "F28-d exposes System Default appearance alongside light and dark @phase1 @settings",
+          "project": "chromium-settings"
+        },
+        {
+          "file": "phase1/settings/settings-cleanup.teardown.ts",
+          "title": "restore original QA settings verify journal and log out",
+          "project": "settings-cleanup"
+        }
+      ]
+    },
+    {
+      "id": "chromium-help",
+      "config": "playwright.config.ts",
+      "project": "chromium-help",
+      "phase": 1,
+      "outcome": "COLLECTION PASS",
+      "exit": 0,
+      "totalCollected": 12,
+      "foreignPhaseCases": 0,
+      "errors": [],
+      "cases": [
+        {
+          "file": "phase1/help/help-auth.setup.ts",
+          "title": "authenticate Help suite and select disposable QA company",
+          "project": "help-setup"
+        },
+        {
+          "file": "phase1/help/help-full-flow.ui.spec.ts",
+          "title": "Help Center is reachable from app navigation without altering the QA company @phase1 @help",
+          "project": "chromium-help"
+        },
+        {
+          "file": "phase1/help/help-full-flow.ui.spec.ts",
+          "title": "Help Center Legal and Compliance integrated flow @phase1 @help @full-flow",
+          "project": "chromium-help"
+        },
+        {
+          "file": "phase1/help/privacy-policy.ui.spec.ts",
+          "title": "F30-b public Privacy opens without submitting login @phase1 @help",
+          "project": "chromium-help"
+        },
+        {
+          "file": "phase1/help/privacy-policy.ui.spec.ts",
+          "title": "F30-b Privacy supports mobile keyboard access and document focus return @phase1 @help",
+          "project": "chromium-help"
+        },
+        {
+          "file": "phase1/help/privacy-policy.ui.spec.ts",
+          "title": "F30-b platform Privacy is accessible from authenticated Help Center @phase1 @help",
+          "project": "chromium-help"
+        },
+        {
+          "file": "phase1/help/system-version-build.ui.spec.ts",
+          "title": "F30-c public login displays NexStock copyright and year @phase1 @help",
+          "project": "chromium-help"
+        },
+        {
+          "file": "phase1/help/system-version-build.ui.spec.ts",
+          "title": "F30-c active platform version and commit are visible @phase1 @help",
+          "project": "chromium-help"
+        },
+        {
+          "file": "phase1/help/terms-of-service.ui.spec.ts",
+          "title": "F30-a public Terms opens without submitting login @phase1 @help",
+          "project": "chromium-help"
+        },
+        {
+          "file": "phase1/help/terms-of-service.ui.spec.ts",
+          "title": "F30-a Terms supports mobile keyboard access and document focus return @phase1 @help",
+          "project": "chromium-help"
+        },
+        {
+          "file": "phase1/help/terms-of-service.ui.spec.ts",
+          "title": "F30-a platform Terms is accessible from authenticated Help Center @phase1 @help",
+          "project": "chromium-help"
+        },
+        {
+          "file": "phase1/help/help-cleanup.teardown.ts",
+          "title": "verify read-only Help journal and end QA session",
+          "project": "help-cleanup"
+        }
+      ]
+    },
+    {
+      "id": "chromium-smoke",
+      "config": "playwright.config.ts",
+      "project": "chromium-smoke",
+      "capability": true,
+      "outcome": "NOT IMPLEMENTED",
+      "exit": 1,
+      "totalCollected": 0,
+      "foreignPhaseCases": 0,
+      "errors": [
+        "Error: No tests found"
+      ],
+      "cases": []
+    },
+    {
+      "id": "firefox-smoke",
+      "config": "playwright.config.ts",
+      "project": "firefox-smoke",
+      "capability": true,
+      "outcome": "NOT IMPLEMENTED",
+      "exit": 1,
+      "totalCollected": 0,
+      "foreignPhaseCases": 0,
+      "errors": [
+        "Error: No tests found"
+      ],
+      "cases": []
+    },
+    {
+      "id": "webkit-smoke",
+      "config": "playwright.config.ts",
+      "project": "webkit-smoke",
+      "capability": true,
+      "outcome": "NOT IMPLEMENTED",
+      "exit": 1,
+      "totalCollected": 0,
+      "foreignPhaseCases": 0,
+      "errors": [
+        "Error: No tests found"
+      ],
+      "cases": []
+    },
+    {
+      "id": "mobile-smoke",
+      "config": "playwright.config.ts",
+      "project": "mobile-smoke",
+      "capability": true,
+      "outcome": "NOT IMPLEMENTED",
+      "exit": 1,
+      "totalCollected": 0,
+      "foreignPhaseCases": 0,
+      "errors": [
+        "Error: No tests found"
+      ],
+      "cases": []
+    },
+    {
+      "id": "api-read",
+      "config": "playwright.config.ts",
+      "project": "api-read",
+      "capability": true,
+      "outcome": "NOT IMPLEMENTED",
+      "exit": 1,
+      "totalCollected": 0,
+      "foreignPhaseCases": 0,
+      "errors": [
+        "Error: No tests found"
+      ],
+      "cases": []
+    },
+    {
+      "id": "api-write",
+      "config": "playwright.config.ts",
+      "project": "api-write",
+      "capability": true,
+      "outcome": "NOT IMPLEMENTED",
+      "exit": 1,
+      "totalCollected": 0,
+      "foreignPhaseCases": 0,
+      "errors": [
+        "Error: No tests found"
+      ],
+      "cases": []
+    },
+    {
+      "id": "phase2-dashboard",
+      "config": "playwright.phase2.config.ts",
+      "phase": 2,
+      "module": "dashboard",
+      "outcome": "COLLECTION PASS",
+      "exit": 0,
+      "totalCollected": 11,
+      "foreignPhaseCases": 0,
+      "errors": [],
+      "cases": [
+        {
+          "file": "support/auth.setup.ts",
+          "title": "authenticate Phase 2 QA workspace",
+          "project": "phase2-setup"
+        },
+        {
+          "file": "dashboard/branch-scope.ui.spec.ts",
+          "title": "F01-f dashboard can isolate a branch instead of only comparing branches",
+          "project": "phase2-dashboard"
+        },
+        {
+          "file": "dashboard/dashboard-full-flow.ui.spec.ts",
+          "title": "Dashboard complete analytics flow @full-flow",
+          "project": "phase2-dashboard"
+        },
+        {
+          "file": "dashboard/kpi-metrics.ui.spec.ts",
+          "title": "F01-a revenue orders and AOV widgets bind hydrated values and reconcile the ratio",
+          "project": "phase2-dashboard"
+        },
+        {
+          "file": "dashboard/kpi-metrics.ui.spec.ts",
+          "title": "F01-a gross profit and net margin KPI metrics are available",
+          "project": "phase2-dashboard"
+        },
+        {
+          "file": "dashboard/low-stock.ui.spec.ts",
+          "title": "F01-d low stock rows independently breach their displayed thresholds",
+          "project": "phase2-dashboard"
+        },
+        {
+          "file": "dashboard/recent-activity.ui.spec.ts",
+          "title": "F01-e recent feed includes sales and stock activity",
+          "project": "phase2-dashboard"
+        },
+        {
+          "file": "dashboard/revenue-trends.ui.spec.ts",
+          "title": "F01-b saved revenue trend renders the selected sales data source",
+          "project": "phase2-dashboard"
+        },
+        {
+          "file": "dashboard/revenue-trends.ui.spec.ts",
+          "title": "F01-b daily weekly and monthly sales periods can be selected",
+          "project": "phase2-dashboard"
+        },
+        {
+          "file": "dashboard/top-products.ui.spec.ts",
+          "title": "F01-c top products exposes quantity and revenue performance",
+          "project": "phase2-dashboard"
+        },
+        {
+          "file": "support/cleanup.teardown.ts",
+          "title": "audit Phase 2 write scope and log out QA session",
+          "project": "phase2-cleanup"
+        }
+      ]
+    },
+    {
+      "id": "phase2-products-bulk",
+      "config": "playwright.phase2.config.ts",
+      "phase": 2,
+      "module": "products-bulk",
+      "outcome": "COLLECTION PASS",
+      "exit": 0,
+      "totalCollected": 9,
+      "foreignPhaseCases": 0,
+      "errors": [],
+      "cases": [
+        {
+          "file": "support/auth.setup.ts",
+          "title": "authenticate Phase 2 QA workspace",
+          "project": "phase2-setup"
+        },
+        {
+          "file": "products-bulk/export-branch-stock.ui.spec.ts",
+          "title": "F02-j CSV export displays every branch stock column and a reconciled company total",
+          "project": "phase2-products-bulk"
+        },
+        {
+          "file": "products-bulk/export-catalog.ui.spec.ts",
+          "title": "F02-j CSV export contains the complete catalogue, not only the visible page",
+          "project": "phase2-products-bulk"
+        },
+        {
+          "file": "products-bulk/export-catalog.ui.spec.ts",
+          "title": "F02-j JSON export contains the complete catalogue",
+          "project": "phase2-products-bulk"
+        },
+        {
+          "file": "products-bulk/import-catalog.ui.spec.ts",
+          "title": "F02-j valid two-row CSV imports and survives catalogue reload with correct prices",
+          "project": "phase2-products-bulk"
+        },
+        {
+          "file": "products-bulk/import-catalog.ui.spec.ts",
+          "title": "F02-j invalid empty-name CSV rows are rejected or skipped without creating products",
+          "project": "phase2-products-bulk"
+        },
+        {
+          "file": "products-bulk/import-catalog.ui.spec.ts",
+          "title": "F02-j standard CRLF CSV preserves quoted commas quotes and leading-zero barcodes",
+          "project": "phase2-products-bulk"
+        },
+        {
+          "file": "products-bulk/products-bulk-full-flow.ui.spec.ts",
+          "title": "Bulk catalogue export import validate and archive QA rows @full-flow",
+          "project": "phase2-products-bulk"
+        },
+        {
+          "file": "support/cleanup.teardown.ts",
+          "title": "audit Phase 2 write scope and log out QA session",
+          "project": "phase2-cleanup"
+        }
+      ]
+    },
+    {
+      "id": "phase2-stores-lifecycle",
+      "config": "playwright.phase2.config.ts",
+      "phase": 2,
+      "module": "stores-lifecycle",
+      "outcome": "COLLECTION PASS",
+      "exit": 0,
+      "totalCollected": 6,
+      "foreignPhaseCases": 0,
+      "errors": [],
+      "cases": [
+        {
+          "file": "support/auth.setup.ts",
+          "title": "authenticate Phase 2 QA workspace",
+          "project": "phase2-setup"
+        },
+        {
+          "file": "stores-lifecycle/close-branch.ui.spec.ts",
+          "title": "F03-f closing an owned QA branch preserves its identifier and details",
+          "project": "phase2-stores-lifecycle"
+        },
+        {
+          "file": "stores-lifecycle/close-branch.ui.spec.ts",
+          "title": "F03-f active-location count reconciles after adding and closing only a QA branch",
+          "project": "phase2-stores-lifecycle"
+        },
+        {
+          "file": "stores-lifecycle/staff-assignment.ui.spec.ts",
+          "title": "F03-e cashier and manager branch restrictions require an activated QA staff fixture",
+          "project": "phase2-stores-lifecycle"
+        },
+        {
+          "file": "stores-lifecycle/stores-lifecycle-full-flow.ui.spec.ts",
+          "title": "Branch closure and staff-scoping full flow @full-flow",
+          "project": "phase2-stores-lifecycle"
+        },
+        {
+          "file": "support/cleanup.teardown.ts",
+          "title": "audit Phase 2 write scope and log out QA session",
+          "project": "phase2-cleanup"
+        }
+      ]
+    },
+    {
+      "id": "phase2-stock-transfers",
+      "config": "playwright.phase2.config.ts",
+      "phase": 2,
+      "module": "stock-transfers",
+      "outcome": "COLLECTION PASS",
+      "exit": 0,
+      "totalCollected": 7,
+      "foreignPhaseCases": 0,
+      "errors": [],
+      "cases": [
+        {
+          "file": "support/auth.setup.ts",
+          "title": "authenticate Phase 2 QA workspace",
+          "project": "phase2-setup"
+        },
+        {
+          "file": "stock-transfers/create-transfer.ui.spec.ts",
+          "title": "F05-a create source-to-destination transfer request",
+          "project": "phase2-stock-transfers"
+        },
+        {
+          "file": "stock-transfers/receive-transfer.ui.spec.ts",
+          "title": "F05-c receiving reconciles both QA branch stock balances",
+          "project": "phase2-stock-transfers"
+        },
+        {
+          "file": "stock-transfers/stock-transfers-full-flow.ui.spec.ts",
+          "title": "Stock transfer request dispatch receipt and ledger full flow @full-flow",
+          "project": "phase2-stock-transfers"
+        },
+        {
+          "file": "stock-transfers/transfer-ledger.ui.spec.ts",
+          "title": "F05-d own pending and completed transfer ledger history",
+          "project": "phase2-stock-transfers"
+        },
+        {
+          "file": "stock-transfers/transit-workflow.ui.spec.ts",
+          "title": "F05-b draft to in-transit progression",
+          "project": "phase2-stock-transfers"
+        },
+        {
+          "file": "support/cleanup.teardown.ts",
+          "title": "audit Phase 2 write scope and log out QA session",
+          "project": "phase2-cleanup"
+        }
+      ]
+    },
+    {
+      "id": "phase2-stock-counts",
+      "config": "playwright.phase2.config.ts",
+      "phase": 2,
+      "module": "stock-counts",
+      "outcome": "COLLECTION PASS",
+      "exit": 0,
+      "totalCollected": 9,
+      "foreignPhaseCases": 0,
+      "errors": [],
+      "cases": [
+        {
+          "file": "support/auth.setup.ts",
+          "title": "authenticate Phase 2 QA workspace",
+          "project": "phase2-setup"
+        },
+        {
+          "file": "stock-counts/count-entry.ui.spec.ts",
+          "title": "F06-a counted quantity and frozen expectation survive reload",
+          "project": "phase2-stock-counts"
+        },
+        {
+          "file": "stock-counts/count-reconciliation.ui.spec.ts",
+          "title": "F06-c committing a surplus count updates only its QA branch",
+          "project": "phase2-stock-counts"
+        },
+        {
+          "file": "stock-counts/count-reconciliation.ui.spec.ts",
+          "title": "F06-c committing a shortage count updates only its QA branch",
+          "project": "phase2-stock-counts"
+        },
+        {
+          "file": "stock-counts/count-variance.ui.spec.ts",
+          "title": "F06-b surplus quantity and cost variance",
+          "project": "phase2-stock-counts"
+        },
+        {
+          "file": "stock-counts/count-variance.ui.spec.ts",
+          "title": "F06-b shortage quantity and cost variance",
+          "project": "phase2-stock-counts"
+        },
+        {
+          "file": "stock-counts/initial-balance-reconciliation.ui.spec.ts",
+          "title": "F06-c commit first positive count for an active QA item without a branch balance",
+          "project": "phase2-stock-counts"
+        },
+        {
+          "file": "stock-counts/stock-counts-full-flow.ui.spec.ts",
+          "title": "Physical count entry variance and stock reconciliation full flow @full-flow",
+          "project": "phase2-stock-counts"
+        },
+        {
+          "file": "support/cleanup.teardown.ts",
+          "title": "audit Phase 2 write scope and log out QA session",
+          "project": "phase2-cleanup"
+        }
+      ]
+    },
+    {
+      "id": "phase2-pos-extensions",
+      "config": "playwright.phase2.config.ts",
+      "phase": 2,
+      "module": "pos-extensions",
+      "outcome": "COLLECTION PASS",
+      "exit": 0,
+      "totalCollected": 6,
+      "foreignPhaseCases": 0,
+      "errors": [],
+      "cases": [
+        {
+          "file": "support/auth.setup.ts",
+          "title": "authenticate Phase 2 QA workspace",
+          "project": "phase2-setup"
+        },
+        {
+          "file": "pos-extensions/formal-invoice.ui.spec.ts",
+          "title": "F08-k formal A4 invoice generation for a QA POS sale",
+          "project": "phase2-pos-extensions"
+        },
+        {
+          "file": "pos-extensions/hold-orders.ui.spec.ts",
+          "title": "F08-j hold a QA service cart and display it after reload",
+          "project": "phase2-pos-extensions"
+        },
+        {
+          "file": "pos-extensions/pos-extensions-full-flow.ui.spec.ts",
+          "title": "POS hold resume checkout and formal invoice full flow @full-flow",
+          "project": "phase2-pos-extensions"
+        },
+        {
+          "file": "pos-extensions/receipt-print.ui.spec.ts",
+          "title": "F08-k cash receipt matches the recorded QA sale and invokes printing",
+          "project": "phase2-pos-extensions"
+        },
+        {
+          "file": "support/cleanup.teardown.ts",
+          "title": "audit Phase 2 write scope and log out QA session",
+          "project": "phase2-cleanup"
+        }
+      ]
+    },
+    {
+      "id": "phase2-cash-register",
+      "config": "playwright.phase2.config.ts",
+      "phase": 2,
+      "module": "cash-register",
+      "outcome": "COLLECTION PASS",
+      "exit": 0,
+      "totalCollected": 12,
+      "foreignPhaseCases": 0,
+      "errors": [],
+      "cases": [
+        {
+          "file": "support/auth.setup.ts",
+          "title": "authenticate Phase 2 QA workspace",
+          "project": "phase2-setup"
+        },
+        {
+          "file": "cash-register/cash-movements.ui.spec.ts",
+          "title": "F09-b cash in with amount and reason",
+          "project": "phase2-cash-register"
+        },
+        {
+          "file": "cash-register/cash-movements.ui.spec.ts",
+          "title": "F09-b cash out with amount and reason",
+          "project": "phase2-cash-register"
+        },
+        {
+          "file": "cash-register/cash-register-full-flow.ui.spec.ts",
+          "title": "Register opening cash movements checkout reporting and closure full flow @full-flow",
+          "project": "phase2-cash-register"
+        },
+        {
+          "file": "cash-register/close-register.ui.spec.ts",
+          "title": "F09-c balanced drawer closure",
+          "project": "phase2-cash-register"
+        },
+        {
+          "file": "cash-register/close-register.ui.spec.ts",
+          "title": "F09-c overage calculation and confirmation",
+          "project": "phase2-cash-register"
+        },
+        {
+          "file": "cash-register/close-register.ui.spec.ts",
+          "title": "F09-c shortage calculation and confirmation",
+          "project": "phase2-cash-register"
+        },
+        {
+          "file": "cash-register/open-register.ui.spec.ts",
+          "title": "F09-a opening cash float and QA shift notes persist",
+          "project": "phase2-cash-register"
+        },
+        {
+          "file": "cash-register/reconciliation-history.ui.spec.ts",
+          "title": "F09-e own closed-shift reconciliation remains in history",
+          "project": "phase2-cash-register"
+        },
+        {
+          "file": "cash-register/shift-reports.ui.spec.ts",
+          "title": "F09-d mid-shift X-report content and printing",
+          "project": "phase2-cash-register"
+        },
+        {
+          "file": "cash-register/shift-reports.ui.spec.ts",
+          "title": "F09-d closed-shift Z-report content and printing",
+          "project": "phase2-cash-register"
+        },
+        {
+          "file": "support/cleanup.teardown.ts",
+          "title": "audit Phase 2 write scope and log out QA session",
+          "project": "phase2-cleanup"
+        }
+      ]
+    },
+    {
+      "id": "phase2-quotations",
+      "config": "playwright.phase2.config.ts",
+      "phase": 2,
+      "module": "quotations",
+      "outcome": "COLLECTION PASS",
+      "exit": 0,
+      "totalCollected": 8,
+      "foreignPhaseCases": 0,
+      "errors": [],
+      "cases": [
+        {
+          "file": "support/auth.setup.ts",
+          "title": "authenticate Phase 2 QA workspace",
+          "project": "phase2-setup"
+        },
+        {
+          "file": "quotations/commercial-terms.ui.spec.ts",
+          "title": "F11-b custom payment terms notes and individual line discounts",
+          "project": "phase2-quotations"
+        },
+        {
+          "file": "quotations/create-quotation.ui.spec.ts",
+          "title": "F11-a customer items negotiated price discount and expiry persist independently",
+          "project": "phase2-quotations"
+        },
+        {
+          "file": "quotations/invoice-conversion.ui.spec.ts",
+          "title": "F11-e accepted quotation exposes tax invoice conversion",
+          "project": "phase2-quotations"
+        },
+        {
+          "file": "quotations/pdf-print.ui.spec.ts",
+          "title": "F11-c saved quotation branded PDF and print entry point",
+          "project": "phase2-quotations"
+        },
+        {
+          "file": "quotations/quotations-full-flow.ui.spec.ts",
+          "title": "Quotation creation review status conversion full flow @full-flow",
+          "project": "phase2-quotations"
+        },
+        {
+          "file": "quotations/status-pipeline.ui.spec.ts",
+          "title": "F11-d saved draft exposes status pipeline",
+          "project": "phase2-quotations"
+        },
+        {
+          "file": "support/cleanup.teardown.ts",
+          "title": "audit Phase 2 write scope and log out QA session",
+          "project": "phase2-cleanup"
+        }
+      ]
+    },
+    {
+      "id": "phase2-credit-notes",
+      "config": "playwright.phase2.config.ts",
+      "phase": 2,
+      "module": "credit-notes",
+      "outcome": "COLLECTION PASS",
+      "exit": 0,
+      "totalCollected": 11,
+      "foreignPhaseCases": 0,
+      "errors": [],
+      "cases": [
+        {
+          "file": "support/auth.setup.ts",
+          "title": "authenticate Phase 2 QA workspace",
+          "project": "phase2-setup"
+        },
+        {
+          "file": "credit-notes/cash-refund.ui.spec.ts",
+          "title": "F13-d record partial and final QA cash refunds with independent saved-balance checks",
+          "project": "phase2-credit-notes"
+        },
+        {
+          "file": "credit-notes/credit-allocation.ui.spec.ts",
+          "title": "F13-d credit allocation and cash refund entry points",
+          "project": "phase2-credit-notes"
+        },
+        {
+          "file": "credit-notes/credit-notes-full-flow.ui.spec.ts",
+          "title": "Linked invoice credit creation allocation full flow @full-flow",
+          "project": "phase2-credit-notes"
+        },
+        {
+          "file": "credit-notes/inventory-restock.ui.spec.ts",
+          "title": "F13-c optional return to warehouse stock",
+          "project": "phase2-credit-notes"
+        },
+        {
+          "file": "credit-notes/issue-credit-note.ui.spec.ts",
+          "title": "F13-a save and reopen credit note linked to isolated QA invoice",
+          "project": "phase2-credit-notes"
+        },
+        {
+          "file": "credit-notes/pdf-print.ui.spec.ts",
+          "title": "F13-e official linked credit voucher print and PDF",
+          "project": "phase2-credit-notes"
+        },
+        {
+          "file": "credit-notes/release-debit-print.ui.spec.ts",
+          "title": "RET-002 debit-note list opens its authenticated printable document",
+          "project": "phase2-credit-notes"
+        },
+        {
+          "file": "credit-notes/release-legacy-debit.ui.spec.ts",
+          "title": "REL-DN-001 legacy debit 4 repairs product name SKU and string DTO identifiers",
+          "project": "phase2-credit-notes"
+        },
+        {
+          "file": "credit-notes/return-reasons.ui.spec.ts",
+          "title": "F13-b product return billing correction and concession reason logging",
+          "project": "phase2-credit-notes"
+        },
+        {
+          "file": "support/cleanup.teardown.ts",
+          "title": "audit Phase 2 write scope and log out QA session",
+          "project": "phase2-cleanup"
+        }
+      ]
+    },
+    {
+      "id": "phase2-purchase-orders",
+      "config": "playwright.phase2.config.ts",
+      "phase": 2,
+      "module": "purchase-orders",
+      "outcome": "COLLECTION PASS",
+      "exit": 0,
+      "totalCollected": 10,
+      "foreignPhaseCases": 0,
+      "errors": [],
+      "cases": [
+        {
+          "file": "support/auth.setup.ts",
+          "title": "authenticate Phase 2 QA workspace",
+          "project": "phase2-setup"
+        },
+        {
+          "file": "purchase-orders/create-purchase-order.ui.spec.ts",
+          "title": "F15-a supplier items costs delivery date currency and totals persist",
+          "project": "phase2-purchase-orders"
+        },
+        {
+          "file": "purchase-orders/create-purchase-order.ui.spec.ts",
+          "title": "F15-a select delivery warehouse or branch",
+          "project": "phase2-purchase-orders"
+        },
+        {
+          "file": "purchase-orders/fulfilment.ui.spec.ts",
+          "title": "F15-d partial then full receipt closes fulfillment",
+          "project": "phase2-purchase-orders"
+        },
+        {
+          "file": "purchase-orders/inactive-supplier-api.ui.spec.ts",
+          "title": "RET-004 API rejects an inactive QA supplier using a valid owned PO positive control",
+          "project": "phase2-purchase-orders"
+        },
+        {
+          "file": "purchase-orders/pdf-export.ui.spec.ts",
+          "title": "F15-c actual purchase order PDF export",
+          "project": "phase2-purchase-orders"
+        },
+        {
+          "file": "purchase-orders/purchase-orders-full-flow.ui.spec.ts",
+          "title": "Purchase order supplier approval partial and final receipt full flow @full-flow",
+          "project": "phase2-purchase-orders"
+        },
+        {
+          "file": "purchase-orders/status-lifecycle.ui.spec.ts",
+          "title": "F15-b draft approve and mark ordered without sending supplier email",
+          "project": "phase2-purchase-orders"
+        },
+        {
+          "file": "purchase-orders/supplier-order-tax.ui.spec.ts",
+          "title": "Release supplier-specific order uses an entered tax amount instead of flat ten percent",
+          "project": "phase2-purchase-orders"
+        },
+        {
+          "file": "support/cleanup.teardown.ts",
+          "title": "audit Phase 2 write scope and log out QA session",
+          "project": "phase2-cleanup"
+        }
+      ]
+    },
+    {
+      "id": "phase2-goods-receipts",
+      "config": "playwright.phase2.config.ts",
+      "phase": 2,
+      "module": "goods-receipts",
+      "outcome": "COLLECTION PASS",
+      "exit": 0,
+      "totalCollected": 10,
+      "foreignPhaseCases": 0,
+      "errors": [],
+      "cases": [
+        {
+          "file": "support/auth.setup.ts",
+          "title": "authenticate Phase 2 QA workspace",
+          "project": "phase2-setup"
+        },
+        {
+          "file": "goods-receipts/damage-shortages.ui.spec.ts",
+          "title": "F16-d rejected damaged quantity reason persistence and stock exclusion",
+          "project": "phase2-goods-receipts"
+        },
+        {
+          "file": "goods-receipts/goods-receipts-full-flow.ui.spec.ts",
+          "title": "Purchase order acceptance damage and stock receipt full flow @full-flow",
+          "project": "phase2-goods-receipts"
+        },
+        {
+          "file": "goods-receipts/inventory-increment.ui.spec.ts",
+          "title": "F16-c receipt increments warehouse stock and preserves other branch balances",
+          "project": "phase2-goods-receipts"
+        },
+        {
+          "file": "goods-receipts/partial-shipments.ui.spec.ts",
+          "title": "F16-b multiple deliveries retain received quantities and close outstanding balance",
+          "project": "phase2-goods-receipts"
+        },
+        {
+          "file": "goods-receipts/receive-goods.ui.spec.ts",
+          "title": "F16-a receive accepted items against an isolated approved QA purchase order",
+          "project": "phase2-goods-receipts"
+        },
+        {
+          "file": "goods-receipts/restock-cost.ui.spec.ts",
+          "title": "F16-a standalone Restock line and estimated total use the QA purchase cost",
+          "project": "phase2-goods-receipts"
+        },
+        {
+          "file": "goods-receipts/standalone-grn.ui.spec.ts",
+          "title": "F16-a separate no-PO GRN needs only supplier product and quantity",
+          "project": "phase2-goods-receipts"
+        },
+        {
+          "file": "goods-receipts/standalone-restock.ui.spec.ts",
+          "title": "F16-a standalone no-PO Restock adds only one QA item and preserves other branches",
+          "project": "phase2-goods-receipts"
+        },
+        {
+          "file": "support/cleanup.teardown.ts",
+          "title": "audit Phase 2 write scope and log out QA session",
+          "project": "phase2-cleanup"
+        }
+      ]
+    },
+    {
+      "id": "phase2-bills-payable",
+      "config": "playwright.phase2.config.ts",
+      "phase": 2,
+      "module": "bills-payable",
+      "outcome": "COLLECTION PASS",
+      "exit": 0,
+      "totalCollected": 8,
+      "foreignPhaseCases": 0,
+      "errors": [],
+      "cases": [
+        {
+          "file": "support/auth.setup.ts",
+          "title": "authenticate Phase 2 QA workspace",
+          "project": "phase2-setup"
+        },
+        {
+          "file": "bills-payable/bill-payments.ui.spec.ts",
+          "title": "F17-b record manual Cash Bank Transfer and Cheque installments to zero balance",
+          "project": "phase2-bills-payable"
+        },
+        {
+          "file": "bills-payable/bill-payments.ui.spec.ts",
+          "title": "F17-b record transaction reference with bank or cheque payment",
+          "project": "phase2-bills-payable"
+        },
+        {
+          "file": "bills-payable/bills-payable-full-flow.ui.spec.ts",
+          "title": "Supplier receipt bill and installments full flow @full-flow",
+          "project": "phase2-bills-payable"
+        },
+        {
+          "file": "bills-payable/create-vendor-bill.ui.spec.ts",
+          "title": "F17-a vendor bill linked to received PO with dates reference and balance",
+          "project": "phase2-bills-payable"
+        },
+        {
+          "file": "bills-payable/create-vendor-bill.ui.spec.ts",
+          "title": "F17-a direct QA supplier bill core persistence without a PO prerequisite",
+          "project": "phase2-bills-payable"
+        },
+        {
+          "file": "bills-payable/payables-aging.ui.spec.ts",
+          "title": "F17-c upcoming liability and overdue payable visibility",
+          "project": "phase2-bills-payable"
+        },
+        {
+          "file": "support/cleanup.teardown.ts",
+          "title": "audit Phase 2 write scope and log out QA session",
+          "project": "phase2-cleanup"
+        }
+      ]
+    },
+    {
+      "id": "phase2-supplier-history",
+      "config": "playwright.phase2.config.ts",
+      "phase": 2,
+      "module": "supplier-history",
+      "outcome": "COLLECTION PASS",
+      "exit": 0,
+      "totalCollected": 7,
+      "foreignPhaseCases": 0,
+      "errors": [],
+      "cases": [
+        {
+          "file": "support/auth.setup.ts",
+          "title": "authenticate Phase 2 QA workspace",
+          "project": "phase2-setup"
+        },
+        {
+          "file": "supplier-history/goods-receipts.ui.spec.ts",
+          "title": "F18-d supplier history retains received shipment linkage",
+          "project": "phase2-supplier-history"
+        },
+        {
+          "file": "supplier-history/outgoing-payments.ui.spec.ts",
+          "title": "F18-d supplier complete ledger includes an owned partial outgoing cash payment",
+          "project": "phase2-supplier-history"
+        },
+        {
+          "file": "supplier-history/purchase-orders.ui.spec.ts",
+          "title": "F18-d supplier history retains its own purchase order",
+          "project": "phase2-supplier-history"
+        },
+        {
+          "file": "supplier-history/supplier-history-full-flow.ui.spec.ts",
+          "title": "Supplier bill payment and transaction ledger full flow @full-flow",
+          "project": "phase2-supplier-history"
+        },
+        {
+          "file": "supplier-history/vendor-bills.ui.spec.ts",
+          "title": "F18-d supplier complete ledger includes an owned unpaid bill",
+          "project": "phase2-supplier-history"
+        },
+        {
+          "file": "support/cleanup.teardown.ts",
+          "title": "audit Phase 2 write scope and log out QA session",
+          "project": "phase2-cleanup"
+        }
+      ]
+    },
+    {
+      "id": "phase2-reports",
+      "config": "playwright.phase2.config.ts",
+      "phase": 2,
+      "module": "reports",
+      "outcome": "COLLECTION PASS",
+      "exit": 0,
+      "totalCollected": 13,
+      "foreignPhaseCases": 0,
+      "errors": [],
+      "cases": [
+        {
+          "file": "support/auth.setup.ts",
+          "title": "authenticate Phase 2 QA workspace",
+          "project": "phase2-setup"
+        },
+        {
+          "file": "reports/export-formats.ui.spec.ts",
+          "title": "F20-f actual CSV download arithmetic and browser export history",
+          "project": "phase2-reports"
+        },
+        {
+          "file": "reports/export-formats.ui.spec.ts",
+          "title": "F20-f standard report PDF export availability",
+          "project": "phase2-reports"
+        },
+        {
+          "file": "reports/export-formats.ui.spec.ts",
+          "title": "Reports honor the confirmed Rs currency prefix",
+          "project": "phase2-reports"
+        },
+        {
+          "file": "reports/inventory-valuation.ui.spec.ts",
+          "title": "F20-c complete inventory valuation at cost across catalogue",
+          "project": "phase2-reports"
+        },
+        {
+          "file": "reports/inventory-valuation.ui.spec.ts",
+          "title": "F20-c valuation includes newly counted later-page QA inventory",
+          "project": "phase2-reports"
+        },
+        {
+          "file": "reports/inventory-valuation.ui.spec.ts",
+          "title": "F20-c positive cost-value change from an owned QA branch adjustment",
+          "project": "phase2-reports"
+        },
+        {
+          "file": "reports/low-stock.ui.spec.ts",
+          "title": "F20-d complete depleted and critical stock report",
+          "project": "phase2-reports"
+        },
+        {
+          "file": "reports/product-performance.ui.spec.ts",
+          "title": "F20-b top sellers quantities and revenue contribution report",
+          "project": "phase2-reports"
+        },
+        {
+          "file": "reports/reports-full-flow.ui.spec.ts",
+          "title": "Standard reporting and actual export full flow @full-flow",
+          "project": "phase2-reports"
+        },
+        {
+          "file": "reports/sales-summary.ui.spec.ts",
+          "title": "F20-a sales date range payment method cashier and branch dimensions",
+          "project": "phase2-reports"
+        },
+        {
+          "file": "reports/tax-vat.ui.spec.ts",
+          "title": "F20-e standard zero-rated and net VAT fiscal report",
+          "project": "phase2-reports"
+        },
+        {
+          "file": "support/cleanup.teardown.ts",
+          "title": "audit Phase 2 write scope and log out QA session",
+          "project": "phase2-cleanup"
+        }
+      ]
+    },
+    {
+      "id": "phase2-document-templates",
+      "config": "playwright.phase2.config.ts",
+      "phase": 2,
+      "module": "document-templates",
+      "outcome": "COLLECTION PASS",
+      "exit": 0,
+      "totalCollected": 17,
+      "foreignPhaseCases": 0,
+      "errors": [],
+      "cases": [
+        {
+          "file": "support/auth.setup.ts",
+          "title": "authenticate Phase 2 QA workspace",
+          "project": "phase2-setup"
+        },
+        {
+          "file": "document-templates/brand-theme.ui.spec.ts",
+          "title": "F22-a primary and secondary brand theme controls",
+          "project": "phase2-document-templates"
+        },
+        {
+          "file": "document-templates/brand-theme.ui.spec.ts",
+          "title": "F22-a choose and display an unsaved company logo while preserving saved settings",
+          "project": "phase2-document-templates"
+        },
+        {
+          "file": "document-templates/brand-theme.ui.spec.ts",
+          "title": "F22-a saved primary theme applies to a newly generated actual QA invoice",
+          "project": "phase2-document-templates"
+        },
+        {
+          "file": "document-templates/document-templates-full-flow.ui.spec.ts",
+          "title": "Document theme content presets preview and actual invoice full flow @full-flow",
+          "project": "phase2-document-templates"
+        },
+        {
+          "file": "document-templates/header-footer.ui.spec.ts",
+          "title": "F22-b bank terms legal reference header and footer persist",
+          "project": "phase2-document-templates"
+        },
+        {
+          "file": "document-templates/live-preview.ui.spec.ts",
+          "title": "F22-d live notes font and watermark preview before save",
+          "project": "phase2-document-templates"
+        },
+        {
+          "file": "document-templates/release-contrast.ui.spec.ts",
+          "title": "P2-DOC-004 Classic dark rendered borders and text contrast #17675e",
+          "project": "phase2-document-templates"
+        },
+        {
+          "file": "document-templates/release-contrast.ui.spec.ts",
+          "title": "P2-DOC-004 Classic dark rendered borders and text contrast #15b8a6",
+          "project": "phase2-document-templates"
+        },
+        {
+          "file": "document-templates/release-custom-fonts.ui.spec.ts",
+          "title": "MVP-FONT upload two fonts in Settings and persist font-capable service fields",
+          "project": "phase2-document-templates"
+        },
+        {
+          "file": "document-templates/release-custom-fonts.ui.spec.ts",
+          "title": "MVP-FONT invoice custom text retains selected fonts on web and exported PDF",
+          "project": "phase2-document-templates"
+        },
+        {
+          "file": "document-templates/release-custom-fonts.ui.spec.ts",
+          "title": "MVP-FONT quotation custom text retains selected fonts on web and exported PDF",
+          "project": "phase2-document-templates"
+        },
+        {
+          "file": "document-templates/release-pdf-precedence.ui.spec.ts",
+          "title": "RET-002 PDF fallback builder precedence whitespace and saved-template isolation",
+          "project": "phase2-document-templates"
+        },
+        {
+          "file": "document-templates/release-pdf-precedence.ui.spec.ts",
+          "title": "RET-002 till-generated internal invoice notes remain absent from customer PDF",
+          "project": "phase2-document-templates"
+        },
+        {
+          "file": "document-templates/template-presets.ui.spec.ts",
+          "title": "F22-c Modern and Classic style persistence",
+          "project": "phase2-document-templates"
+        },
+        {
+          "file": "document-templates/template-presets.ui.spec.ts",
+          "title": "F22-c invoice quotation and 80mm thermal document presets",
+          "project": "phase2-document-templates"
+        },
+        {
+          "file": "support/cleanup.teardown.ts",
+          "title": "audit Phase 2 write scope and log out QA session",
+          "project": "phase2-cleanup"
+        }
+      ]
+    },
+    {
+      "id": "phase2-users-rbac",
+      "config": "playwright.phase2.config.ts",
+      "phase": 2,
+      "module": "users-rbac",
+      "outcome": "COLLECTION PASS",
+      "exit": 0,
+      "totalCollected": 9,
+      "foreignPhaseCases": 0,
+      "errors": [],
+      "cases": [
+        {
+          "file": "support/auth.setup.ts",
+          "title": "authenticate Phase 2 QA workspace",
+          "project": "phase2-setup"
+        },
+        {
+          "file": "users-rbac/access-revocation.ui.spec.ts",
+          "title": "F23-c MOCK member suspend reactivate and remove UI",
+          "project": "phase2-users-rbac"
+        },
+        {
+          "file": "users-rbac/branch-scoping.ui.spec.ts",
+          "title": "F23-e MOCK Manager branch-assignment UI inventory",
+          "project": "phase2-users-rbac"
+        },
+        {
+          "file": "users-rbac/invite-join.ui.spec.ts",
+          "title": "F23-a MOCK invitation payload pending list and fake join URL handoff",
+          "project": "phase2-users-rbac"
+        },
+        {
+          "file": "users-rbac/invite-join.ui.spec.ts",
+          "title": "F23-a MOCK invitation resend and revoke UI",
+          "project": "phase2-users-rbac"
+        },
+        {
+          "file": "users-rbac/predefined-roles.ui.spec.ts",
+          "title": "F23-d live owner invitation role choices without sending invitation",
+          "project": "phase2-users-rbac"
+        },
+        {
+          "file": "users-rbac/profile-edit.ui.spec.ts",
+          "title": "F23-b MOCK member role edit and profile/password action inventory",
+          "project": "phase2-users-rbac"
+        },
+        {
+          "file": "users-rbac/users-rbac-full-flow.ui.spec.ts",
+          "title": "MOCK invitation fake join role suspend reactivate remove full flow @full-flow",
+          "project": "phase2-users-rbac"
+        },
+        {
+          "file": "support/cleanup.teardown.ts",
+          "title": "audit Phase 2 write scope and log out QA session",
+          "project": "phase2-cleanup"
+        }
+      ]
+    },
+    {
+      "id": "phase2-audit-logs",
+      "config": "playwright.phase2.config.ts",
+      "phase": 2,
+      "module": "audit-logs",
+      "outcome": "COLLECTION PASS",
+      "exit": 0,
+      "totalCollected": 11,
+      "foreignPhaseCases": 0,
+      "errors": [],
+      "cases": [
+        {
+          "file": "support/auth.setup.ts",
+          "title": "authenticate Phase 2 QA workspace",
+          "project": "phase2-setup"
+        },
+        {
+          "file": "audit-logs/activity-stream.ui.spec.ts",
+          "title": "F25-a audit record creation with actor module timestamp and QA reference",
+          "project": "phase2-audit-logs"
+        },
+        {
+          "file": "audit-logs/activity-stream.ui.spec.ts",
+          "title": "F25-a audit record modification in an isolated QA writer window",
+          "project": "phase2-audit-logs"
+        },
+        {
+          "file": "audit-logs/activity-stream.ui.spec.ts",
+          "title": "F25-a audit deletion of a newly owned unused unpaid QA bill",
+          "project": "phase2-audit-logs"
+        },
+        {
+          "file": "audit-logs/activity-stream.ui.spec.ts",
+          "title": "F25-a log a real standard product CSV export operation",
+          "project": "phase2-audit-logs"
+        },
+        {
+          "file": "audit-logs/audit-logs-full-flow.ui.spec.ts",
+          "title": "QA creation modification deletion export and fresh audit full flow @full-flow",
+          "project": "phase2-audit-logs"
+        },
+        {
+          "file": "audit-logs/filter-search.ui.spec.ts",
+          "title": "F25-b Products module filter returns matching persisted entries",
+          "project": "phase2-audit-logs"
+        },
+        {
+          "file": "audit-logs/filter-search.ui.spec.ts",
+          "title": "F25-b user text search returns matching persisted audit entries",
+          "project": "phase2-audit-logs"
+        },
+        {
+          "file": "audit-logs/filter-search.ui.spec.ts",
+          "title": "F25-b user module and action-type filter controls",
+          "project": "phase2-audit-logs"
+        },
+        {
+          "file": "audit-logs/filter-search.ui.spec.ts",
+          "title": "F25-b explicit custom date range filtering",
+          "project": "phase2-audit-logs"
+        },
+        {
+          "file": "support/cleanup.teardown.ts",
+          "title": "audit Phase 2 write scope and log out QA session",
+          "project": "phase2-cleanup"
+        }
+      ]
+    },
+    {
+      "id": "phase2-notifications",
+      "config": "playwright.phase2.config.ts",
+      "phase": 2,
+      "module": "notifications",
+      "outcome": "COLLECTION PASS",
+      "exit": 0,
+      "totalCollected": 9,
+      "foreignPhaseCases": 0,
+      "errors": [],
+      "cases": [
+        {
+          "file": "support/auth.setup.ts",
+          "title": "authenticate Phase 2 QA workspace",
+          "project": "phase2-setup"
+        },
+        {
+          "file": "notifications/notification-center.ui.spec.ts",
+          "title": "F29-a header bell unread badge panel and full-center navigation",
+          "project": "phase2-notifications"
+        },
+        {
+          "file": "notifications/notification-center.ui.spec.ts",
+          "title": "F29-a own new alert display read persistence and linked product navigation",
+          "project": "phase2-notifications"
+        },
+        {
+          "file": "notifications/notification-center.ui.spec.ts",
+          "title": "F29-a notification type and priority filtering",
+          "project": "phase2-notifications"
+        },
+        {
+          "file": "notifications/notifications-full-flow.ui.spec.ts",
+          "title": "QA stock alerts read action overdue invoice and filter full flow @full-flow",
+          "project": "phase2-notifications"
+        },
+        {
+          "file": "notifications/overdue-invoices.ui.spec.ts",
+          "title": "F29-c immediate overdue alert for a newly issued unpaid past-due QA invoice",
+          "project": "phase2-notifications"
+        },
+        {
+          "file": "notifications/stock-alerts.ui.spec.ts",
+          "title": "F29-b immediate low-stock alert from a unique threshold-crossing adjustment",
+          "project": "phase2-notifications"
+        },
+        {
+          "file": "notifications/stock-alerts.ui.spec.ts",
+          "title": "F29-b immediate out-of-stock alert from a unique zero-stock adjustment",
+          "project": "phase2-notifications"
+        },
+        {
+          "file": "support/cleanup.teardown.ts",
+          "title": "audit Phase 2 write scope and log out QA session",
+          "project": "phase2-cleanup"
+        }
+      ]
+    },
+    {
+      "id": "phase3-dashboard",
+      "config": "playwright.phase3.config.ts",
+      "phase": 3,
+      "module": "dashboard",
+      "outcome": "COLLECTION PASS",
+      "exit": 0,
+      "totalCollected": 5,
+      "foreignPhaseCases": 0,
+      "errors": [],
+      "cases": [
+        {
+          "file": "support/auth.setup.ts",
+          "title": "authenticate Phase 3 QA workspace",
+          "project": "phase3-setup"
+        },
+        {
+          "file": "dashboard/features.ui.spec.ts",
+          "title": "F01-b-P3 current/prior period comparisons and calculation controls",
+          "project": "phase3-dashboard"
+        },
+        {
+          "file": "dashboard/nov25-discovery.ui.spec.ts",
+          "title": "NOV25 support discover new feature forms without mutations",
+          "project": "phase3-dashboard"
+        },
+        {
+          "file": "dashboard/nov25-retest.ui.spec.ts",
+          "title": "NOV25 DASH-001 comparison request response and native display",
+          "project": "phase3-dashboard"
+        },
+        {
+          "file": "support/cleanup.teardown.ts",
+          "title": "audit Phase 3 scope and end only the QA session",
+          "project": "phase3-cleanup"
+        }
+      ]
+    },
+    {
+      "id": "phase3-products",
+      "config": "playwright.phase3.config.ts",
+      "phase": 3,
+      "module": "products",
+      "outcome": "COLLECTION PASS",
+      "exit": 0,
+      "totalCollected": 8,
+      "foreignPhaseCases": 0,
+      "errors": [],
+      "cases": [
+        {
+          "file": "support/auth.setup.ts",
+          "title": "authenticate Phase 3 QA workspace",
+          "project": "phase3-setup"
+        },
+        {
+          "file": "products/archive-audit.ui.spec.ts",
+          "title": "support inspect and recover all branches of archived owned BOM fixtures",
+          "project": "phase3-products"
+        },
+        {
+          "file": "products/branch-boundary.ui.spec.ts",
+          "title": "F02-k bundle component shortage in the actual sale branch",
+          "project": "phase3-products"
+        },
+        {
+          "file": "products/features.ui.spec.ts",
+          "title": "F02-a-P3 serialized unit assignment and unit identity controls",
+          "project": "phase3-products"
+        },
+        {
+          "file": "products/features.ui.spec.ts",
+          "title": "F02-k bundle recipe persistence availability validation and component sale deduction",
+          "project": "phase3-products"
+        },
+        {
+          "file": "products/features.ui.spec.ts",
+          "title": "F02-l category-defined dynamic field schema management",
+          "project": "phase3-products"
+        },
+        {
+          "file": "products/nov25-retest.ui.spec.ts",
+          "title": "NOV25 PROD-005 category schema inheritance values persistence and validation",
+          "project": "phase3-products"
+        },
+        {
+          "file": "support/cleanup.teardown.ts",
+          "title": "audit Phase 3 scope and end only the QA session",
+          "project": "phase3-cleanup"
+        }
+      ]
+    },
+    {
+      "id": "phase3-stores",
+      "config": "playwright.phase3.config.ts",
+      "phase": 3,
+      "module": "stores",
+      "outcome": "COLLECTION PASS",
+      "exit": 0,
+      "totalCollected": 3,
+      "foreignPhaseCases": 0,
+      "errors": [],
+      "cases": [
+        {
+          "file": "support/auth.setup.ts",
+          "title": "authenticate Phase 3 QA workspace",
+          "project": "phase3-setup"
+        },
+        {
+          "file": "stores/features.ui.spec.ts",
+          "title": "F03-g comparative branch inventory and period-scoped sales analytics",
+          "project": "phase3-stores"
+        },
+        {
+          "file": "support/cleanup.teardown.ts",
+          "title": "audit Phase 3 scope and end only the QA session",
+          "project": "phase3-cleanup"
+        }
+      ]
+    },
+    {
+      "id": "phase3-adjustments",
+      "config": "playwright.phase3.config.ts",
+      "phase": 3,
+      "module": "adjustments",
+      "outcome": "COLLECTION PASS",
+      "exit": 0,
+      "totalCollected": 3,
+      "foreignPhaseCases": 0,
+      "errors": [],
+      "cases": [
+        {
+          "file": "support/auth.setup.ts",
+          "title": "authenticate Phase 3 QA workspace",
+          "project": "phase3-setup"
+        },
+        {
+          "file": "adjustments/features.ui.spec.ts",
+          "title": "F04-e multi-item batch voucher availability API atomicity and audit persistence",
+          "project": "phase3-adjustments"
+        },
+        {
+          "file": "support/cleanup.teardown.ts",
+          "title": "audit Phase 3 scope and end only the QA session",
+          "project": "phase3-cleanup"
+        }
+      ]
+    },
+    {
+      "id": "phase3-transfers",
+      "config": "playwright.phase3.config.ts",
+      "phase": 3,
+      "module": "transfers",
+      "outcome": "COLLECTION PASS",
+      "exit": 0,
+      "totalCollected": 7,
+      "foreignPhaseCases": 0,
+      "errors": [],
+      "cases": [
+        {
+          "file": "support/auth.setup.ts",
+          "title": "authenticate Phase 3 QA workspace",
+          "project": "phase3-setup"
+        },
+        {
+          "file": "transfers/features.ui.spec.ts",
+          "title": "F05-e F05-f manifests and discrepancy workflow at every transfer stage",
+          "project": "phase3-transfers"
+        },
+        {
+          "file": "transfers/nov25-retest.ui.spec.ts",
+          "title": "NOV25 support recover interrupted ledger-owned transfers",
+          "project": "phase3-transfers"
+        },
+        {
+          "file": "transfers/nov25-retest.ui.spec.ts",
+          "title": "NOV25 TRF-001 TRF-002 stage PDFs discrepancy receipt and manager resolution",
+          "project": "phase3-transfers"
+        },
+        {
+          "file": "transfers/nov28-retest.ui.spec.ts",
+          "title": "NOV28 support recover interrupted ledger-owned transfers",
+          "project": "phase3-transfers"
+        },
+        {
+          "file": "transfers/nov28-retest.ui.spec.ts",
+          "title": "NOV28 TRF-001 TRF-002 stage PDFs discrepancy receipt and manager resolution",
+          "project": "phase3-transfers"
+        },
+        {
+          "file": "support/cleanup.teardown.ts",
+          "title": "audit Phase 3 scope and end only the QA session",
+          "project": "phase3-cleanup"
+        }
+      ]
+    },
+    {
+      "id": "phase3-stock-counts",
+      "config": "playwright.phase3.config.ts",
+      "phase": 3,
+      "module": "stock-counts",
+      "outcome": "COLLECTION PASS",
+      "exit": 0,
+      "totalCollected": 6,
+      "foreignPhaseCases": 0,
+      "errors": [],
+      "cases": [
+        {
+          "file": "support/auth.setup.ts",
+          "title": "authenticate Phase 3 QA workspace",
+          "project": "phase3-setup"
+        },
+        {
+          "file": "stock-counts/features.ui.spec.ts",
+          "title": "F06-d scheduled category cycle audit controls",
+          "project": "phase3-stock-counts"
+        },
+        {
+          "file": "stock-counts/features.ui.spec.ts",
+          "title": "F06-e software barcode counting in a disposable draft",
+          "project": "phase3-stock-counts"
+        },
+        {
+          "file": "stock-counts/nov25-retest.ui.spec.ts",
+          "title": "NOV25 COUNT-001 category scope frozen sheet and inactive recurring schedule",
+          "project": "phase3-stock-counts"
+        },
+        {
+          "file": "stock-counts/nov25-retest.ui.spec.ts",
+          "title": "NOV25 COUNT-002 scan target resolves SKU increments count and rejects unknown scan",
+          "project": "phase3-stock-counts"
+        },
+        {
+          "file": "support/cleanup.teardown.ts",
+          "title": "audit Phase 3 scope and end only the QA session",
+          "project": "phase3-cleanup"
+        }
+      ]
+    },
+    {
+      "id": "phase3-shelf-life",
+      "config": "playwright.phase3.config.ts",
+      "phase": 3,
+      "module": "shelf-life",
+      "outcome": "COLLECTION PASS",
+      "exit": 0,
+      "totalCollected": 8,
+      "foreignPhaseCases": 0,
+      "errors": [],
+      "cases": [
+        {
+          "file": "support/auth.setup.ts",
+          "title": "authenticate Phase 3 QA workspace",
+          "project": "phase3-setup"
+        },
+        {
+          "file": "shelf-life/features.ui.spec.ts",
+          "title": "F07-a b c d e batch dates warnings allocation and disposal workflow",
+          "project": "phase3-shelf-life"
+        },
+        {
+          "file": "shelf-life/features.ui.spec.ts",
+          "title": "F07-b batch quantity rejects zero and negative values, preserves no record, then accepts a valid quantity",
+          "project": "phase3-shelf-life"
+        },
+        {
+          "file": "shelf-life/nov25-retest.ui.spec.ts",
+          "title": "NOV25 EXP-003 expired disposal approval stock value ledger and duplicate prevention",
+          "project": "phase3-shelf-life"
+        },
+        {
+          "file": "shelf-life/nov28-concurrency.ui.spec.ts",
+          "title": "NOV28 concurrent disposal cannot consume the same batch quantity twice",
+          "project": "phase3-shelf-life"
+        },
+        {
+          "file": "shelf-life/nov28-retest.ui.spec.ts",
+          "title": "NOV28 EXP-003 expired disposal approval stock value ledger and duplicate prevention",
+          "project": "phase3-shelf-life"
+        },
+        {
+          "file": "shelf-life/priority.ui.spec.ts",
+          "title": "F07-d allocation priority with opposed receipt/expiry order and first-lot exhaustion",
+          "project": "phase3-shelf-life"
+        },
+        {
+          "file": "support/cleanup.teardown.ts",
+          "title": "audit Phase 3 scope and end only the QA session",
+          "project": "phase3-cleanup"
+        }
+      ]
+    },
+    {
+      "id": "phase3-pos",
+      "config": "playwright.phase3.config.ts",
+      "phase": 3,
+      "module": "pos",
+      "outcome": "COLLECTION PASS",
+      "exit": 0,
+      "totalCollected": 5,
+      "foreignPhaseCases": 0,
+      "errors": [],
+      "cases": [
+        {
+          "file": "support/auth.setup.ts",
+          "title": "authenticate Phase 3 QA workspace",
+          "project": "phase3-setup"
+        },
+        {
+          "file": "pos/features.ui.spec.ts",
+          "title": "F08-l offline cash sale durability and reconnect prerequisite",
+          "project": "phase3-pos"
+        },
+        {
+          "file": "pos/features.ui.spec.ts",
+          "title": "F08-m POS loyalty redemption controls",
+          "project": "phase3-pos"
+        },
+        {
+          "file": "pos/nov25-retest.ui.spec.ts",
+          "title": "NOV25 POS-001 offline IndexedDB persistence reconnect sync and idempotent replay",
+          "project": "phase3-pos"
+        },
+        {
+          "file": "support/cleanup.teardown.ts",
+          "title": "audit Phase 3 scope and end only the QA session",
+          "project": "phase3-cleanup"
+        }
+      ]
+    },
+    {
+      "id": "phase3-order-queue",
+      "config": "playwright.phase3.config.ts",
+      "phase": 3,
+      "module": "order-queue",
+      "outcome": "COLLECTION PASS",
+      "exit": 0,
+      "totalCollected": 4,
+      "foreignPhaseCases": 0,
+      "errors": [],
+      "cases": [
+        {
+          "file": "support/auth.setup.ts",
+          "title": "authenticate Phase 3 QA workspace",
+          "project": "phase3-setup"
+        },
+        {
+          "file": "order-queue/features.ui.spec.ts",
+          "title": "F10-a b c owned processing order live states assignment and ticket printing",
+          "project": "phase3-order-queue"
+        },
+        {
+          "file": "order-queue/nov25-retest.ui.spec.ts",
+          "title": "NOV25 QUEUE-001 QUEUE-002 technician station assignment persistence history and work ticket",
+          "project": "phase3-order-queue"
+        },
+        {
+          "file": "support/cleanup.teardown.ts",
+          "title": "audit Phase 3 scope and end only the QA session",
+          "project": "phase3-cleanup"
+        }
+      ]
+    },
+    {
+      "id": "phase3-invoicing",
+      "config": "playwright.phase3.config.ts",
+      "phase": 3,
+      "module": "invoicing",
+      "outcome": "COLLECTION PASS",
+      "exit": 0,
+      "totalCollected": 5,
+      "foreignPhaseCases": 0,
+      "errors": [],
+      "cases": [
+        {
+          "file": "support/auth.setup.ts",
+          "title": "authenticate Phase 3 QA workspace",
+          "project": "phase3-setup"
+        },
+        {
+          "file": "invoicing/features.ui.spec.ts",
+          "title": "F12-f g h recurring invoice currency and automated reminder controls",
+          "project": "phase3-invoicing"
+        },
+        {
+          "file": "invoicing/nov25-retest.ui.spec.ts",
+          "title": "NOV25 INV-001 current-period recurring generation history and repeat-run protection",
+          "project": "phase3-invoicing"
+        },
+        {
+          "file": "invoicing/nov25-retest.ui.spec.ts",
+          "title": "NOV25 INV-002 foreign currency rate persistence base amounts and aggregate delta",
+          "project": "phase3-invoicing"
+        },
+        {
+          "file": "support/cleanup.teardown.ts",
+          "title": "audit Phase 3 scope and end only the QA session",
+          "project": "phase3-cleanup"
+        }
+      ]
+    },
+    {
+      "id": "phase3-credit-notes",
+      "config": "playwright.phase3.config.ts",
+      "phase": 3,
+      "module": "credit-notes",
+      "outcome": "COLLECTION PASS",
+      "exit": 0,
+      "totalCollected": 5,
+      "foreignPhaseCases": 0,
+      "errors": [],
+      "cases": [
+        {
+          "file": "support/auth.setup.ts",
+          "title": "authenticate Phase 3 QA workspace",
+          "project": "phase3-setup"
+        },
+        {
+          "file": "credit-notes/00-recovery.ui.spec.ts",
+          "title": "recover stock added by the two earlier owned standalone credit attempts",
+          "project": "phase3-credit-notes"
+        },
+        {
+          "file": "credit-notes/features.ui.spec.ts",
+          "title": "F13-f standalone credit note persists without invoice reference",
+          "project": "phase3-credit-notes"
+        },
+        {
+          "file": "credit-notes/features.ui.spec.ts",
+          "title": "P3-CN-002 native issue preserves correction stock and restocks returns only once",
+          "project": "phase3-credit-notes"
+        },
+        {
+          "file": "support/cleanup.teardown.ts",
+          "title": "audit Phase 3 scope and end only the QA session",
+          "project": "phase3-cleanup"
+        }
+      ]
+    },
+    {
+      "id": "phase3-debit-notes",
+      "config": "playwright.phase3.config.ts",
+      "phase": 3,
+      "module": "debit-notes",
+      "outcome": "COLLECTION PASS",
+      "exit": 0,
+      "totalCollected": 3,
+      "foreignPhaseCases": 0,
+      "errors": [],
+      "cases": [
+        {
+          "file": "support/auth.setup.ts",
+          "title": "authenticate Phase 3 QA workspace",
+          "project": "phase3-setup"
+        },
+        {
+          "file": "debit-notes/features.ui.spec.ts",
+          "title": "F14-a b c linked supplemental note amount identity and printable PDF",
+          "project": "phase3-debit-notes"
+        },
+        {
+          "file": "support/cleanup.teardown.ts",
+          "title": "audit Phase 3 scope and end only the QA session",
+          "project": "phase3-cleanup"
+        }
+      ]
+    },
+    {
+      "id": "phase3-purchase-orders",
+      "config": "playwright.phase3.config.ts",
+      "phase": 3,
+      "module": "purchase-orders",
+      "outcome": "COLLECTION PASS",
+      "exit": 0,
+      "totalCollected": 5,
+      "foreignPhaseCases": 0,
+      "errors": [],
+      "cases": [
+        {
+          "file": "support/auth.setup.ts",
+          "title": "authenticate Phase 3 QA workspace",
+          "project": "phase3-setup"
+        },
+        {
+          "file": "purchase-orders/features.ui.spec.ts",
+          "title": "F15-e automated reorder controls",
+          "project": "phase3-purchase-orders"
+        },
+        {
+          "file": "purchase-orders/features.ui.spec.ts",
+          "title": "F15-f direct supplier email action across PO states",
+          "project": "phase3-purchase-orders"
+        },
+        {
+          "file": "purchase-orders/nov25-retest.ui.spec.ts",
+          "title": "NOV25 PO-001 automatic draft reorder grouping quantity history and repeat-run protection",
+          "project": "phase3-purchase-orders"
+        },
+        {
+          "file": "support/cleanup.teardown.ts",
+          "title": "audit Phase 3 scope and end only the QA session",
+          "project": "phase3-cleanup"
+        }
+      ]
+    },
+    {
+      "id": "phase3-goods-receipts",
+      "config": "playwright.phase3.config.ts",
+      "phase": 3,
+      "module": "goods-receipts",
+      "outcome": "COLLECTION PASS",
+      "exit": 0,
+      "totalCollected": 6,
+      "foreignPhaseCases": 0,
+      "errors": [],
+      "cases": [
+        {
+          "file": "support/auth.setup.ts",
+          "title": "authenticate Phase 3 QA workspace",
+          "project": "phase3-setup"
+        },
+        {
+          "file": "goods-receipts/features.ui.spec.ts",
+          "title": "F07-a F16-e receiving lot and expiry capture",
+          "project": "phase3-goods-receipts"
+        },
+        {
+          "file": "goods-receipts/nov25-retest.ui.spec.ts",
+          "title": "NOV25 support recover interrupted owned serialized receipt fixture",
+          "project": "phase3-goods-receipts"
+        },
+        {
+          "file": "goods-receipts/nov25-retest.ui.spec.ts",
+          "title": "NOV25 GRN-001 PROD-001 receiving with lots optional lots serial trace POS invoice and adjustment",
+          "project": "phase3-goods-receipts"
+        },
+        {
+          "file": "goods-receipts/nov25-retest.ui.spec.ts",
+          "title": "NOV25 GRN-001 native nonserial lots expiry linkage and legacy no-lot receiving",
+          "project": "phase3-goods-receipts"
+        },
+        {
+          "file": "support/cleanup.teardown.ts",
+          "title": "audit Phase 3 scope and end only the QA session",
+          "project": "phase3-cleanup"
+        }
+      ]
+    },
+    {
+      "id": "phase3-bills-payable",
+      "config": "playwright.phase3.config.ts",
+      "phase": 3,
+      "module": "bills-payable",
+      "outcome": "COLLECTION PASS",
+      "exit": 0,
+      "totalCollected": 4,
+      "foreignPhaseCases": 0,
+      "errors": [],
+      "cases": [
+        {
+          "file": "support/auth.setup.ts",
+          "title": "authenticate Phase 3 QA workspace",
+          "project": "phase3-setup"
+        },
+        {
+          "file": "bills-payable/features.ui.spec.ts",
+          "title": "F17-d three-way bill matching workflow",
+          "project": "phase3-bills-payable"
+        },
+        {
+          "file": "bills-payable/nov25-retest.ui.spec.ts",
+          "title": "NOV25 PO-002 AP-001 supplier email composer validation and three-way match variance approval",
+          "project": "phase3-bills-payable"
+        },
+        {
+          "file": "support/cleanup.teardown.ts",
+          "title": "audit Phase 3 scope and end only the QA session",
+          "project": "phase3-cleanup"
+        }
+      ]
+    },
+    {
+      "id": "phase3-suppliers",
+      "config": "playwright.phase3.config.ts",
+      "phase": 3,
+      "module": "suppliers",
+      "outcome": "COLLECTION PASS",
+      "exit": 0,
+      "totalCollected": 5,
+      "foreignPhaseCases": 0,
+      "errors": [],
+      "cases": [
+        {
+          "file": "support/auth.setup.ts",
+          "title": "authenticate Phase 3 QA workspace",
+          "project": "phase3-setup"
+        },
+        {
+          "file": "suppliers/features.ui.spec.ts",
+          "title": "F18-e supplier catalogue and preferred SKU management",
+          "project": "phase3-suppliers"
+        },
+        {
+          "file": "suppliers/features.ui.spec.ts",
+          "title": "F18-f supplier account statement export contents",
+          "project": "phase3-suppliers"
+        },
+        {
+          "file": "suppliers/preferred-skus.ui.spec.ts",
+          "title": "F18-e supplier SKU mapping persistence catalogue search and detach",
+          "project": "phase3-suppliers"
+        },
+        {
+          "file": "support/cleanup.teardown.ts",
+          "title": "audit Phase 3 scope and end only the QA session",
+          "project": "phase3-cleanup"
+        }
+      ]
+    },
+    {
+      "id": "phase3-customers",
+      "config": "playwright.phase3.config.ts",
+      "phase": 3,
+      "module": "customers",
+      "outcome": "COLLECTION PASS",
+      "exit": 0,
+      "totalCollected": 7,
+      "foreignPhaseCases": 0,
+      "errors": [],
+      "cases": [
+        {
+          "file": "support/auth.setup.ts",
+          "title": "authenticate Phase 3 QA workspace",
+          "project": "phase3-setup"
+        },
+        {
+          "file": "customers/features.ui.spec.ts",
+          "title": "F19-e groups tiers and F19-f credit ceiling configuration",
+          "project": "phase3-customers"
+        },
+        {
+          "file": "customers/fix-retest.ui.spec.ts",
+          "title": "P3-CUST-002 credit enable limit expiry persist through native create and edit",
+          "project": "phase3-customers"
+        },
+        {
+          "file": "customers/fix-retest.ui.spec.ts",
+          "title": "MVP-LOOKUP-001 MVP-CUST-001 later-page active customer search and inactive exclusion on Invoice and Quotation",
+          "project": "phase3-customers"
+        },
+        {
+          "file": "customers/fix-retest.ui.spec.ts",
+          "title": "MVP-CUST-001 Invoice and Quotation refuse a customer deactivated after selection",
+          "project": "phase3-customers"
+        },
+        {
+          "file": "customers/nov25-retest.ui.spec.ts",
+          "title": "NOV25 POS-002 CUST-001 automatic group discount loyalty earn redeem and server controls",
+          "project": "phase3-customers"
+        },
+        {
+          "file": "support/cleanup.teardown.ts",
+          "title": "audit Phase 3 scope and end only the QA session",
+          "project": "phase3-cleanup"
+        }
+      ]
+    },
+    {
+      "id": "phase3-reports",
+      "config": "playwright.phase3.config.ts",
+      "phase": 3,
+      "module": "reports",
+      "outcome": "COLLECTION PASS",
+      "exit": 0,
+      "totalCollected": 7,
+      "foreignPhaseCases": 0,
+      "errors": [],
+      "cases": [
+        {
+          "file": "support/auth.setup.ts",
+          "title": "authenticate Phase 3 QA workspace",
+          "project": "phase3-setup"
+        },
+        {
+          "file": "reports/features.ui.spec.ts",
+          "title": "F20-g profit arithmetic and net margin availability",
+          "project": "phase3-reports"
+        },
+        {
+          "file": "reports/features.ui.spec.ts",
+          "title": "F20-h stock movement ledger records a controlled stock delta",
+          "project": "phase3-reports"
+        },
+        {
+          "file": "reports/features.ui.spec.ts",
+          "title": "F20-i debtor bucket arithmetic and creditor aging availability",
+          "project": "phase3-reports"
+        },
+        {
+          "file": "reports/nov25-retest.ui.spec.ts",
+          "title": "NOV25 SUP-001 REP-002 statement balances CSV PDF and AP aging controlled bill",
+          "project": "phase3-reports"
+        },
+        {
+          "file": "reports/nov25-retest.ui.spec.ts",
+          "title": "NOV25 REP-001 net margin expenses and unit cost captured at sale",
+          "project": "phase3-reports"
+        },
+        {
+          "file": "support/cleanup.teardown.ts",
+          "title": "audit Phase 3 scope and end only the QA session",
+          "project": "phase3-cleanup"
+        }
+      ]
+    },
+    {
+      "id": "phase3-custom-reports",
+      "config": "playwright.phase3.config.ts",
+      "phase": 3,
+      "module": "custom-reports",
+      "outcome": "COLLECTION PASS",
+      "exit": 0,
+      "totalCollected": 6,
+      "foreignPhaseCases": 0,
+      "errors": [],
+      "cases": [
+        {
+          "file": "support/auth.setup.ts",
+          "title": "authenticate Phase 3 QA workspace",
+          "project": "phase3-setup"
+        },
+        {
+          "file": "custom-reports/features.ui.spec.ts",
+          "title": "F21-a custom dimensions metrics and filters",
+          "project": "phase3-custom-reports"
+        },
+        {
+          "file": "custom-reports/features.ui.spec.ts",
+          "title": "F21-b unfiltered saved report remains visible",
+          "project": "phase3-custom-reports"
+        },
+        {
+          "file": "custom-reports/features.ui.spec.ts",
+          "title": "F21-b c filtered template persistence run and email scheduling prerequisites",
+          "project": "phase3-custom-reports"
+        },
+        {
+          "file": "custom-reports/nov25-retest.ui.spec.ts",
+          "title": "NOV25 RPT-001 whitelisted dimensions metrics arithmetic native run and invalid fields",
+          "project": "phase3-custom-reports"
+        },
+        {
+          "file": "support/cleanup.teardown.ts",
+          "title": "audit Phase 3 scope and end only the QA session",
+          "project": "phase3-cleanup"
+        }
+      ]
+    },
+    {
+      "id": "phase3-document-design",
+      "config": "playwright.phase3.config.ts",
+      "phase": 3,
+      "module": "document-design",
+      "outcome": "COLLECTION PASS",
+      "exit": 0,
+      "totalCollected": 13,
+      "foreignPhaseCases": 0,
+      "errors": [],
+      "cases": [
+        {
+          "file": "support/auth.setup.ts",
+          "title": "authenticate Phase 3 QA workspace",
+          "project": "phase3-setup"
+        },
+        {
+          "file": "document-design/contrast-retest.ui.spec.ts",
+          "title": "P2-DOC-004 Classic dark rendered borders and text contrast #17675e",
+          "project": "phase3-document-design"
+        },
+        {
+          "file": "document-design/contrast-retest.ui.spec.ts",
+          "title": "P2-DOC-004 Classic dark rendered borders and text contrast #15b8a6",
+          "project": "phase3-document-design"
+        },
+        {
+          "file": "document-design/custom-font-documents.ui.spec.ts",
+          "title": "MVP-FONT-002 P3-FONT-001 P3-LOOKUP-001 custom text and independently selected fonts on saved Invoice Quotation and native PDFs",
+          "project": "phase3-document-design"
+        },
+        {
+          "file": "document-design/custom-font-regression.ui.spec.ts",
+          "title": "RET-FONT-002 RET-FONT-001 both PDF designs credit POS 256 and 500 character notes and quotation conversion",
+          "project": "phase3-document-design"
+        },
+        {
+          "file": "document-design/custom-font-regression.ui.spec.ts",
+          "title": "RET-FONT-002 deleted tenant font falls back in native PDF without losing text",
+          "project": "phase3-document-design"
+        },
+        {
+          "file": "document-design/features.ui.spec.ts",
+          "title": "F22-e visual drag and drop canvas designer",
+          "project": "phase3-document-design"
+        },
+        {
+          "file": "document-design/features.ui.spec.ts",
+          "title": "F22-f upload validation bytes persistence management and cleanup",
+          "project": "phase3-document-design"
+        },
+        {
+          "file": "document-design/nov25-retest.ui.spec.ts",
+          "title": "NOV25 DOC-001 native canvas text drag save reload merge fields and invoice quotation PDFs",
+          "project": "phase3-document-design"
+        },
+        {
+          "file": "document-design/nov25-retest.ui.spec.ts",
+          "title": "NOV25 support protected saved custom text and fonts in both preset PDF designs",
+          "project": "phase3-document-design"
+        },
+        {
+          "file": "document-design/nov28-retest.ui.spec.ts",
+          "title": "NOV28 DOC-001 native canvas text drag save reload merge fields and invoice quotation PDFs",
+          "project": "phase3-document-design"
+        },
+        {
+          "file": "document-design/nov28-retest.ui.spec.ts",
+          "title": "NOV28 support protected saved custom text and fonts in both preset PDF designs",
+          "project": "phase3-document-design"
+        },
+        {
+          "file": "support/cleanup.teardown.ts",
+          "title": "audit Phase 3 scope and end only the QA session",
+          "project": "phase3-cleanup"
+        }
+      ]
+    },
+    {
+      "id": "phase3-roles",
+      "config": "playwright.phase3.config.ts",
+      "phase": 3,
+      "module": "roles",
+      "outcome": "COLLECTION PASS",
+      "exit": 0,
+      "totalCollected": 4,
+      "foreignPhaseCases": 0,
+      "errors": [],
+      "cases": [
+        {
+          "file": "support/auth.setup.ts",
+          "title": "authenticate Phase 3 QA workspace",
+          "project": "phase3-setup"
+        },
+        {
+          "file": "roles/features.ui.spec.ts",
+          "title": "F23-f granular custom role matrix builder",
+          "project": "phase3-roles"
+        },
+        {
+          "file": "roles/nov25-retest.ui.spec.ts",
+          "title": "NOV25 RBAC-001 custom matrix native create reload and escalation rejection",
+          "project": "phase3-roles"
+        },
+        {
+          "file": "support/cleanup.teardown.ts",
+          "title": "audit Phase 3 scope and end only the QA session",
+          "project": "phase3-cleanup"
+        }
+      ]
+    },
+    {
+      "id": "phase3-security",
+      "config": "playwright.phase3.config.ts",
+      "phase": 3,
+      "module": "security",
+      "outcome": "COLLECTION PASS",
+      "exit": 0,
+      "totalCollected": 4,
+      "foreignPhaseCases": 0,
+      "errors": [],
+      "cases": [
+        {
+          "file": "support/auth.setup.ts",
+          "title": "authenticate Phase 3 QA workspace",
+          "project": "phase3-setup"
+        },
+        {
+          "file": "security/features.ui.spec.ts",
+          "title": "F24-d e authenticator and recovery prerequisites",
+          "project": "phase3-security"
+        },
+        {
+          "file": "security/features.ui.spec.ts",
+          "title": "F24-f targeted revoke blocks access and refresh, rotation retains one row, logout removes its row",
+          "project": "phase3-security"
+        },
+        {
+          "file": "support/cleanup.teardown.ts",
+          "title": "audit Phase 3 scope and end only the QA session",
+          "project": "phase3-cleanup"
+        }
+      ]
+    },
+    {
+      "id": "phase3-audit-logs",
+      "config": "playwright.phase3.config.ts",
+      "phase": 3,
+      "module": "audit-logs",
+      "outcome": "COLLECTION PASS",
+      "exit": 0,
+      "totalCollected": 3,
+      "foreignPhaseCases": 0,
+      "errors": [],
+      "cases": [
+        {
+          "file": "support/auth.setup.ts",
+          "title": "authenticate Phase 3 QA workspace",
+          "project": "phase3-setup"
+        },
+        {
+          "file": "audit-logs/features.ui.spec.ts",
+          "title": "F25-c d live before-after diffs and complete filtered CSV export",
+          "project": "phase3-audit-logs"
+        },
+        {
+          "file": "support/cleanup.teardown.ts",
+          "title": "audit Phase 3 scope and end only the QA session",
+          "project": "phase3-cleanup"
+        }
+      ]
+    },
+    {
+      "id": "phase3-integrations",
+      "config": "playwright.phase3.config.ts",
+      "phase": 3,
+      "module": "integrations",
+      "outcome": "COLLECTION PASS",
+      "exit": 0,
+      "totalCollected": 6,
+      "foreignPhaseCases": 0,
+      "errors": [],
+      "cases": [
+        {
+          "file": "support/auth.setup.ts",
+          "title": "authenticate Phase 3 QA workspace",
+          "project": "phase3-setup"
+        },
+        {
+          "file": "integrations/features.ui.spec.ts",
+          "title": "F26-a b owned key lifecycle and authenticated scope controls without session fallback",
+          "project": "phase3-integrations"
+        },
+        {
+          "file": "integrations/features.ui.spec.ts",
+          "title": "F26-c full endpoint reference documentation and corrected API-key notices",
+          "project": "phase3-integrations"
+        },
+        {
+          "file": "integrations/features.ui.spec.ts",
+          "title": "F26-d e webhook registration controls and delivery prerequisites",
+          "project": "phase3-integrations"
+        },
+        {
+          "file": "integrations/nov25-retest.ui.spec.ts",
+          "title": "NOV25 WEB-001 webhook registration controls and delivery prerequisites",
+          "project": "phase3-integrations"
+        },
+        {
+          "file": "support/cleanup.teardown.ts",
+          "title": "audit Phase 3 scope and end only the QA session",
+          "project": "phase3-cleanup"
+        }
+      ]
+    },
+    {
+      "id": "phase3-hardware",
+      "config": "playwright.phase3.config.ts",
+      "phase": 3,
+      "module": "hardware",
+      "outcome": "COLLECTION PASS",
+      "exit": 0,
+      "totalCollected": 4,
+      "foreignPhaseCases": 0,
+      "errors": [],
+      "cases": [
+        {
+          "file": "support/auth.setup.ts",
+          "title": "authenticate Phase 3 QA workspace",
+          "project": "phase3-setup"
+        },
+        {
+          "file": "hardware/features.ui.spec.ts",
+          "title": "F27-c d e software printer availability and requested physical skips",
+          "project": "phase3-hardware"
+        },
+        {
+          "file": "hardware/nov25-retest.ui.spec.ts",
+          "title": "NOV25 HW-001 barcode label PDF and Zebra ZPL contents sizes and validation",
+          "project": "phase3-hardware"
+        },
+        {
+          "file": "support/cleanup.teardown.ts",
+          "title": "audit Phase 3 scope and end only the QA session",
+          "project": "phase3-cleanup"
+        }
+      ]
+    },
+    {
+      "id": "phase3-settings",
+      "config": "playwright.phase3.config.ts",
+      "phase": 3,
+      "module": "settings",
+      "outcome": "COLLECTION PASS",
+      "exit": 0,
+      "totalCollected": 4,
+      "foreignPhaseCases": 0,
+      "errors": [],
+      "cases": [
+        {
+          "file": "support/auth.setup.ts",
+          "title": "authenticate Phase 3 QA workspace",
+          "project": "phase3-setup"
+        },
+        {
+          "file": "settings/features.ui.spec.ts",
+          "title": "F28-f native JSON export creates a job and downloads valid output",
+          "project": "phase3-settings"
+        },
+        {
+          "file": "settings/features.ui.spec.ts",
+          "title": "F28-f automated backup schedule and execution history availability",
+          "project": "phase3-settings"
+        },
+        {
+          "file": "support/cleanup.teardown.ts",
+          "title": "audit Phase 3 scope and end only the QA session",
+          "project": "phase3-cleanup"
+        }
+      ]
+    },
+    {
+      "id": "phase3-notifications",
+      "config": "playwright.phase3.config.ts",
+      "phase": 3,
+      "module": "notifications",
+      "outcome": "COLLECTION PASS",
+      "exit": 0,
+      "totalCollected": 3,
+      "foreignPhaseCases": 0,
+      "errors": [],
+      "cases": [
+        {
+          "file": "support/auth.setup.ts",
+          "title": "authenticate Phase 3 QA workspace",
+          "project": "phase3-setup"
+        },
+        {
+          "file": "notifications/features.ui.spec.ts",
+          "title": "F29-d outgoing channel configuration and delivery prerequisites",
+          "project": "phase3-notifications"
+        },
+        {
+          "file": "support/cleanup.teardown.ts",
+          "title": "audit Phase 3 scope and end only the QA session",
+          "project": "phase3-cleanup"
+        }
+      ]
+    },
+    {
+      "id": "phase3-help",
+      "config": "playwright.phase3.config.ts",
+      "phase": 3,
+      "module": "help",
+      "outcome": "COLLECTION PASS",
+      "exit": 0,
+      "totalCollected": 10,
+      "foreignPhaseCases": 0,
+      "errors": [],
+      "cases": [
+        {
+          "file": "support/auth.setup.ts",
+          "title": "authenticate Phase 3 QA workspace",
+          "project": "phase3-setup"
+        },
+        {
+          "file": "help/features.ui.spec.ts",
+          "title": "F30-d searchable help positive negative controls and video guides",
+          "project": "phase3-help"
+        },
+        {
+          "file": "help/features.ui.spec.ts",
+          "title": "F30-e changelog route release entries and chronology",
+          "project": "phase3-help"
+        },
+        {
+          "file": "help/final-state.ui.spec.ts",
+          "title": "support final live fixture and recovery audit",
+          "project": "phase3-help"
+        },
+        {
+          "file": "help/nov25-0-owned-recovery.ui.spec.ts",
+          "title": "NOV25 support recover interrupted empty owned category hierarchy",
+          "project": "phase3-help"
+        },
+        {
+          "file": "help/nov25-final-state.ui.spec.ts",
+          "title": "NOV25 support final live fixture and recovery audit",
+          "project": "phase3-help"
+        },
+        {
+          "file": "help/nov25-retest.ui.spec.ts",
+          "title": "NOV25 HELP-001 video guide support and actual playable content",
+          "project": "phase3-help"
+        },
+        {
+          "file": "help/nov28-final-state.ui.spec.ts",
+          "title": "NOV28 support final live fixture and recovery audit",
+          "project": "phase3-help"
+        },
+        {
+          "file": "help/nov28-retest.ui.spec.ts",
+          "title": "NOV28 HELP-001 video guide support and actual playable content",
+          "project": "phase3-help"
+        },
+        {
+          "file": "support/cleanup.teardown.ts",
+          "title": "audit Phase 3 scope and end only the QA session",
+          "project": "phase3-cleanup"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "path": "docs/FEATURES.md",
+      "sha256": "3b061fa455e7ec24d8bb9b1683ad3c263f37b74e0576719d649a71e876e0b0d1"
+    },
+    {
+      "path": "data/feature-matrix.json",
+      "sha256": "fa092936601936de009fcd2a0a19489f92ec62adbd3779f7451073ed5da84be0"
+    },
+    {
+      "path": "data/phase3-plan.json",
+      "sha256": "fa30e05582c0a57d8e30309c550033ac0ecc41540683c327dde6c2cb9278ec70"
+    },
+    {
+      "path": "data/phase3-review.json",
+      "sha256": "f797f0981a6fcc38b58101ba2bb2694f317a930be86aed2f24aee471856408e1"
+    },
+    {
+      "path": "docs/release-verification-2026-11-04/README.md",
+      "sha256": "59ed9ac2fa46899dbaf732d817ac987e94023d49ec7cf4993804047c64cc38a0"
+    },
+    {
+      "path": "docs/release-verification-2026-11-12/README.md",
+      "sha256": "50b55002c82abdced5fa9b0c32e1420f1923e85ff9842576861a9fbf310431b5"
+    },
+    {
+      "path": "docs/final-mvp-2026-11-13/README.md",
+      "sha256": "3e6048e532d06d33033b2f052748f70520b1423e1c88126c0de950fcaee49bdc"
+    },
+    {
+      "path": "data/retest-2026-11-19-review.json",
+      "sha256": "5498c5ac4acb184d08921adef94138f70ac4a23a4fd96c3f6cce201b52aeb250"
+    },
+    {
+      "path": "data/retest-2026-11-24-review.json",
+      "sha256": "31a54f967c8440224928d14deb2eef8fcc53d08d66272243e91636aaeb6ad4a6"
+    },
+    {
+      "path": "data/retest-2026-11-25-review.json",
+      "sha256": "28ee07ec27872c0f66bf4ba7353f5a4132824f71c1575ad5ee20df699f92f7a2"
+    },
+    {
+      "path": "data/retest-2026-11-28-review.json",
+      "sha256": "2ff772f05b47167bb1f24a2b9e73142c02bebdda0953855905d3d014b1ea27a0"
+    }
+  ],
+  "automationCorrections": [
+    {
+      "id": "A-AUTO-001",
+      "problem": "Original Phase 1 module globs also matched later-phase modules. Before correction, chromium-products collected 27 cases, including 6 Phase 3 cases.",
+      "fix": "Every original project now excludes phase2/phase3 directories; dedicated configurations retain their own projects.",
+      "status": "VERIFIED OFFLINE"
+    }
+  ]
+}

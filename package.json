@@ -4,7 +4,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "test": "playwright test --project=chromium-smoke",
+    "test": "node scripts/run-stage-b.mjs",
+    "test:smoke:list": "node scripts/run-stage-b.mjs --list",
     "test:phase1": "playwright test --project=chromium-smoke --grep @phase1",
     "test:onboarding": "playwright test --project=chromium-onboarding",
     "test:products": "playwright test --project=chromium-products",

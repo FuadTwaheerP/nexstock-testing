@@ -1,0 +1,44 @@
+[
+  {
+    "source": "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\stage-d-retest-2026-12-01\\run-8\\artifacts\\documents.ui-B02-SD-DOC-00-b42ac-n-preset-and-canvas-layouts-chromium-stage-d\\canvas-credit-note-browser-print.pdf",
+    "pages": [
+      "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\output\\stage-d-retest-2026-12-01\\native-run8-preview-1\\01-canvas-credit-note-browser-print-1.png"
+    ]
+  },
+  {
+    "source": "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\stage-d-retest-2026-12-01\\run-8\\artifacts\\documents.ui-B02-SD-DOC-00-b42ac-n-preset-and-canvas-layouts-chromium-stage-d\\canvas-debit-note-browser-print.pdf",
+    "pages": [
+      "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\output\\stage-d-retest-2026-12-01\\native-run8-preview-1\\02-canvas-debit-note-browser-print-1.png"
+    ]
+  },
+  {
+    "source": "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\stage-d-retest-2026-12-01\\run-8\\artifacts\\documents.ui-B02-SD-DOC-00-b42ac-n-preset-and-canvas-layouts-chromium-stage-d\\classic-credit-note-browser-print.pdf",
+    "pages": [
+      "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\output\\stage-d-retest-2026-12-01\\native-run8-preview-1\\03-classic-credit-note-browser-print-1.png"
+    ]
+  },
+  {
+    "source": "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\stage-d-retest-2026-12-01\\run-8\\artifacts\\documents.ui-B02-SD-DOC-00-b42ac-n-preset-and-canvas-layouts-chromium-stage-d\\classic-debit-note-browser-print.pdf",
+    "pages": [
+      "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\output\\stage-d-retest-2026-12-01\\native-run8-preview-1\\04-classic-debit-note-browser-print-1.png"
+    ]
+  },
+  {
+    "source": "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\stage-d-retest-2026-12-01\\run-8\\artifacts\\documents.ui-B02-SD-DOC-00-b42ac-n-preset-and-canvas-layouts-chromium-stage-d\\modern-credit-note-browser-print.pdf",
+    "pages": [
+      "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\output\\stage-d-retest-2026-12-01\\native-run8-preview-1\\05-modern-credit-note-browser-print-1.png"
+    ]
+  },
+  {
+    "source": "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\stage-d-retest-2026-12-01\\run-8\\artifacts\\documents.ui-B02-SD-DOC-00-b42ac-n-preset-and-canvas-layouts-chromium-stage-d\\modern-debit-note-browser-print.pdf",
+    "pages": [
+      "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\output\\stage-d-retest-2026-12-01\\native-run8-preview-1\\06-modern-debit-note-browser-print-1.png"
+    ]
+  },
+  {
+    "source": "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\stage-d-retest-2026-12-01\\run-8\\artifacts\\documents.ui-B03-SD-DOC-00-dadc3-es-not-leak-into-later-PDFs-chromium-stage-d\\restored-baseline-invoice.pdf",
+    "pages": [
+      "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\output\\stage-d-retest-2026-12-01\\native-run8-preview-1\\07-restored-baseline-invoice-1.png"
+    ]
+  }
+]

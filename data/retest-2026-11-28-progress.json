@@ -1,0 +1,32 @@
+{
+  "status": "Complete: reviewed production retest and verified delivery",
+  "scope": [
+    "P3-EXP-003",
+    "RET-CANVAS-001",
+    "P3-HELP-001"
+  ],
+  "supplemental": [
+    "Transfer dispute double-click/concurrency",
+    "Modern/Classic text and font regression"
+  ],
+  "physical": "Skipped per existing user instruction",
+  "delivery": "No controlled destinations; not exercised",
+  "backendCI": "Not accessible in this QA repository",
+  "activeSession": null,
+  "results": {
+    "originalTickets": 3,
+    "pass": 2,
+    "partial": 1,
+    "fail": 0,
+    "newSoftwareBugs": 0,
+    "functionalCases": 5,
+    "supportChecks": 11,
+    "localGuardsPassed": 69
+  },
+  "artifacts": {
+    "bugs": "docs/retest-2026-11-28/REMAINING-BUGS.md",
+    "summary": "docs/retest-2026-11-28/SUMMARY.md",
+    "pdf": "output/retest-2026-11-28/NexStock-Production-Fix-Retest-Summary-2026-11-28.pdf",
+    "evidenceZip": "output/retest-2026-11-28/NexStock-Production-Fix-Retest-2026-11-28.zip"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "stage": "C only",
+  "status": "execution and delivery complete; acceptance incomplete",
+  "functional": {
+    "PASS": 4,
+    "PARTIAL": 3,
+    "APPLICATION FAIL": 0,
+    "BLOCKED": 8
+  },
+  "supportPassed": 2,
+  "offlineChecksPassed": 79,
+  "additionalResources": "unavailable, confirmed by user",
+  "laterStagesExecuted": false,
+  "committedOrPushed": false
+}

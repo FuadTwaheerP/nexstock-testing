@@ -1,6 +1,19 @@
 import { spawn } from 'node:child_process';
-import { readFileSync, writeFileSync, mkdirSync, existsSync, createWriteStream, cpSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, existsSync, createWriteStream, cpSync, openSync, closeSync, unlinkSync } from 'node:fs';
 import { resolve, join } from 'node:path';
+
+// Phase 3 workers share authentication, pacing and recovery ledgers across modules.
+// Refuse concurrent live runs rather than corrupting those shared ownership records.
+mkdirSync('test-results',{recursive:true});
+const lockPath=resolve('test-results/phase3-live-run.lock');
+let locked=false;
+for(let attempt=0;attempt<2&&!locked;attempt++){
+ try{const fd=openSync(lockPath,'wx');writeFileSync(fd,JSON.stringify({pid:process.pid,module:process.argv[2],started:new Date().toISOString()}));closeSync(fd);locked=true;}
+ catch(error){if(error.code!=='EEXIST')throw error;const owner=JSON.parse(readFileSync(lockPath,'utf8'));let alive=true;try{process.kill(owner.pid,0);}catch(e){if(e.code==='ESRCH')alive=false;else if(e.code!=='EPERM')throw e;}if(alive)throw new Error('Another live Phase 3 module already owns the shared QA state: '+owner.module+' (PID '+owner.pid+'). Wait for it to finish.');unlinkSync(lockPath);}
+}
+if(!locked)throw new Error('Could not acquire the exclusive Phase 3 run lock');
+process.on('exit',()=>{if(existsSync(lockPath)&&JSON.parse(readFileSync(lockPath,'utf8')).pid===process.pid)unlinkSync(lockPath);});
+
 const plan = JSON.parse(readFileSync('data/phase3-plan.json','utf8'));
 const name = process.argv[2];
 if (!plan.modules.some(m=>m.slug===name)) throw new Error('Choose: '+plan.modules.map(m=>m.slug).join(', '));

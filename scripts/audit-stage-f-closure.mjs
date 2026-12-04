@@ -1,0 +1,14 @@
+import assert from 'node:assert/strict';
+import {readFileSync,writeFileSync} from 'node:fs';
+const root='blob-report/archive/stage-f-2026-12-04';
+const i=JSON.parse(readFileSync(root+'/execution-index.json'));
+const attachment=(prefix,name)=>i.cases.find(c=>c.title.startsWith(prefix)).attachments.find(a=>a.name===name).json;
+const ex=attachment('F01 ','export-output-inspection');
+assert.equal(ex.status,'completed');assert(ex.validJSON&&ex.knownQaMarker);assert.deepEqual(ex.observedCompanyIds,['1']);assert.equal(ex.sha256.length,64);
+const recurring=attachment('F02 ','manual-recurring-oracle');assert.equal(recurring.detail.occurrencesGenerated,1);assert.equal(recurring.fresh.occurrencesGenerated,1);assert.equal(recurring.fresh.runs.length,1);assert.equal(Number(recurring.fresh.runs[0].invoiceTotal),100);assert.equal(Number(recurring.statement.closing_balance),0);
+const count=attachment('F03 ','inactive-count-schedule-oracle');assert.equal(count.fresh.is_active,false);assert.equal(Number(count.fresh.day_of_week),3);assert.equal(count.invalid.status,422);assert(count.invalid.body.errors.day_of_week&&count.invalid.body.errors.category_ids);
+const report=attachment('F04 ','manual-report-scope');assert(report.columns.length>0);assert.equal(report.activeEmailScheduleCreated,false);
+const recover=attachment('SUPPORT recover','final-stage-f-recovery');assert(recover.settingsTemplateCanonicalStockRegisterUnchanged);assert(recover.customers.every(c=>c.status==='inactive'&&Number(c.closing)===0));assert(recover.invoices.every(c=>c.status==='cancelled'&&Number(c.amountPaid)===0));
+const state=JSON.parse(readFileSync('test-results/stage-f-current.json'));assert(state.recovered);assert.equal(state.owned.length,state.recoveryCheckpoint.length);
+writeFileSync(root+'/closure-verification.json',JSON.stringify({exportJobId:ex.jobId,exportBytes:ex.bytes,exportSha256:ex.sha256,rawExportExcluded:true,recurringScheduleId:recurring.fresh.id,generatedInvoiceId:recurring.fresh.runs[0].invoiceId,generatedPeriods:1,total:100,statementClosing:0,invalidSchedule422:true,savedReportColumns:report.columns.length,noEmailScheduleCreated:true,recovered:true,ownedRecords:state.owned.length,recoveryCheckpoints:state.recoveryCheckpoint.length,baselinePreserved:true,actualDeliverySchedulerRestore:'BLOCKED'},null,2)+'\n');
+console.log('Stage F independent export/control/recovery oracles passed');

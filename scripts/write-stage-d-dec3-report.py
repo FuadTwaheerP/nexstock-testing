@@ -1,0 +1,39 @@
+"""Build the explicitly reviewed four-ticket production retest record."""
+from pathlib import Path
+import json
+ROOT=Path(__file__).resolve().parents[1]
+DOCS=ROOT/'docs/stage-d-dec3-2026-12-03'
+ARCHIVE=ROOT/'blob-report/archive/stage-d-dec3-2026-12-03'
+review=json.loads((ROOT/'data/stage-d-dec3-2026-12-03-review.json').read_text())
+index=json.loads((ARCHIVE/'execution-index.json').read_text())
+assert review['complete'] and not index['globalErrors']
+assert all(c['classification'] not in ['REVIEW','NOT EXECUTED'] for c in index['cases'])
+assert all(c['classification']=='PASS' for c in index['cases'] if c['support'])
+cases=[c for c in index['cases'] if not c['support']]
+counts={s:sum(c['classification']==s for c in cases) for s in ['PASS','PARTIAL','APPLICATION FAIL','BLOCKED']}
+bugs=review['bugs']
+def link(path,label=None):
+ p=Path(path).resolve();return f'[{label or p.name}]({p.as_posix()})'
+text=['# Stage D remaining-fix retest — confirmed application bugs','','**3 December 2026 | Production | Windows / Chromium**',f'\n{len(bugs)} confirmed application bug(s). Corrected automation and unverified prerequisites are documented separately.','']
+for b in bugs:
+ text+=['## '+b['id'],'']
+ for heading,key in [('Title','title'),('Environment','environment'),('Priority','priority'),('Step-by-step','steps'),('Expected Result','expected'),('Actual Result','actual'),('Attachment','attachments'),('Comment','comment')]:
+  value=b[key]
+  if key=='steps':value='\n'.join(f'{n}. {x}' for n,x in enumerate(value,1))
+  if key=='attachments':value='\n'.join('- '+link(x) for x in value)
+  text+=['### '+heading,'',value,'']
+ text+=['---','']
+if not bugs:text+=['No confirmed current application failures were reproduced in this scoped retest. This is not whole-application sign-off.','']
+(DOCS/'APPLICATION-BUGS.md').write_text('\n'.join(text)+'\n',encoding='utf8')
+summary=['# Stage D remaining-fix production retest','','**3 December 2026 | Nexstock QA Company | Production Windows / Chromium**','',review['outcome'],'',f"**{len(cases)} functional checks: "+', '.join(f'{v} {k}' for k,v in counts.items())+f". {sum(c['support'] for c in index['cases'])} support/discovery checks PASS. {len(bugs)} confirmed application bug(s).**",'', '## Four-ticket breakdown','','| Original ticket | Result | Evidence and scope |','| --- | --- | --- |']
+for t in review['ticketResults']:summary.append(f"| {t['id']} | **{t['status']}** | {t['detail']} |")
+for title,key in [('What was verified','verified'),('Not tested / remaining limits','limits'),('Recovery','recovery'),('Automation corrections and verification','corrections')]:
+ summary+=['','## '+title,'']+['- '+x for x in review[key]]
+summary+=['',f"All {review['offlineChecks']} local safety/assessment checks passed. Developer PHPUnit, migrations, static-analysis and frontend suite counts were not independently reproduced in this QA-only repository.",'','## Every-check result','','| Check | Result | Reviewed execution |','| --- | --- | --- |']
+for c in cases:summary.append(f"| {c['title']} | **{c['classification']}** | {link(Path(c['stage'])/'execution-summary.json')} |")
+summary+=['','The portable ZIP includes redacted JSON, screenshots, native PDFs and CSVs with SHA-256 hashes. Raw credentials, authentication states, traces, console logs and private recovery ledgers are excluded. No later stage, commit or push was performed.']
+(DOCS/'SUMMARY.md').write_text('\n'.join(summary)+'\n',encoding='utf8')
+for name,key,title in [('BLOCKED-CHECKS.md','limits','Remaining coverage limits'),('AUTOMATION-CORRECTIONS.md','corrections','Automation review and corrections')]:
+ (DOCS/name).write_text('# '+title+'\n\n'+'\n\n'.join('- '+x for x in review[key])+'\n',encoding='utf8')
+(DOCS/'report-data.json').write_text(json.dumps({'reviewComplete':True,'counts':counts,'supportChecks':sum(c['support'] for c in index['cases']),'confirmedBugs':len(bugs),'review':review},indent=2)+'\n')
+print(json.dumps({'functional':len(cases),'counts':counts,'bugs':len(bugs)}))

@@ -1,0 +1,3 @@
+import {test,expect,route,capture,save} from './support';
+import {writer,branches} from './flows';
+test('DISCOVERY Stage H fresh linked-journey prerequisites and deployed controls',async({page},info)=>{info.setTimeout(360000);const qa=writer(page,info);await qa.init();const bs=await branches(page);expect(bs.find((b:any)=>String(b.id)==='1')?.name).toMatch(/^QA /);const fonts=await qa.get('/settings/fonts'),members=await qa.get('/company/members');await qa.save('journey-prerequisites',{branches:bs,fonts,members,register:await qa.get('/pos/register')});save({branches:bs,fonts});for(const path of ['/purchasing/orders/new','/purchasing/bills','/pos','/orders','/expiry']){await route(page,path);await capture(qa,'controls-'+path);} });

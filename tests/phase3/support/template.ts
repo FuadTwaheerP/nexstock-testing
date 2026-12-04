@@ -15,3 +15,7 @@ export async function saveTemplate(page:Page,info?:TestInfo){
 export async function restoreTemplate(page:Page){
  if(!existsSync(file))return;const state=JSON.parse(readFileSync(file,'utf8'));if(state.restored)return;const current=await openTemplate(page);let raw=current;if(JSON.stringify(fields(current))!==JSON.stringify(state.baseline)){await applyTemplate(page,state.baseline);raw=await saveTemplate(page);}expect(fields(raw)).toEqual(state.baseline);for(const[key,value]of Object.entries(state.raw))if(!['updated_at',...Object.keys(state.baseline)].includes(key))expect(raw[key],'Preserved unrelated template field '+key).toEqual(value);state.restored=true;writeFileSync(file,JSON.stringify(state,null,2));
 }
+
+export async function restoreNov25Template(page:Page,path='test-results/nov25-template-recovery.json'){
+ if(!existsSync(path))return;const state=JSON.parse(readFileSync(path,'utf8'));if(state.restored)return;await readRoute(page,'/business/document-builder',endpoint);const {observedCall}=await import('./observed');const r=await observedCall(page,endpoint,'PUT',state.baseline);expect(r.ok(),'Restore captured Nov25 full template').toBe(true);const fresh=await openTemplate(page);for(const key of ['template_name','primary_color','font_family','header_note','footer_note','show_watermark','layout_mode','canvas_layout'])expect(fresh[key]).toEqual(state.baseline[key]);state.restored=true;writeFileSync(path,JSON.stringify(state,null,2));
+}

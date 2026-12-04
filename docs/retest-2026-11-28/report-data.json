@@ -1,0 +1,142 @@
+{
+  "reviewComplete": true,
+  "campaignDate": "28 November 2026",
+  "originalTickets": 3,
+  "counts": {
+    "PASS": 2,
+    "PARTIAL": 1,
+    "FAIL": 0,
+    "BLOCKED": 0,
+    "NOT TESTED": 0
+  },
+  "newTickets": 0,
+  "openTickets": 1,
+  "modules": 4,
+  "functionalCases": 5,
+  "supportChecks": 11,
+  "rows": [
+    {
+      "id": "P3-EXP-003",
+      "status": "PASS",
+      "detail": "Original disposal HTTP 500 is cleared in the owner/manager workflow: native disposal of 2 from 5 units returned 201, left 3 units and recorded quantity 2/value 6 with a stock movement. Oversize and repeat-approval controls refused the write. Two overlapping quantity-3 requests on a separate 5-unit batch returned 201/422, left 2 units and one approved row/value 9. Separate staff request/manager review remains unverified.",
+      "evidence": [
+        "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\retest-2026-11-28\\shelf-life-1\\artifacts\\shelf-life-nov28-retest.ui-9dc4a-er-and-duplicate-prevention-phase3-shelf-life\\attachments\\native-disposal-request-514878ad48381610cbc70cb9062ba2c6f833dfdc.json",
+        "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\retest-2026-11-28\\shelf-life-1\\artifacts\\shelf-life-nov28-retest.ui-9dc4a-er-and-duplicate-prevention-phase3-shelf-life\\attachments\\disposal-stock-effect-278604bdb348b148fa0405d67e057d45a8460948.json",
+        "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\retest-2026-11-28\\shelf-life-1\\artifacts\\shelf-life-nov28-retest.ui-9dc4a-er-and-duplicate-prevention-phase3-shelf-life\\attachments\\duplicate-disposal-approval-ba1fd19268dc2911246d12d802e138b58a4e8836.json",
+        "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\retest-2026-11-28\\shelf-life-2\\artifacts\\shelf-life-nov28-concurren-5ed37-e-same-batch-quantity-twice-phase3-shelf-life\\attachments\\concurrent-disposal-result-c31d0d51c3cf4e70deef017adf9e9f3d77fa9b4a.json"
+      ]
+    },
+    {
+      "id": "RET-CANVAS-001",
+      "status": "PASS",
+      "detail": "Native Canvas edit, drag, save and reload passed. Invoice 312 and Quotation 42 PDFs now include both saved customer texts, including accented characters, ampersands and literal tags. Per-marker PDF checks confirm selected Vera Regular and Vera Italic faces; both PDFs were visually reviewed. Modern/Classic controls also passed. Deleted/foreign-font negatives were not repeated.",
+      "evidence": [
+        "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\retest-2026-11-28\\document-design-1\\artifacts\\document-design-nov28-rete-a9588--and-invoice-quotation-PDFs-phase3-document-design\\attachments\\canvas-invoices-4c95fc145d8664e48cb56c618ce307df21da664e.pdf",
+        "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\retest-2026-11-28\\document-design-1\\artifacts\\document-design-nov28-rete-a9588--and-invoice-quotation-PDFs-phase3-document-design\\attachments\\canvas-invoices-font-oracle-472a349e71ae91b43f7100bcfcefce3c9840e88c.json",
+        "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\retest-2026-11-28\\document-design-1\\artifacts\\document-design-nov28-rete-a9588--and-invoice-quotation-PDFs-phase3-document-design\\attachments\\canvas-quotations-e6393d5e5e12bd07186538881c0999fd52c86ae7.pdf",
+        "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\retest-2026-11-28\\document-design-1\\artifacts\\document-design-nov28-rete-a9588--and-invoice-quotation-PDFs-phase3-document-design\\attachments\\canvas-quotations-font-oracle-4b084dea363cd1124cae308b9e928f43a6ba98c2.json"
+      ]
+    },
+    {
+      "id": "P3-HELP-001",
+      "status": "PARTIAL",
+      "detail": "The settled Video guides tab explicitly shows No video guides yet, with no playable media. This remains the acknowledged recording/publishing dependency, not a newly observed software regression. Playback cannot be accepted until content is supplied.",
+      "priority": "Medium",
+      "finding": {
+        "id": "P3-HELP-001",
+        "feature": "30 - Help Center",
+        "requirements": [
+          "F30-d"
+        ],
+        "title": "Video guide tab is implemented but no playable guides are published",
+        "steps": [
+          "Sign in to production and select Nexstock QA Company.",
+          "Open Help Center and select Video guides.",
+          "Wait for the catalogue loading indicator to disappear.",
+          "Inspect the settled catalogue for a playable guide; observe No video guides yet and the absence of a player or walkthrough link."
+        ],
+        "expected": "At least one accessible playable video guide supports the video-guide requirement.",
+        "actual": "The tab displays No video guides yet and offers no video player or linked walkthrough.",
+        "comment": "Partially implemented: the tab and empty-state support exist. The developer explicitly states the videos are still to be recorded. This is an outstanding content dependency, not a regression in the new player support.",
+        "environment": "Production https://nexstock.stylotech.mu/app; Nexstock QA Company; Windows/Chromium/Playwright 1.62.1; 1920 x 1080; 28 November 2026.",
+        "priority": "High",
+        "lastVerified": "2026-11-28T15:42:23.971Z",
+        "stage": "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\retest-2026-11-28\\help-4",
+        "url": "https://nexstock.stylotech.mu/app/help-center",
+        "attachments": [
+          "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\retest-2026-11-28\\help-4\\artifacts\\help-nov28-retest.ui-NOV28-a87a6-and-actual-playable-content-phase3-help\\P3-HELP-001.png"
+        ],
+        "test": "NOV28 HELP-001 video guide support and actual playable content"
+      },
+      "evidence": [
+        "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\retest-2026-11-28\\help-4\\artifacts\\help-nov28-retest.ui-NOV28-a87a6-and-actual-playable-content-phase3-help\\attachments\\video-content-observation-13fbc506c4121af06812394eac706bd72467d4e3.json",
+        "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\retest-2026-11-28\\help-4\\artifacts\\help-nov28-retest.ui-NOV28-a87a6-and-actual-playable-content-phase3-help\\P3-HELP-001.png"
+      ]
+    }
+  ],
+  "newRows": [],
+  "supplemental": [
+    {
+      "name": "Transfer dispute concurrency and native receipt",
+      "status": "PASS",
+      "detail": "On owned transfer 20, native draft/pending/transit/completed PDFs passed. Receipt recorded 1 good, 1 damaged and 1 short; fresh balances were source 2/destination 1. An overlapping dispute pair returned 201/409 and persisted exactly one open dispute; native manager resolution returned 200 and marked it resolved. This is one bounded pair, not stress testing or monetary loss valuation.",
+      "evidence": [
+        "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\retest-2026-11-28\\transfers-5\\artifacts\\transfers-nov28-retest.ui--fa9f7-eipt-and-manager-resolution-phase3-transfers\\concurrent-owned-dispute-requests.json",
+        "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\retest-2026-11-28\\transfers-5\\artifacts\\transfers-nov28-retest.ui--fa9f7-eipt-and-manager-resolution-phase3-transfers\\native-dispute-resolution.json",
+        "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\retest-2026-11-28\\transfers-5\\results.json"
+      ]
+    },
+    {
+      "name": "Modern/Classic billing PDF regression",
+      "status": "PASS",
+      "detail": "Invoice and Quotation PDFs from both preset designs preserve the two saved customer fields, literal-tag escaping and the independently selected Regular/Italic font faces. All four PDFs were visually inspected.",
+      "evidence": [
+        "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\retest-2026-11-28\\document-design-1\\results.json"
+      ]
+    },
+    {
+      "name": "Local QA scope/settings guards",
+      "status": "PASS",
+      "detail": "69 local checks passed; no failed, skipped or cancelled guard checks.",
+      "evidence": [
+        "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\retest-2026-11-28\\offline-guard-results.json"
+      ]
+    },
+    {
+      "name": "PostgreSQL CI and 1171 PHPUnit tests",
+      "status": "NOT TESTED",
+      "detail": "Developer-reported only. No backend source or CI access is available in this QA repository; engine/version and SQL implementation were not independently inspected. Live UI/API checks do not verify that CI claim.",
+      "evidence": []
+    }
+  ],
+  "limits": [
+    "Staff-request to separate-manager approval/rejection is not tested without an isolated activated staff account.",
+    "PostgreSQL engine/version, SQL lock implementation, CI configuration and the reported 1171-test run cannot be independently verified without backend source/CI access. Live production UI/API behavior is the verification evidence.",
+    "The dispute check uses a bounded concurrent request pair on an owned QA transfer; it does not prove every scheduler interleaving or constitute a load/stress test.",
+    "Physical checks remain skipped per user instruction. Unrelated Phase 1/2/3 features and prior delivery, scheduler, permission and valuation coverage gaps are not recertified by this focused retest.",
+    "Canvas PDF checks use two existing valid company font families and literal-tag values. Deleted/foreign-font negative controls and every possible canvas layout are not rerun.",
+    "The disposal race control is one overlapping request pair, not a stress test or separate staff pending-request/manager approval test."
+  ],
+  "fixtureSummary": [
+    "Final fresh-read audit passed: all 134 cumulative Phase 3 catalogue-ledger products are archived with zero branch stock; canonical product 4 matches its all-branch baseline.",
+    "Both current-campaign QA transfers are terminal, with no open disputes. Temporary roles/groups/stations/schedules are absent and no positive-stock QA expiry batch remains. Depleted disposal/transfer/adjustment history is retained for audit.",
+    "The full document-template baseline is restored, including Canvas layout/mode. Existing reproduction fonts remain available; no external delivery or physical device action was requested."
+  ],
+  "guardChecks": 69,
+  "automationCorrections": [
+    "Two transfer attempts hit a socket reset during the API stock-setup request, before creating a transfer. Fresh reads/recovery confirmed both fixtures at zero and archived them; writes were not blindly retried. The setup was changed to the native adjustment workflow. An intermediate native attempt lacked its explicit write scope and was blocked by the QA guard; that authorization scope was corrected for the owned branch only.",
+    "The expiry-batch creation response is a compact record; concurrency-fixture ownership is verified through its fresh catalogue entry rather than assuming product_id is returned by create.",
+    "The transfer UI now shows a Discrepancy badge after a damaged/short receipt. The shared detail locator originally accepted only Disputed/Resolved badges; its status assertion now accepts the observed Discrepancy badge while still checking the expected base status.",
+    "The Help catalogue check originally captured its loading state. It now waits for loading to finish and confirms the explicit empty state before classifying unpublished content."
+  ],
+  "initialFrontend": {
+    "path": "/app/assets/index-JbUVe3M2.js",
+    "bytes": 4802454,
+    "sha256": "b1463a24dc5c43c82b79a3c76bd3886304445f12dd798453f9be3d2967990053"
+  },
+  "finalFrontend": {
+    "path": "/app/assets/index-JbUVe3M2.js",
+    "bytes": 4802454,
+    "sha256": "b1463a24dc5c43c82b79a3c76bd3886304445f12dd798453f9be3d2967990053"
+  }
+}

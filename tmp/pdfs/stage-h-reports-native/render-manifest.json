@@ -1,0 +1,20 @@
+[
+  {
+    "source": "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\stage-h-2026-12-04\\run-4\\artifacts\\release.ui-H04-net-margin--885f1-le-aging-native-PDF-actions-chromium-stage-h\\AP-aging.pdf",
+    "pages": [
+      "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\tmp\\pdfs\\stage-h-reports-native\\01-AP-aging-1.png"
+    ]
+  },
+  {
+    "source": "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\stage-h-2026-12-04\\run-4\\artifacts\\release.ui-H04-net-margin--885f1-le-aging-native-PDF-actions-chromium-stage-h\\AR-aging.pdf",
+    "pages": [
+      "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\tmp\\pdfs\\stage-h-reports-native\\02-AR-aging-1.png"
+    ]
+  },
+  {
+    "source": "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\stage-h-2026-12-04\\run-4\\artifacts\\release.ui-H04-net-margin--885f1-le-aging-native-PDF-actions-chromium-stage-h\\net-margin.pdf",
+    "pages": [
+      "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\tmp\\pdfs\\stage-h-reports-native\\03-net-margin-1.png"
+    ]
+  }
+]

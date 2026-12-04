@@ -1,0 +1,208 @@
+{
+  "reviewComplete": true,
+  "counts": {
+    "PASS": 8,
+    "PARTIAL": 15,
+    "APPLICATION FAIL": 0,
+    "BLOCKED": 8
+  },
+  "supportChecks": 3,
+  "confirmedBugs": 0,
+  "review": {
+    "complete": true,
+    "functionalDenominator": 31,
+    "title": "Final Release Regression",
+    "bugs": [],
+    "outcome": "Stage H completed two successive runs of the seven available core business chains on fresh owned records, after Stage G. Targeted fixes, module/session controls and a three-engine read-only smoke were verified. No confirmed current application bug was reproduced. Full release sign-off remains INCOMPLETE: partial/blocked controls and the 177-entry reconciliation retain unverified feature, identity, delivery/restore, policy, browser and release-provenance requirements. Work stopped after H.",
+    "ticketResults": [
+      {
+        "id": "C1/C2 E1",
+        "status": "PARTIAL (both)",
+        "detail": "4 x 25 PO; receipts 1+3; bill match 100; payments 40+60; supplier balance zero. Owner-positive roles only."
+      },
+      {
+        "id": "C1/C2 E2",
+        "status": "PARTIAL (both)",
+        "detail": "100 less 10%, VAT 13.50, total 103.50; Card 60/Cash applied 43.50; change 6.50; stock -1; drawer 153.50, variance zero."
+      },
+      {
+        "id": "C1/C2 E3",
+        "status": "PASS (both)",
+        "detail": "Custom text/selected font in quotation and converted invoice/PDF; duplicate conversion refused; collections 50+150; balance zero."
+      },
+      {
+        "id": "C1/C2 E3B",
+        "status": "BLOCKED (both)",
+        "detail": "Linked service/freight debit draft/PDF 75 verified. Issued accounting/dispatch and refund policy extension unverified."
+      },
+      {
+        "id": "C1/C2 E4",
+        "status": "PARTIAL (both)",
+        "detail": "Paid sale, one-unit return to another QA branch, issue once; credit 200 allocated 50/refunded 150; remaining payment 150; balance zero."
+      },
+      {
+        "id": "C1/C2 E5",
+        "status": "PARTIAL (both)",
+        "detail": "Transfer 3: good/damaged/short 1 each; source 5 to 2, destination 0 to 1; stage PDFs/ledger and one resolved dispute."
+      },
+      {
+        "id": "C1/C2 E6",
+        "status": "PARTIAL (both)",
+        "detail": "Receive 3 fresh, sell 1, receive 2 expired, dispose 2. Fresh/physical stock 2; oversize/re-approval/exhausted disposal rejected."
+      },
+      {
+        "id": "C1/C2 E6B",
+        "status": "BLOCKED (both)",
+        "detail": "No separate activated staff and manager identities for the two-actor disposal approval/rejection sequence."
+      },
+      {
+        "id": "C1/C2 E7",
+        "status": "PARTIAL (both)",
+        "detail": "Processing sale links to queue; assignment/station/instructions/history and software work ticket; required/completed 1, delivered."
+      },
+      {
+        "id": "H01",
+        "status": "PARTIAL",
+        "detail": "Frontend SHA captured; Help/Advanced show no version/commit metadata. Authoritative backend/release/CI comparison unavailable."
+      },
+      {
+        "id": "H02",
+        "status": "PASS",
+        "detail": "All 22 module API reads and 19 valid native routes passed after correcting the undeclared recurring list URL."
+      },
+      {
+        "id": "H03",
+        "status": "PASS",
+        "detail": "Native 200 credit accepted; actual totalAmount 201/231 rejected with 422; initial alias candidate read back as valid draft 200."
+      },
+      {
+        "id": "H04",
+        "status": "PASS",
+        "detail": "Positive AR 13.37, AP 17.43 and expense increase 12.34 verified in sources and native CSV/PDF exports."
+      },
+      {
+        "id": "H05",
+        "status": "PASS",
+        "detail": "Own isolated login/reload/logout passed; ended token and anonymous access returned 401; protected page returned to login."
+      },
+      {
+        "id": "H06",
+        "status": "BLOCKED",
+        "detail": "Restricted identity, second tenant and dedicated security/reset/recovery resources unavailable."
+      },
+      {
+        "id": "H07",
+        "status": "BLOCKED",
+        "detail": "Actual email/SMS/webhook delivery, scheduler, database backup/restore and physical-device acceptance not cleared."
+      },
+      {
+        "id": "H08",
+        "status": "PARTIAL",
+        "detail": "Desktop login/read/navigation smoke: Chromium 151.0, Firefox 153.0, WebKit 26.5. Chromium 390px POS had document width 390. Full matrix unapproved."
+      },
+      {
+        "id": "H09",
+        "status": "BLOCKED",
+        "detail": "Full 177-entry feature/policy/CI/legal/content acceptance remains incomplete; 68 entries not functionally retested in this H subset."
+      },
+      {
+        "id": "H10",
+        "status": "BLOCKED",
+        "detail": "No authoritative identified deployment/backend release. Current-environment smoke is not post-deployment release certification."
+      },
+      {
+        "id": "H11",
+        "status": "PASS",
+        "detail": "Paid source/credit 200; native Cash refund 60 makes own drawer 500 to 440, one X/Z refund, variance zero; remaining bank-record refund 140, balance zero."
+      },
+      {
+        "id": "H12",
+        "status": "PARTIAL",
+        "detail": "Credit/Debit Classic native browser-print output carries #c026d3 and saved QA letterhead, without old placeholder address; physical output skipped."
+      },
+      {
+        "id": "H90",
+        "status": "PASS",
+        "detail": "Final current-environment critical API reads passed; frontend SHA unchanged. No deployment was performed."
+      }
+    ],
+    "verified": [
+      "Two separate critical-journey cycles used different owned product records. Purchasing, POS, customised quotation conversion/collections, returns, transfer discrepancies, perishables and processing completed their available assertions twice. Six case scopes remain partial and two extensions blocked in each cycle; this is not two complete whole-release passes.",
+      "Purchasing reconciled 4 x 25 through receipts 1+3, matching bill 100 and payments 40+60. POS reconciled net 90, VAT 13.50, total 103.50, Card 60/Cash applied 43.50/change 6.50 and drawer 153.50 with zero variance in both cycles.",
+      "Custom engraving including accented/HTML-like literal text and the selected uploaded tenant font survived quotation/PDF, conversion and invoice/PDF. One conversion only; collections 50+150 settled 200. Returned stock, credit allocation/refund, transfer losses/dispute, lot disposal and processing histories independently reconciled.",
+      "H02 passed 22 authenticated module reads and 19 declared application routes. H05 verified isolated-session login/reload/logout, ended-token 401, anonymous 401 and protected-route login redirect. These do not certify separate-role or cross-tenant denials.",
+      "H03 used the real totalAmount API field: the coherent native 200 credit succeeded and 201/231 requests returned 422. The earlier valid-200 candidate was read back as total 200/draft, confirming a script-field mismatch rather than excess stored credit.",
+      "H04 created positive owned AR 13.37, AP 17.43 and expense 12.34 fixtures. The expense total increased by exactly 12.34, and the three standard report sources agreed with native CSV/PDF output. All six downloads were checked; full aggregate/FX/costing policy is not inferred.",
+      "H11 used native Cash, including its actual request label, against an issued 200 credit. A fresh own drawer fell from 500 to 440 after 60; X/Z show one cash refund of 60 and zero closure variance. A synthetic bank-record refund of the remaining 140 exhausted the credit and customer balance stayed zero.",
+      "H08 read-only desktop smoke passed in Chromium 151.0.7922.34, Firefox 153.0 and WebKit 26.5: login, three successful data reads, product/POS/create-invoice navigation and no observed page errors. Chromium POS at 390px had document width 390. No full alternate-engine journey, PDF/offline or physical-device acceptance is inferred.",
+      "H12 saved the temporary Classic secondary accent and verified actual painted #c026d3 plus the QA letterhead in Credit/Debit browser-print PDFs. Both restored correctly. Across current evidence, all 28 unique native PDFs (33 pages) were rendered and visually reviewed; selected-font and 80mm width assertions are checked separately.",
+      "H90 final authenticated dashboard/product/invoice/register/template reads passed. The observed main frontend asset SHA stayed d83c698123ed3f5e75256bf9799ae712f901411afb935a67637015e9c22fb37c across all H runs. Visible UI build metadata was absent; backend release provenance and a post-deployment check remain unverified."
+    ],
+    "limits": [
+      "All Phase 1/2/3 features remain launch scope. The current requirement-register history, policy observations and blocked Stage C/F/G checks are retained. This Stage H run is a bounded current regression subset; historical passes are not relabelled as fresh comprehensive feature passes.",
+      "Two critical-journey cycles use fresh owned products/contacts and repeat the seven available paths. Each still retains its inherited role, physical-device, provider, natural-ageing or accounting-policy limits. E3B issued debit accounting and E6B separate staff/manager disposal remain blocked in both cycles.",
+      "H01 public frontend hashes and visible Help/Advanced metadata are current observations; no authoritative backend commit/release/CI comparison was supplied. Equal frontend fingerprints cannot prove an unchanged backend revision across the two cycles.",
+      "H06: real restricted-user denial, independent roles, second-company isolation and dedicated security/reset/recovery identities remain unavailable. Owner-positive actions and own-session logout cannot replace those requirements.",
+      "H07: scheduled jobs, email/SMS/webhook receipt/signatures/retries, database backups and isolated restoration remain blocked as recorded in Stage F. Physical printers/scanners/drawer remain explicitly skipped.",
+      "H08: an approved browser/device launch list was not supplied. The complete critical journeys use Chromium/Windows. Provisional fresh Firefox/WebKit desktop smoke and Chromium mobile-width observations are separate from full journey/PDF/offline/device acceptance across those engines.",
+      "H09: mixed-tax/discount/FX/costing/credit-boundary policy cases, every alternate role/branch/tenant combination, legal approval, Help videos and independently reproduced backend CI/build evidence remain unverified. A current module-data read is not full functional coverage of that module.",
+      "H10: no authoritative identified deployment/release evidence is available. H90 is final smoke of the current environment; it does not certify an unidentified new deployment or authorize deployment.",
+      "H04 verifies the three previously fixed report types with owned AR 13.37, AP 17.43 and an expense delta of 12.34, checking CSV/PDF source parity. Other report types, full tenant aggregate/FX/costing policy and statutory compliance are not certified.",
+      "Stage G uses at most two owned concurrent requests and a paced sequential timing baseline. It does not establish production load capacity, all interleavings, worker/database outage recovery, offline cold bootstrap support or an agreed latency SLA.",
+      "A separate 177-entry requirement reconciliation distinguishes 79 entries with only scoped related evidence, 24 blocked/partial extensions, 6 physical/software-only entries, and 68 not functionally retested in this bounded Stage H campaign. These are coverage dispositions, not pass percentages or newly confirmed defects. H09 remains incomplete; no whole-feature completion is inferred."
+    ],
+    "corrections": [
+      "All live campaigns ran serially under the shared lock, with no automatic mutation retries. The 31-case H denominator retains the 29 original checks plus H11/H12 added before cycle 2. Partial and blocked cases were not removed.",
+      "Cleanup verified ledger-owned IDs/SKUs and QA branches, compensated owned stock to zero, then used the same status-only archive PUT as the native UI. Cancellation retained persisted invoice line IDs; final independent closure checks passed.",
+      "79 local safety/assessment tests and two H dispatch guards passed. All native and summary PDF pages were rendered/reviewed; portable hashes, links and sensitive-value exclusions were checked. Backend CI counts were not independently reproduced.",
+      "Before cycle 2, coverage review added H11 Cash-credit drawer/X-Z reconciliation and H12 Credit/Debit Classic secondary-brand/letterhead print output. The original cases remained and both repeated critical-journey implementations were unchanged.",
+      "Matching Firefox/WebKit engines were installed into ignored test-results. The final H08 cold run passed all three desktop engine smokes and the Chromium mobile-width observation. H90 ran afterward. Full browser/device acceptance remains partial without the agreed complete matrix and alternate-engine journeys.",
+      "H03 initially changed an extraneous total field to 201 while leaving the native totalAmount at 200. HTTP 201 was correct; fresh readback confirmed draft total 200. The initial oversized-credit finding was rejected. Run 3 used totalAmount 201/231 and both correctly returned 422.",
+      "H02 initially used the undeclared /recurring-invoices URL, whose Not Found page correctly failed the company guard. The script switched to the declared /recurring-invoices/new route and recorded every attempted route. All 22 module reads and 19 routes passed from the beginning in run 3.",
+      "H11 setup omitted required status and correctly received 422 status required. The request now specifies draft. Its complete paid-source, issued-credit, native Cash-refund and X/Z path passed from fresh records in run 4.",
+      "H04/H11 referenced writeScope without importing it. H04 stopped before exporting, and H11 could not submit the native refund when reaching that step. The import was corrected. Both complete controls passed cold in run 4, including positive report data and final smoke.",
+      "H08 had a replacement character in the literal ellipsis of its POS placeholder. The page loaded; the selector was wrong. It now uses the unique observed ASCII prefix. All three engine smokes passed in run 4; no current browser-compatibility failure was reproduced."
+    ],
+    "recovery": [
+      "All 64 owned journal records are checkpointed. All 26 products are archived at zero stock; five customers and three suppliers are inactive with zero statement balances. All four owned shifts (22-25) are closed.",
+      "Owned unpaid AR/draft invoices were cancelled; credits resolved; temporary report bill/expense/category, lot metadata and stations removed through supported operations. Synthetic sales, payment, receiving, disposal, transfer and activity histories remain intentionally.",
+      "Settings, document-template content and canonical product 4 stock match the original baselines. Owned sessions ended, restore flags are clear and the shared live lock is released. No deployment, commit, push or work beyond H occurred."
+    ],
+    "evidence": [
+      "blob-report\\archive\\stage-h-2026-12-04\\closure-verification.json",
+      "blob-report\\archive\\stage-h-2026-12-04\\offline-verification.json",
+      "blob-report\\archive\\stage-h-2026-12-04\\cycle-1-verification.json",
+      "blob-report\\archive\\stage-h-2026-12-04\\automation-candidate-review.json",
+      "blob-report\\archive\\stage-h-2026-12-04\\native-pdf-review.json",
+      "docs/stage-h-2026-12-04/requirement-review.json",
+      "blob-report\\archive\\stage-h-2026-12-04\\run-1\\source-manifest.json",
+      "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\stage-h-2026-12-04\\run-1\\artifacts\\cleanup.teardown.ts-SUPPOR-31615-ures-and-end-owned-sessions-stage-h-cleanup\\attachments\\final-campaign-recovery-0b7a8995abc5432285004fd14ed56ee0c87ce5c2.json",
+      "blob-report\\archive\\stage-h-2026-12-04\\run-2\\source-manifest.json",
+      "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\stage-h-2026-12-04\\run-2\\artifacts\\cleanup.teardown.ts-SUPPOR-31615-ures-and-end-owned-sessions-stage-h-cleanup\\attachments\\final-campaign-recovery-19bdb8006e40e8e9ec6d75d7672b2c64dcb98aaa.json",
+      "blob-report\\archive\\stage-h-2026-12-04\\run-3\\source-manifest.json",
+      "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\stage-h-2026-12-04\\run-3\\artifacts\\cleanup.teardown.ts-SUPPOR-31615-ures-and-end-owned-sessions-stage-h-cleanup\\attachments\\final-campaign-recovery-86b49249e5e377a2a9d9ae79369f7a9abcec4984.json",
+      "blob-report\\archive\\stage-h-2026-12-04\\run-4\\source-manifest.json",
+      "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\stage-h-2026-12-04\\run-4\\artifacts\\cleanup.teardown.ts-SUPPOR-31615-ures-and-end-owned-sessions-stage-h-cleanup\\attachments\\final-campaign-recovery-d636b29b009760b0af138651d6bc0e09e421181d.json"
+    ],
+    "pdfVerified": [
+      "The seven available core chains completed two successive fresh-fixture runs: purchasing/settlement, taxable split-tender POS, custom text/font conversion/collections, returns/credit, transfers/disputes, perishables and processing. Partial and blocked extensions remain explicit.",
+      "H02: 22 API reads/19 declared routes. H03: native credit 200 accepted; 201/231 refused. H05: own logout and anonymous denial 401. The rejected initial credit candidate was actually stored as a valid draft 200.",
+      "H04: owned AR 13.37/AP 17.43 and expense increase 12.34 agree with three native CSV/PDF exports. H11: Cash refund 60 changes drawer 500 to 440; X/Z count one, variance zero; remaining 140 resolved.",
+      "Chromium 151.0.7922.34, Firefox 153.0 and WebKit 26.5 passed desktop read/navigation smoke. Chromium 390px POS had no horizontal document overflow in the sampled state. Full alternate-engine journeys and physical devices remain unverified.",
+      "Credit/Debit Classic print carries the secondary accent and QA letterhead. All 28 unique native PDFs (33 pages) were rendered/reviewed; actual custom fonts, 80mm reports and source parity checked. Final current-environment smoke passed; observed frontend SHA unchanged."
+    ],
+    "pdfLimits": [
+      "Full launch scope remains all 177 entries: 51 Phase 1, 65 Phase 2, 61 Phase 3. The separate reconciliation distinguishes 79 scoped related entries, 24 blocked/partial extensions, 6 physical/software-only entries and 68 not functionally retested in H. None is a whole-feature certificate.",
+      "Both cycles retain issued debit accounting/dispatch and independent staff-to-manager disposal blockers. Owner-positive actions cannot establish restricted roles, second-tenant isolation or dedicated security/reset/recovery acceptance.",
+      "Actual scheduler/email/SMS/webhook receipt/signature/retry, database backup/retention and isolated restore remain blocked. Physical printers/scanners/drawer remain skipped under the user instruction.",
+      "No authoritative backend/release/CI identity or deployment evidence is available. Equal frontend hashes do not prove an unchanged backend. H90 is current-environment smoke, not identified post-deployment acceptance.",
+      "Browser smoke is limited to desktop reads/navigation and a Chromium mobile-width observation. Full journeys/PDFs/offline, the agreed supported device matrix, performance SLA, sustained load and fault recovery remain unverified.",
+      "Accounting/rounding/FX/costing and other policy boundaries, every module/role/branch combination, legal approval and Help content remain incomplete. No stability probability or issue-free launch guarantee is inferred."
+    ],
+    "pdfCorrections": [
+      "Corrected automation: undeclared recurring URL, wrong credit total field, omitted draft status, missing writeScope import and a corrupted ellipsis selector. Each affected full control reran cold; initial script failures are not developer application tickets.",
+      "Latest reviewed evidence spans serial H runs 1-4. Both critical-cycle implementations were unchanged; added recent-fix controls retained all original cases. No unresolved automation error remains in current case results.",
+      "79 local checks, two H dispatch guards and independent closure/source/font/width/export assertions passed. Packages contain redacted evidence and hashes; credentials, auth state, raw console/traces, private ledgers and downloaded browser binaries are excluded."
+    ]
+  }
+}

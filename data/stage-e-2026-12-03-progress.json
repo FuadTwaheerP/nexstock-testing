@@ -1,0 +1,33 @@
+{
+  "stage": "E only",
+  "date": "2026-12-03",
+  "status": "Complete for available Stage E paths; remaining coverage partial/blocked",
+  "archive": "blob-report/archive/stage-e-2026-12-03",
+  "runner": "node scripts/run-stage-e.mjs --authorized-stage-e",
+  "pending": [],
+  "expectedBlocked": [
+    "E3B issued debit accounting/settlement; linked freight/service draft/PDF already verified",
+    "E6B independent staff-request/manager decision; owner disposal path verified"
+  ],
+  "knownClearedAvailablePaths": [
+    "E1 purchasing",
+    "E3 quotation conversion/fonts/collections",
+    "E4 partial returns/refund/allocation",
+    "E5 transfer/dispute",
+    "E6 perishable intake/sale/disposal",
+    "E7 processing queue/ticket/completion"
+  ],
+  "privateRecovery": "test-results/stage-e-current.json",
+  "reviewInput": "data/stage-e-2026-12-03-review.json",
+  "laterStagesExecuted": false,
+  "finalized": "2026-12-04",
+  "counts": {
+    "functional": 9,
+    "PASS": 1,
+    "PARTIAL": 6,
+    "BLOCKED": 2,
+    "APPLICATION FAIL": 0,
+    "supportPASS": 3
+  },
+  "recoveryVerified": true
+}

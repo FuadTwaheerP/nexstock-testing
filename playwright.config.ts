@@ -172,5 +172,10 @@ export default defineConfig({
     },
     { name: 'api-read', testMatch: '**/*.read.spec.ts' },
     { name: 'api-write', testMatch: '**/*.write.spec.ts' },
-  ],
+  ].map(project => ({
+    ...project,
+    // Module names repeat in later phases. Keep these original projects inside
+    // Phase 1; the dedicated Phase 2/3 configs supply their own project lists.
+    testIgnore: [...('testIgnore' in project ? project.testIgnore : []), '**/phase2/**', '**/phase3/**', '**/stage-b/**', '**/stage-c/**', '**/stage-d/**', '**/stage-d-retest/**','**/stage-d-dec3/**', '**/stage-e/**', '**/stage-f/**', '**/stage-g/**', '**/stage-h/**'],
+  })),
 });

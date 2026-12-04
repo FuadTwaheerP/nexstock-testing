@@ -1,0 +1,70 @@
+[
+  {
+    "source": "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\stage-h-2026-12-04\\run-2\\artifacts\\e1-purchasing.ui-H-C2-E1-s-1ebfb-atch-installments-statement-chromium-stage-h\\linked-supplier-statement.pdf",
+    "pages": [
+      "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\tmp\\pdfs\\stage-h-cycle2-native\\01-linked-supplier-statement-1.png"
+    ]
+  },
+  {
+    "source": "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\stage-h-2026-12-04\\run-2\\artifacts\\e2-pos.ui-H-C2-E2-open-shi-453da-ceipt-movements-X-Z-closure-chromium-stage-h\\POS-invoice-receipt.pdf",
+    "pages": [
+      "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\tmp\\pdfs\\stage-h-cycle2-native\\02-POS-invoice-receipt-1.png"
+    ]
+  },
+  {
+    "source": "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\stage-h-2026-12-04\\run-2\\artifacts\\e2-pos.ui-H-C2-E2-open-shi-453da-ceipt-movements-X-Z-closure-chromium-stage-h\\X-before-close.pdf",
+    "pages": [
+      "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\tmp\\pdfs\\stage-h-cycle2-native\\03-X-before-close-1.png",
+      "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\tmp\\pdfs\\stage-h-cycle2-native\\03-X-before-close-2.png"
+    ]
+  },
+  {
+    "source": "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\stage-h-2026-12-04\\run-2\\artifacts\\e2-pos.ui-H-C2-E2-open-shi-453da-ceipt-movements-X-Z-closure-chromium-stage-h\\z-roll.pdf",
+    "pages": [
+      "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\tmp\\pdfs\\stage-h-cycle2-native\\04-z-roll-1.png",
+      "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\tmp\\pdfs\\stage-h-cycle2-native\\04-z-roll-2.png"
+    ]
+  },
+  {
+    "source": "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\stage-h-2026-12-04\\run-2\\artifacts\\e3-quotation.ui-H-C2-E3-cu-e0089-allments-customer-statement-chromium-stage-h\\invoice-custom-font.pdf",
+    "pages": [
+      "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\tmp\\pdfs\\stage-h-cycle2-native\\05-invoice-custom-font-1.png"
+    ]
+  },
+  {
+    "source": "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\stage-h-2026-12-04\\run-2\\artifacts\\e3-quotation.ui-H-C2-E3-cu-e0089-allments-customer-statement-chromium-stage-h\\quotation-custom-font.pdf",
+    "pages": [
+      "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\tmp\\pdfs\\stage-h-cycle2-native\\06-quotation-custom-font-1.png"
+    ]
+  },
+  {
+    "source": "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\stage-h-2026-12-04\\run-2\\artifacts\\e3b-debit.ui-H-C2-E3B-debi-d1cbf-and-refund-policy-extension-chromium-stage-h\\linked-freight-service-debit.pdf",
+    "pages": [
+      "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\tmp\\pdfs\\stage-h-cycle2-native\\07-linked-freight-service-debit-1.png"
+    ]
+  },
+  {
+    "source": "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\stage-h-2026-12-04\\run-2\\artifacts\\e5-transfer.ui-H-C2-E5-tra-d7c08-age-PDFs-dispute-resolution-chromium-stage-h\\native-delivery-slip-completed.pdf",
+    "pages": [
+      "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\tmp\\pdfs\\stage-h-cycle2-native\\08-native-delivery-slip-completed-1.png"
+    ]
+  },
+  {
+    "source": "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\stage-h-2026-12-04\\run-2\\artifacts\\e5-transfer.ui-H-C2-E5-tra-d7c08-age-PDFs-dispute-resolution-chromium-stage-h\\native-delivery-slip-draft.pdf",
+    "pages": [
+      "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\tmp\\pdfs\\stage-h-cycle2-native\\09-native-delivery-slip-draft-1.png"
+    ]
+  },
+  {
+    "source": "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\stage-h-2026-12-04\\run-2\\artifacts\\e5-transfer.ui-H-C2-E5-tra-d7c08-age-PDFs-dispute-resolution-chromium-stage-h\\native-delivery-slip-pending.pdf",
+    "pages": [
+      "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\tmp\\pdfs\\stage-h-cycle2-native\\10-native-delivery-slip-pending-1.png"
+    ]
+  },
+  {
+    "source": "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\stage-h-2026-12-04\\run-2\\artifacts\\e5-transfer.ui-H-C2-E5-tra-d7c08-age-PDFs-dispute-resolution-chromium-stage-h\\native-delivery-slip-transit.pdf",
+    "pages": [
+      "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\tmp\\pdfs\\stage-h-cycle2-native\\11-native-delivery-slip-transit-1.png"
+    ]
+  }
+]

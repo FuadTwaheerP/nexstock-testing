@@ -1,0 +1,6 @@
+import {test,expect} from 'playwright/test';
+import {readFileSync} from 'node:fs';
+import {authPath,guard,signIn,logout,journalPath} from '../phase3/support/phase3';
+import {QA,state,save} from './support';
+import {recover} from './recovery';
+test('SUPPORT recover Stage G resilience and bounded concurrency fixtures and end owned sessions',async({page,context},info)=>{info.setTimeout(900000);const origin=new URL(process.env.BASE_URL!).origin,auth=JSON.parse(readFileSync(authPath,'utf8')),token=auth.origins.find((x:any)=>x.origin===origin).localStorage.find((x:any)=>x.name==='nexstock_access_token').value;const ended=await context.request.post(origin+'/app/api/v1/auth/logout',{headers:{authorization:'Bearer '+token,accept:'application/json'},data:{},maxRedirects:0,maxRetries:0});expect([200,401]).toContain(ended.status());await guard(context,info);await signIn(page);await context.storageState({path:'test-results/stage-g-cleanup-auth.json'});try{const qa=new QA(page,info,[/^\/settings(?:\/document-template)?$/]);await qa.init();await recover(qa);const j=JSON.parse(readFileSync(journalPath,'utf8'));expect(j.events.filter((e:any)=>e.category==='unexpected-write')).toEqual([]);await qa.save('recovery-baseline-oracle',{settingsTemplateCanonicalStockUnchanged:true,owned:state().owned||[]});}finally{await logout(page);}});

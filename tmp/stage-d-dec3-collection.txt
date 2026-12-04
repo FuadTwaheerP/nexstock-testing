@@ -1,0 +1,24 @@
+Listing tests:
+  [stage-d-setup] › auth.setup.ts:6:1 › SUPPORT authenticate Stage D fix retest and capture fresh baselines
+  [chromium-stage-d] › cash.ui.spec.ts:10:1 › C01 RDF-REGISTER-REFUND native Cash partial-credit payout reaches refunding drawer
+  [chromium-stage-d] › cash.ui.spec.ts:21:37 › C02-cash RDF-REGISTER-REFUND method recognition and noncash isolation
+  [chromium-stage-d] › cash.ui.spec.ts:21:37 › C02-CASH RDF-REGISTER-REFUND method recognition and noncash isolation
+  [chromium-stage-d] › cash.ui.spec.ts:26:1 › C02-typed-name RDF-REGISTER-REFUND cash-typed company method without Cash in its name
+  [chromium-stage-d] › cash.ui.spec.ts:34:1 › C03 RDF-REGISTER-REFUND X Z totals and A4 roll PDFs after all cash payouts
+  [chromium-stage-d] › documents.ui.spec.ts:6:1 › B01 SD-DOC-001 native secondary colour persistence preview and preset PDFs
+  [chromium-stage-d] › documents.ui.spec.ts:30:1 › B02 SD-DOC-001 credit and debit browser-print families in preset and canvas layouts
+  [chromium-stage-d] › documents.ui.spec.ts:48:1 › B03 SD-DOC-001 restored unset secondary colour does not leak into later PDFs
+  [chromium-stage-d] › financial.ui.spec.ts:13:25 › F-unregistered-exempt RDF-FIN-CREDIT-EXEMPT effective company VAT ceiling
+  [chromium-stage-d] › financial.ui.spec.ts:13:25 › F-unregistered-standard RDF-FIN-CREDIT-EXEMPT effective company VAT ceiling
+  [chromium-stage-d] › financial.ui.spec.ts:13:25 › F-registered-exempt RDF-FIN-CREDIT-EXEMPT effective company VAT ceiling
+  [chromium-stage-d] › financial.ui.spec.ts:13:25 › F-registered-zero-rated RDF-FIN-CREDIT-EXEMPT effective company VAT ceiling
+  [chromium-stage-d] › financial.ui.spec.ts:13:25 › F-registered-non-taxable RDF-FIN-CREDIT-EXEMPT effective company VAT ceiling
+  [chromium-stage-d] › financial.ui.spec.ts:13:25 › F-registered-standard-15 RDF-FIN-CREDIT-EXEMPT effective company VAT ceiling
+  [chromium-stage-d] › financial.ui.spec.ts:13:25 › F-registered-standard-10 RDF-FIN-CREDIT-EXEMPT effective company VAT ceiling
+  [chromium-stage-d] › reports.ui.spec.ts:18:3 › R-net-margin RDF-REPORT-EXTRA-PDF native PDF CSV and positive data parity
+  [chromium-stage-d] › reports.ui.spec.ts:18:3 › R-receivablesAging RDF-REPORT-EXTRA-PDF native PDF CSV and positive data parity
+  [chromium-stage-d] › reports.ui.spec.ts:18:3 › R-payablesAging RDF-REPORT-EXTRA-PDF native PDF CSV and positive data parity
+  [chromium-stage-d] › retest.ui.spec.ts:3:1 › DISCOVERY deployed amended Stage D native controls and read contracts
+  [stage-d-cleanup] › cleanup.teardown.ts:6:1 › SUPPORT recover Stage D fix retest fixtures and end owned sessions
+Total: 21 tests in 7 files
+STAGE_D_RESULT={"directory":"C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\stage-d-dec3-2026-12-03\\collection","exit":0,"listOnly":true}

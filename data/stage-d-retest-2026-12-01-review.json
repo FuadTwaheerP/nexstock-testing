@@ -1,0 +1,238 @@
+{
+  "complete": true,
+  "confirmedIds": [
+    "RDF-FIN-CREDIT-EXEMPT",
+    "RDF-REGISTER-REFUND",
+    "RDF-REPORT-EXTRA-PDF",
+    "RDF-SECONDARY-PRINT"
+  ],
+  "reclassifiedIds": [
+    "RDF-FIN-RECURRING",
+    "RDF-SALES-FILTERS",
+    "RDF-VAT-RETURN-DELTAS"
+  ],
+  "supersededIds": [
+    "RDF-FIN-CREDIT-NOTE"
+  ],
+  "bugs": [
+    {
+      "id": "RDF-FIN-CREDIT-EXEMPT",
+      "title": "An exempt 200-line credit can be issued with an allocatable balance of 231 (SD-FIN-001 remains open)",
+      "environment": "Production https://nexstock.stylotech.mu/app; Nexstock QA Company; Windows / Chromium / Playwright 1.62.1; 1920 × 1080; 1 December 2026. Owner account; owned synthetic QA records only.",
+      "priority": "High",
+      "steps": [
+        "Create an active owned QA customer and a service priced 200, taxable=false, vat_class=exempt. Verify company taxRegistered=false and taxPercentage=0.",
+        "Use the native credit-note editor to capture a coherent draft: billing correction, one product, quantity 1, price 200 and line total 200. No linked invoice, tax, shipping or other lines.",
+        "POST /app/api/v1/sales/credit-notes with the same native request, changing only totalAmount to 201. Repeat separately with totalAmount=231.",
+        "GET each saved credit by its returned ID; compare document total and remainingBalance with the 200 exempt line.",
+        "POST /app/api/v1/sales/credit-notes/{231-credit-id}/issue and GET the resource again."
+      ],
+      "expected": "Reject excess totals with HTTP 422 sales.totals_inconsistent; do not persist or issue credit above the tax-exempt 200 line. A coherent 200 credit remains accepted.",
+      "actual": "Both 201 and 231 requests returned HTTP 201 and persisted those totals/remaining balances against a 200 line. In the repeated run, credit 38 (CN-S3HBZM) issued with HTTP 200: status=open, total=231, remainingBalance=231, allocatable=true, while quantity=1, price=200 and line total=200. A much larger total of 1,000 was correctly rejected, so the guard exists but does not enforce this exempt-line boundary.",
+      "attachments": [
+        "C:/Users/amiirah/Documents/Projects/nexstock-testing/blob-report/archive/stage-d-retest-2026-12-01/run-6/artifacts/arithmetic.ui-F03-SD-FIN-0-077a5-ing-with-persisted-readback-chromium-stage-d/exempt-credit-ceiling.json",
+        "C:/Users/amiirah/Documents/Projects/nexstock-testing/blob-report/archive/stage-d-retest-2026-12-01/run-6/artifacts/arithmetic.ui-F03-SD-FIN-0-077a5-ing-with-persisted-readback-chromium-stage-d/overstated-credit-issue.json",
+        "C:/Users/amiirah/Documents/Projects/nexstock-testing/blob-report/archive/stage-d-retest-2026-12-01/run-6/artifacts/arithmetic.ui-F03-SD-FIN-0-077a5-ing-with-persisted-readback-chromium-stage-d/overstated-credit-immediate-recovery.json"
+      ],
+      "comment": "Confirmed by saved-resource readback and issuance, not HTTP success alone. The issued synthetic balance was immediately cleared through a record-only bank refund; no provider transaction occurred. Group the earlier credit-note excess-total candidate under this ticket. Derive allowable VAT from the effective tax class/company context; the exact erroneous upper threshold and backend implementation are not established by this QA repository."
+    },
+    {
+      "id": "RDF-REGISTER-REFUND",
+      "title": "Native Cash credit-note refund settles the credit but is omitted from drawer cash and X report (SD-REG-001/002)",
+      "environment": "Production https://nexstock.stylotech.mu/app; Nexstock QA Company; Windows / Chromium / Playwright 1.62.1; 1920 × 1080; 1 December 2026. Owner account; owned synthetic QA records only.",
+      "priority": "High",
+      "steps": [
+        "Create and settle an owned 200 invoice. Create and issue a linked billing-correction credit for 100 for the same QA customer.",
+        "Apply 40 of that credit to another owned unpaid 200 invoice; verify credit remainingBalance=60 and invoice due=160.",
+        "Open a dedicated QA register with opening float 500 and no sales in the shift. Record Cash In 20 (Float top-up) and Cash Out 10 (Petty cash). Confirm expected cash=510.",
+        "Open the credit details page, select Record refund, amount 60 and native method Cash. Submit once.",
+        "Reload the credit, GET /app/api/v1/pos/register and GET /app/api/v1/pos/register/{owned-id}/x-report."
+      ],
+      "expected": "The credit settles with allocatedAmount=40, refundedAmount=60 and remainingBalance=0. The active drawer and X report record cash refunds of 60 and expected cash 500+20−10−60=450.",
+      "actual": "The native request {amount:60,method:\"Cash\"} returned HTTP 201 and correctly settled the credit, but the active register still reported expected_cash=510 and cash_refunds=0. X report refunds count/total/cash and cash.cash_refunds were all 0, with cash.expected=510. In the first reproduction this was credit 35 (CN-FO694X), register 15; movements contained only the 20 in and 10 out. The later Z report reproduced the omitted refund: expected cash 510 versus counted 450, variance -60; A4 and correctly requested 80 mm (paper=roll) artifacts generated successfully.",
+      "attachments": [
+        "C:/Users/amiirah/Documents/Projects/nexstock-testing/blob-report/archive/stage-d-retest-2026-12-01/run-5/artifacts/operations.ui-O04-SD-REG-0-4c8da-llocated-credit-cash-refund-chromium-stage-d/allocated-credit-cash-refund.json",
+        "C:/Users/amiirah/Documents/Projects/nexstock-testing/blob-report/archive/stage-d-retest-2026-12-01/run-5/artifacts/operations.ui-O04-SD-REG-0-4c8da-llocated-credit-cash-refund-chromium-stage-d/refund-drawer-oracle.json",
+        "C:/Users/amiirah/Documents/Projects/nexstock-testing/blob-report/archive/stage-d-retest-2026-12-01/run-5/artifacts/operations.ui-O05-SD-REG-0-cb361-s-after-movement-and-refund-chromium-stage-d/x-report-json.json",
+        "C:/Users/amiirah/Documents/Projects/nexstock-testing/blob-report/archive/stage-d-retest-2026-12-01/run-7/artifacts/operations.ui-O05-SD-REG-0-cb361-s-after-movement-and-refund-chromium-stage-d/z-report-json.json",
+        "C:/Users/amiirah/Documents/Projects/nexstock-testing/blob-report/archive/stage-d-retest-2026-12-01/run-7/artifacts/operations.ui-O05-SD-REG-0-cb361-s-after-movement-and-refund-chromium-stage-d/x-report-roll.pdf",
+        "C:/Users/amiirah/Documents/Projects/nexstock-testing/blob-report/archive/stage-d-retest-2026-12-01/run-7/artifacts/operations.ui-O05-SD-REG-0-cb361-s-after-movement-and-refund-chromium-stage-d/z-report-a4.pdf"
+      ],
+      "comment": "One refund-accounting defect affects the register and its reports; do not raise duplicate X/Z tickets for the same missing refund. Valid cash movements and a Cash Out exceeding drawer cash were independently verified. The native method value is capitalized Cash; normalization/current-shift attribution should be reviewed, but QA has not established the backend root cause. All tender/refund entries were synthetic; physical drawer operation was skipped."
+    },
+    {
+      "id": "RDF-REPORT-EXTRA-PDF",
+      "title": "Profit/net-margin and AR/AP aging standard reports still offer CSV only (SD-REP-006 partially fixed)",
+      "environment": "Production https://nexstock.stylotech.mu/app; Nexstock QA Company; Windows / Chromium / Playwright 1.62.1; 1920 × 1080; 1 December 2026. Owner account; owned synthetic QA records only.",
+      "priority": "Medium",
+      "steps": [
+        "Open Reports & Analytics as the QA company owner.",
+        "Select Profit & net margin; wait for the report panel and inspect its export actions.",
+        "Repeat for Accounts receivable aging and Accounts payable aging.",
+        "Compare with the report-focus generator, which now offers PDF/CSV for the other standard report types."
+      ],
+      "expected": "Every standard report exposes a native PDF export as well as CSV, including the profit/net-margin and AR/AP aging reports, as stated in the amended fix.",
+      "actual": "All three loaded native report panels exposed a single Export CSV action and no PDF export. The generic report-focus options do not offer these three report types as an alternative. In contrast, PDF and CSV generation/download passed for stockMovement, lowStockSummary, storeComparison, categoryValuation, salesByProduct, productProfitability, salesSummary and vatReturn.",
+      "attachments": [
+        "C:/Users/amiirah/Documents/Projects/nexstock-testing/blob-report/archive/stage-d-retest-2026-12-01/run-6/artifacts/reporting.ui-R04-SD-REP-00-ca7ca--native-export-availability-chromium-stage-d/margin-aging-export-controls.json",
+        "C:/Users/amiirah/Documents/Projects/nexstock-testing/blob-report/archive/stage-d-retest-2026-12-01/run-6/artifacts/reporting.ui-R04-SD-REP-00-ca7ca--native-export-availability-chromium-stage-d/export-1.png",
+        "C:/Users/amiirah/Documents/Projects/nexstock-testing/blob-report/archive/stage-d-retest-2026-12-01/run-6/artifacts/reporting.ui-R04-SD-REP-00-ca7ca--native-export-availability-chromium-stage-d/export-2.png",
+        "C:/Users/amiirah/Documents/Projects/nexstock-testing/blob-report/archive/stage-d-retest-2026-12-01/run-6/artifacts/reporting.ui-R04-SD-REP-00-ca7ca--native-export-availability-chromium-stage-d/export-3.png"
+      ],
+      "comment": "Group these three identical missing PDF capabilities in one ticket. This does not claim the newly added eight generator PDF types are broken. QA verified the native owner-facing panels and inspected their deployed CSV-only handlers; undocumented backend PDF routes were not guessed or treated as failures. Add the native actions and verify that PDF filters/data match CSV."
+    },
+    {
+      "id": "RDF-SECONDARY-PRINT",
+      "title": "Credit-note and debit-note native Print/PDF output ignores the saved secondary brand colour (SD-DOC-001 partially fixed)",
+      "environment": "Production https://nexstock.stylotech.mu/app; Nexstock QA Company; Windows / Chromium / Playwright 1.62.1; 1920 × 1080; 1 December 2026. Owner account; owned synthetic QA records only. Current account theme: dark. PDF background graphics enabled; no physical printer.",
+      "priority": "Medium",
+      "steps": [
+        "In Document Builder save secondary_color=#c026d3. Confirm it persists through a fresh template GET and reload.",
+        "Select Modern preset, retaining that secondary colour; reload an owned Credit Note details page.",
+        "Click its native Print / Save as PDF action and render the resulting print styles to PDF.",
+        "Reload an owned Debit Note details page and click its native PDF action, which invokes browser print. Render the same print styles to PDF.",
+        "Repeat both document types with Classic selected and then the saved Canvas layout. Confirm saved template settings before each pair.",
+        "Compare the six resulting PDFs with the Invoice/Quotation PDF controls using the same accent."
+      ],
+      "expected": "The saved secondary colour is applied to the customer-facing native Credit Note and Debit Note PDF/print output in each supported selected layout, matching the amended every-PDF-family claim.",
+      "actual": "All six Credit Note/Debit Note print PDFs lacked the saved #c026d3 accent. The credit-note output retained a teal banner/total and the debit-note output retained its teal heading/icon; the appearance remained the legacy view when Modern, Classic and Canvas preferences changed. Fresh template resources confirmed secondary_color=#c026d3 and the selected layout before each pair. Native actions were invoked and the print observer incremented. All six server Invoice/Quotation controls contained the saved accent, so saving/configuration itself works. Other teal/green colours printed, so this was not a monochrome or disabled-background setting.",
+      "attachments": [
+        "C:/Users/amiirah/Documents/Projects/nexstock-testing/blob-report/archive/stage-d-retest-2026-12-01/run-8/artifacts/documents.ui-B02-SD-DOC-00-b42ac-n-preset-and-canvas-layouts-chromium-stage-d/secondary-credit-debit-print-colours.json",
+        "C:/Users/amiirah/Documents/Projects/nexstock-testing/blob-report/archive/stage-d-retest-2026-12-01/run-8/artifacts/documents.ui-B02-SD-DOC-00-b42ac-n-preset-and-canvas-layouts-chromium-stage-d/print-template-modern.json",
+        "C:/Users/amiirah/Documents/Projects/nexstock-testing/blob-report/archive/stage-d-retest-2026-12-01/run-8/artifacts/documents.ui-B02-SD-DOC-00-b42ac-n-preset-and-canvas-layouts-chromium-stage-d/print-template-classic.json",
+        "C:/Users/amiirah/Documents/Projects/nexstock-testing/blob-report/archive/stage-d-retest-2026-12-01/run-8/artifacts/documents.ui-B02-SD-DOC-00-b42ac-n-preset-and-canvas-layouts-chromium-stage-d/print-template-canvas.json",
+        "C:/Users/amiirah/Documents/Projects/nexstock-testing/blob-report/archive/stage-d-retest-2026-12-01/run-8/artifacts/documents.ui-B02-SD-DOC-00-b42ac-n-preset-and-canvas-layouts-chromium-stage-d/modern-credit-note-browser-print.pdf",
+        "C:/Users/amiirah/Documents/Projects/nexstock-testing/blob-report/archive/stage-d-retest-2026-12-01/run-8/artifacts/documents.ui-B02-SD-DOC-00-b42ac-n-preset-and-canvas-layouts-chromium-stage-d/modern-debit-note-browser-print.pdf",
+        "C:/Users/amiirah/Documents/Projects/nexstock-testing/blob-report/archive/stage-d-retest-2026-12-01/run-8/artifacts/documents.ui-B02-SD-DOC-00-b42ac-n-preset-and-canvas-layouts-chromium-stage-d/canvas-credit-note-browser-print.pdf",
+        "C:/Users/amiirah/Documents/Projects/nexstock-testing/blob-report/archive/stage-d-retest-2026-12-01/run-8/artifacts/documents.ui-B02-SD-DOC-00-b42ac-n-preset-and-canvas-layouts-chromium-stage-d/canvas-debit-note-browser-print.pdf",
+        "C:/Users/amiirah/Documents/Projects/nexstock-testing/blob-report/archive/stage-d-retest-2026-12-01/run-7/artifacts/documents.ui-B01-SD-DOC-00-10c03-nce-preview-and-preset-PDFs-chromium-stage-d/modern-invoice.pdf"
+      ],
+      "comment": "Group both affected native print families and their repeated layouts under this missing branding binding. This does not claim the server Invoice/Quotation PDF controls failed. The native Debit Note PDF button invokes window.print; no undocumented backend PDF route was guessed. PDFs were rendered with Chromium print media and background graphics, parsed for painted colours and visually inspected. Original template settings were restored in finally; subsequent unset-colour PDF control passed. Physical print-device output remains skipped."
+    }
+  ],
+  "ticketResults": [
+    {
+      "id": "SD-FIN-001",
+      "status": "FAIL",
+      "detail": "Other document arithmetic guards pass; exempt 200-line credits still save/issue 201 or 231 balances (RDF-FIN-CREDIT-EXEMPT)."
+    },
+    {
+      "id": "SD-REG-001",
+      "status": "FAIL",
+      "detail": "Cash In/Out reasons and over-drawer cap pass; native Cash refund 60 is omitted from expected cash (RDF-REGISTER-REFUND)."
+    },
+    {
+      "id": "SD-REG-002",
+      "status": "FAIL (shared)",
+      "detail": "X/Z JSON and A4/80 mm PDFs work. The same refund omission gives expected 510 instead of 450 and Z variance -60."
+    },
+    {
+      "id": "SD-CN-003",
+      "status": "PASS (scoped)",
+      "detail": "Return destination persists; draft has no stock effect; issue adds only to selected QA branch; duplicate issue refused."
+    },
+    {
+      "id": "SD-CN-004",
+      "status": "PASS (scoped)",
+      "detail": "Allocate 40/refund 60 from credit 100; invoice/statement/aging and collected-cash exclusion agree; exhausted balance cannot be reused."
+    },
+    {
+      "id": "SD-GRN-003",
+      "status": "PASS (scoped)",
+      "detail": "Minimum no-PO receipt, stock, validation and manual serial/lot batch creation pass; cross-company numbering remains untested."
+    },
+    {
+      "id": "SD-REP-001",
+      "status": "PASS (scoped)",
+      "detail": "Native custom date/cashier/payment method filters combine in successful live queries. Independent second-cashier attribution is untested."
+    },
+    {
+      "id": "SD-REP-004",
+      "status": "PASS (scoped)",
+      "detail": "Known standard/zero/exempt sales, input VAT, linked-credit reversal and net-liability deltas pass. Complex policy cases remain unverified."
+    },
+    {
+      "id": "SD-REP-006",
+      "status": "FAIL",
+      "detail": "Eight generator report types export PDF/CSV; net-margin and AR/AP aging panels remain CSV-only (RDF-REPORT-EXTRA-PDF)."
+    },
+    {
+      "id": "SD-DASH-001",
+      "status": "PASS (scoped)",
+      "detail": "Four saved profit cards match source/report, with a 37.50 expense distinguishing gross/net. Restricted-role denial is untested."
+    },
+    {
+      "id": "SD-DOC-001",
+      "status": "FAIL (partial fix)",
+      "detail": "Setting/preview, six Invoice/Quotation PDFs and unset control pass. Six Credit/Debit native print PDFs ignore it (RDF-SECONDARY-PRINT)."
+    }
+  ],
+  "verified": [
+    "Invoices, quotations, debit notes, recurring schedules and POS rejected inconsistent totals and accepted coherent controls. Credit notes rejected a 1,000 total but still failed the smaller exempt-line ceiling; that failure is separate.",
+    "Exact-cent exclusive/inclusive VAT invoice arithmetic, a 20 discount and line-versus-subtotal rejection controls passed. Recurring schedule fixtures were future-dated and removed; nightly generation was not run.",
+    "Native Cash In 20 and Cash Out 10 with reasons worked; Cash Out 511 against expected 510 was rejected without changing movements. X/Z JSON and downloaded A4/80 mm (paper=roll) PDFs worked; refund accounting remains defective.",
+    "Returned-stock branch selection persisted. Draft saved without stock movement; issue added one unit only to the selected QA branch; a repeated issue was rejected without another stock increase.",
+    "Allocating 40 of a 100 credit left invoice due 160 and credit remaining 60. Statement and aging net balance were both 100 (160 current less 60 unapplied credit). Collected cash did not increase. Allocation/refund exhaustion guards passed; later settlement left the customer statement at zero.",
+    "Standalone receiving accepted only supplier/product/quantity, increased owned stock correctly and gave distinct same-company receipt numbers. Missing supplier/product and zero/negative quantities were rejected without stock movement. A manual serial and manufacturer lot created the expected serial/Shelf Life batch.",
+    "Native sales filters combined custom dates, cashier and payment method in successful live requests. Waiting for hydrated choices and the matching response removed the initial automation misclassification.",
+    "Under a temporary matching 15% QA VAT context, independent deltas were: standard net 200/VAT 30, zero-rated net 100, exempt net 200, input VAT 15, linked-credit VAT -15 and net-liability change 0. Persisted line classes/tax were read back; original settings were restored.",
+    "PDF and CSV generation/download passed for eight standard generator types. Their output was rendered and visually reviewed. The native VAT report PDF selector/Compile & Export flow also passed and its downloaded net liability (45.00) matched the same-day report source.",
+    "All four saved profit widgets matched the native source and the explicitly matched date/branch net-margin report. With a removable 37.50 expense: gross profit 4,588.00, net profit 4,550.50, gross margin 98.45% and net margin 97.65%. Component arithmetic and returned periods agreed.",
+    "Secondary colour saved/reloaded and appeared in Invoice and Quotation Modern/Classic/Canvas PDFs (six controls). Restoring secondary_color=null cleared the field and removed the accent from a later invoice PDF. Credit/Debit native print output failed separately."
+  ],
+  "limits": [
+    "This is the amended Stage D fix retest, not certification of all Phase 1/2/3 features or the whole launch. Stages E-H were not executed. Browser coverage here is Windows/Chromium at 1920 x 1080.",
+    "Physical printers, receipt printing, barcode scanners and the cash drawer were skipped as requested because no devices are available. Manual serial entry, downloaded PDFs, paper dimensions and Chromium print-engine output are software checks only.",
+    "No second disposable QA company or activated restricted staff/manager/security account was available. Cross-company first-of-day PO/GRN numbering and restricted-role denial were not passed. Same-company receipt uniqueness and owner-positive access do not establish these boundaries.",
+    "No controlled email/SMS inbox or webhook receiver was available. External delivery, invoice.paid webhook reception and provider payments were not exercised. Positive loyalty earning/reversal through credit settlement was not independently demonstrated; ledger/statement/aging settlement controls do not prove that integration.",
+    "An approved rule set is still absent for mixed-tax rounding, discount stacking, FX recognition, inventory costing, credit-limit boundaries and broader credit allocation/refund policy. These policy-dependent cases remain unverified; the prior acknowledgment was not treated as an accounting specification. Simple configured arithmetic is not accounting sign-off.",
+    "The developer-reported PHPUnit 1266 on SQLite/PostgreSQL, migration/static-analysis/web-build/Jest results were not independently rerun from this QA-only repository. Deployed frontend assets were observed, but an exact backend revision/database constraint audit is not established.",
+    "Concurrent row-lock behavior, load/stress, disaster recovery and other browser/mobile journeys were not run in this scoped retest. Recurring schedule arithmetic was tested, not a nightly job execution.",
+    "Secondary-colour coverage includes the four sales document families and tested layouts only. Other platform PDF families such as purchase orders, supplier statements and work orders were not inferred to pass. The known Credit/Debit print failures already prevent full branding sign-off."
+  ],
+  "corrections": [
+    "A sandbox DNS failure prevented run-3 functional execution. The authorized network-capable rerun authenticated, executed and recovered successfully; this was not an application outage.",
+    "Recurring fixtures now use valid net30 terms. The earlier validation_failed response came from an invalid fixture and was removed from the developer bug list after the corrected arithmetic test passed.",
+    "Secondary-colour input selection now distinguishes the text field from the colour picker. Receiving uses the deployed Select a product label; the return-branch control is selected after adding a physical item, as required by the actual UI.",
+    "Sales filters use named Cashier/Payment method controls, wait for asynchronous option hydration and wait for a response containing both filters. The earlier format-index/stale-response candidate is reclassified as automation.",
+    "The 80 mm register control sends paper=roll, not paper=80mm. Corrected dimensions passed. Negative-variance close confirmation was handled explicitly for the owned shift; the real missing-refund variance was preserved, not accepted as correct accounting.",
+    "PDF colour inspection uses bundled pdfplumber instead of unavailable PyMuPDF. Credit and Debit have different native print button labels; their actual handlers were invoked before Chromium print rendering. Painted-colour parsing and visual QA confirmed the real remaining branding failure.",
+    "VAT fixtures now create the intended tax/class lines at POST time, with matching owned product classes and a temporary QA VAT context. Changing a request object while issuing an existing draft did not replace its saved lines; that early VAT candidate was a fixture error. The corrected independent-delta case passed.",
+    "The isolated shared-balance fixture explicitly uses a matching owned billing-correction service, avoiding inherited return-stock fields from another case. A nonzero removable expense distinguishes gross/net widget bindings. Native report date parameters are mapped explicitly and returned periods are checked.",
+    "The native report horizon label is Today Only. The PDF-download test was corrected to that label and selects the first of two equivalent Compile & Export buttons. The original timeout happened before report generation.",
+    "Earlier credit-overstatement evidence is consolidated under the stronger saved/issued exempt-credit ticket. Rejecting a total of 1,000 did not close the confirmed 201/231 balance defect.",
+    "Recovery uses durable ownership records and checkpoints only after a completed audit. Setup recovers unfinished owned state before new work; paid financial history is retained. Default projects exclude this opt-in suite, and the fixed runner rejects unauthorized/configuration-override invocations offline."
+  ],
+  "recovery": [
+    "Only owned QA contacts/products/documents/registers, marked QA branches and explicitly journaled temporary settings were mutated. Unrelated contacts, sessions, shifts and stock were preserved.",
+    "Unpaid owned invoices were cancelled; partially paid balances were settled with synthetic recorded payments. Issued credit balances were cleared with record-only refunds. Draft credits/quotes/debits and settled/cancelled audit history remain; unissued draft balances are not represented as spendable outstanding credit.",
+    "Future recurring schedules were deleted. Owned received stock was zeroed/archived, serials written off as needed and owned lot batches removed. Canonical product 4 branch stock was checked against the original baseline.",
+    "Temporary VAT settings were exactly restored. Template content was restored, excluding the expected updated_at audit timestamp. Temporary dashboard layout keys were restored; owned input-VAT bills and profit-control expenses/categories were removed.",
+    "Owned customers were inactivated with zero statement closing balances; owned suppliers were inactivated. Owned shifts were closed; the observed -60 variance from the cash-refund defect remains as synthetic audit evidence.",
+    "Final setup and teardown passed; recovery flags are clear and the owned shift is closed. Synthetic financial/stock/report-export history remains in the QA company, so report totals are not rolled back to pre-test amounts. No real provider transfer or physical cash operation was performed."
+  ],
+  "offlineChecks": 79,
+  "evidence": [
+    "C:/Users/amiirah/Documents/Projects/nexstock-testing/output/stage-d-retest-2026-12-01/native-run5-preview/contact-1.png",
+    "C:/Users/amiirah/Documents/Projects/nexstock-testing/output/stage-d-retest-2026-12-01/native-run5-preview/contact-2.png",
+    "C:/Users/amiirah/Documents/Projects/nexstock-testing/output/stage-d-retest-2026-12-01/native-run5-preview/contact-3.png",
+    "C:/Users/amiirah/Documents/Projects/nexstock-testing/output/stage-d-retest-2026-12-01/native-run5-preview/contact-4.png",
+    "C:/Users/amiirah/Documents/Projects/nexstock-testing/output/stage-d-retest-2026-12-01/native-run7-preview-1/contact-1.png",
+    "C:/Users/amiirah/Documents/Projects/nexstock-testing/output/stage-d-retest-2026-12-01/native-run7-preview-1/contact-2.png",
+    "C:/Users/amiirah/Documents/Projects/nexstock-testing/output/stage-d-retest-2026-12-01/native-run8-preview-1/contact-1.png",
+    "C:/Users/amiirah/Documents/Projects/nexstock-testing/output/stage-d-retest-2026-12-01/native-run8-preview-1/contact-2.png",
+    "C:/Users/amiirah/Documents/Projects/nexstock-testing/output/stage-d-retest-2026-12-01/native-run7-preview-2/contact-1.png",
+    "C:/Users/amiirah/Documents/Projects/nexstock-testing/output/stage-d-retest-2026-12-01/native-run7-preview-2/contact-2.png",
+    "C:/Users/amiirah/Documents/Projects/nexstock-testing/output/stage-d-retest-2026-12-01/native-run7-preview-2/contact-3.png",
+    "C:/Users/amiirah/Documents/Projects/nexstock-testing/output/stage-d-retest-2026-12-01/native-run7-preview-2/contact-4.png",
+    "C:/Users/amiirah/Documents/Projects/nexstock-testing/output/stage-d-retest-2026-12-01/native-profit-preview/contact-1.png",
+    "C:/Users/amiirah/Documents/Projects/nexstock-testing/output/stage-d-retest-2026-12-01/native-run9-preview/contact-1.png"
+  ],
+  "liveTestDate": "1 December 2026",
+  "reportIssued": "2 December 2026",
+  "ticketRollup": {
+    "clearedInExercisedScope": 6,
+    "stillAffected": 5,
+    "groupedBugs": 4
+  }
+}

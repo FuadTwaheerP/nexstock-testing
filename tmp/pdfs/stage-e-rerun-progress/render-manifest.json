@@ -1,0 +1,20 @@
+[
+  {
+    "source": "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\stage-e-2026-12-03\\run-3\\artifacts\\e1-purchasing.ui-E1-suppli-e20a7-atch-installments-statement-chromium-stage-e\\linked-supplier-statement.pdf",
+    "pages": [
+      "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\tmp\\pdfs\\stage-e-rerun-progress\\01-linked-supplier-statement-1.png"
+    ]
+  },
+  {
+    "source": "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\stage-e-2026-12-03\\run-3\\artifacts\\e2-pos.ui-E2-open-shift-ta-04961-ceipt-movements-X-Z-closure-chromium-stage-e\\POS-invoice-receipt.pdf",
+    "pages": [
+      "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\tmp\\pdfs\\stage-e-rerun-progress\\02-POS-invoice-receipt-1.png"
+    ]
+  },
+  {
+    "source": "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\stage-e-2026-12-03\\run-3\\artifacts\\e3b-debit.ui-E3B-debit-acc-0b473-and-refund-policy-extension-chromium-stage-e\\linked-freight-service-debit.pdf",
+    "pages": [
+      "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\tmp\\pdfs\\stage-e-rerun-progress\\03-linked-freight-service-debit-1.png"
+    ]
+  }
+]

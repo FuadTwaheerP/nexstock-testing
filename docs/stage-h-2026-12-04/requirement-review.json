@@ -1,0 +1,2208 @@
+{
+  "date": "2026-12-04",
+  "allPhasesRemainInScope": true,
+  "source": "Stage A 177-entry launch register",
+  "notAPassPercentage": true,
+  "counts": [
+    {
+      "phase": 1,
+      "requirements": 51,
+      "dispositions": {
+        "SCOPED CURRENT EVIDENCE / INCOMPLETE": 29,
+        "NOT FUNCTIONALLY RETESTED IN H": 16,
+        "PHYSICAL SKIPPED / SOFTWARE SCOPE ONLY": 3,
+        "BLOCKED OR PARTIAL EXTENSION": 3
+      }
+    },
+    {
+      "phase": 2,
+      "requirements": 65,
+      "dispositions": {
+        "NOT FUNCTIONALLY RETESTED IN H": 29,
+        "SCOPED CURRENT EVIDENCE / INCOMPLETE": 31,
+        "BLOCKED OR PARTIAL EXTENSION": 5
+      }
+    },
+    {
+      "phase": 3,
+      "requirements": 61,
+      "dispositions": {
+        "NOT FUNCTIONALLY RETESTED IN H": 23,
+        "SCOPED CURRENT EVIDENCE / INCOMPLETE": 19,
+        "BLOCKED OR PARTIAL EXTENSION": 16,
+        "PHYSICAL SKIPPED / SOFTWARE SCOPE ONLY": 3
+      }
+    }
+  ],
+  "rows": [
+    {
+      "id": "F01-a",
+      "phase": 2,
+      "module": "Dashboard & Executive Analytics",
+      "title": "KPI Metric Cards",
+      "status": "NOT FUNCTIONALLY RETESTED IN H",
+      "evidence": "Historical evidence only. H02 module reads/navigation do not establish this functional requirement.",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/release-verification-2026-11-04/README.md"
+      ]
+    },
+    {
+      "id": "F01-b",
+      "phase": 2,
+      "module": "Dashboard & Executive Analytics",
+      "title": "Revenue & Sales Velocity Charts",
+      "status": "NOT FUNCTIONALLY RETESTED IN H",
+      "evidence": "Historical evidence only. H02 module reads/navigation do not establish this functional requirement.",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/release-verification-2026-11-04/README.md"
+      ]
+    },
+    {
+      "id": "F01-c",
+      "phase": 2,
+      "module": "Dashboard & Executive Analytics",
+      "title": "Top-Selling & Fast-Moving Products",
+      "status": "NOT FUNCTIONALLY RETESTED IN H",
+      "evidence": "Historical evidence only. H02 module reads/navigation do not establish this functional requirement.",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/release-verification-2026-11-04/README.md"
+      ]
+    },
+    {
+      "id": "F01-d",
+      "phase": 2,
+      "module": "Dashboard & Executive Analytics",
+      "title": "Low Stock Alert Panel",
+      "status": "NOT FUNCTIONALLY RETESTED IN H",
+      "evidence": "Historical evidence only. H02 module reads/navigation do not establish this functional requirement.",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/release-verification-2026-11-04/README.md"
+      ]
+    },
+    {
+      "id": "F01-e",
+      "phase": 2,
+      "module": "Dashboard & Executive Analytics",
+      "title": "Recent Transaction Feed",
+      "status": "NOT FUNCTIONALLY RETESTED IN H",
+      "evidence": "Historical evidence only. H02 module reads/navigation do not establish this functional requirement.",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/release-verification-2026-11-04/README.md"
+      ]
+    },
+    {
+      "id": "F01-f",
+      "phase": 2,
+      "module": "Dashboard & Executive Analytics",
+      "title": "Multi-Branch Scope Switcher",
+      "status": "NOT FUNCTIONALLY RETESTED IN H",
+      "evidence": "Historical evidence only. H02 module reads/navigation do not establish this functional requirement.",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/release-verification-2026-11-04/README.md"
+      ]
+    },
+    {
+      "id": "F02-a",
+      "phase": 1,
+      "module": "Products & Catalog Management",
+      "title": "Add Product",
+      "status": "SCOPED CURRENT EVIDENCE / INCOMPLETE",
+      "evidence": "H-C1/H-C2 fixture creation, tax setup and owned archive recovery",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/final-mvp-2026-11-13/README.md"
+      ]
+    },
+    {
+      "id": "F02-b",
+      "phase": 1,
+      "module": "Products & Catalog Management",
+      "title": "Edit Product",
+      "status": "SCOPED CURRENT EVIDENCE / INCOMPLETE",
+      "evidence": "H-C1/H-C2 fixture creation, tax setup and owned archive recovery",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/final-mvp-2026-11-13/README.md"
+      ]
+    },
+    {
+      "id": "F02-c",
+      "phase": 1,
+      "module": "Products & Catalog Management",
+      "title": "Delete / Archive Product",
+      "status": "SCOPED CURRENT EVIDENCE / INCOMPLETE",
+      "evidence": "H-C1/H-C2 fixture creation, tax setup and owned archive recovery",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/final-mvp-2026-11-13/README.md"
+      ]
+    },
+    {
+      "id": "F02-d",
+      "phase": 1,
+      "module": "Products & Catalog Management",
+      "title": "Product Variants & Attributes",
+      "status": "NOT FUNCTIONALLY RETESTED IN H",
+      "evidence": "Historical evidence only. H02 module reads/navigation do not establish this functional requirement.",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/final-mvp-2026-11-13/README.md"
+      ]
+    },
+    {
+      "id": "F02-e",
+      "phase": 1,
+      "module": "Products & Catalog Management",
+      "title": "Categories & Organization",
+      "status": "NOT FUNCTIONALLY RETESTED IN H",
+      "evidence": "Historical evidence only. H02 module reads/navigation do not establish this functional requirement.",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/final-mvp-2026-11-13/README.md"
+      ]
+    },
+    {
+      "id": "F02-f",
+      "phase": 1,
+      "module": "Products & Catalog Management",
+      "title": "Barcode Scanning & Management",
+      "status": "NOT FUNCTIONALLY RETESTED IN H",
+      "evidence": "Historical evidence only. H02 module reads/navigation do not establish this functional requirement.",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/final-mvp-2026-11-13/README.md"
+      ]
+    },
+    {
+      "id": "F02-g",
+      "phase": 1,
+      "module": "Products & Catalog Management",
+      "title": "Units of Measure (UOM)",
+      "status": "NOT FUNCTIONALLY RETESTED IN H",
+      "evidence": "Historical evidence only. H02 module reads/navigation do not establish this functional requirement.",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/final-mvp-2026-11-13/README.md"
+      ]
+    },
+    {
+      "id": "F02-h",
+      "phase": 1,
+      "module": "Products & Catalog Management",
+      "title": "Pricing Rules & Taxes",
+      "status": "SCOPED CURRENT EVIDENCE / INCOMPLETE",
+      "evidence": "H-C1/H-C2 fixture creation, tax setup and owned archive recovery",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/final-mvp-2026-11-13/README.md"
+      ]
+    },
+    {
+      "id": "F02-i",
+      "phase": 1,
+      "module": "Products & Catalog Management",
+      "title": "Media & Product Photography",
+      "status": "NOT FUNCTIONALLY RETESTED IN H",
+      "evidence": "Historical evidence only. H02 module reads/navigation do not establish this functional requirement.",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/final-mvp-2026-11-13/README.md"
+      ]
+    },
+    {
+      "id": "F02-j",
+      "phase": 2,
+      "module": "Products & Catalog Management",
+      "title": "Bulk Catalog Operations",
+      "status": "NOT FUNCTIONALLY RETESTED IN H",
+      "evidence": "Historical evidence only. H02 module reads/navigation do not establish this functional requirement.",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/release-verification-2026-11-04/README.md"
+      ]
+    },
+    {
+      "id": "F02-k",
+      "phase": 3,
+      "module": "Products & Catalog Management",
+      "title": "Product Bundles & Kits (BOM / Composite Items)",
+      "status": "NOT FUNCTIONALLY RETESTED IN H",
+      "evidence": "Historical evidence only. H02 module reads/navigation do not establish this functional requirement.",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/phase3/REQUIREMENT-STATUS.md",
+        "data/retest-2026-11-19-review.json"
+      ]
+    },
+    {
+      "id": "F02-l",
+      "phase": 3,
+      "module": "Products & Catalog Management",
+      "title": "Custom Category Fields",
+      "status": "NOT FUNCTIONALLY RETESTED IN H",
+      "evidence": "Historical evidence only. H02 module reads/navigation do not establish this functional requirement.",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/phase3/REQUIREMENT-STATUS.md",
+        "data/retest-2026-11-25-review.json"
+      ]
+    },
+    {
+      "id": "F03-a",
+      "phase": 1,
+      "module": "Stores & Branches (Multi-Location)",
+      "title": "Add Branch / Store / Warehouse",
+      "status": "NOT FUNCTIONALLY RETESTED IN H",
+      "evidence": "Historical evidence only. H02 module reads/navigation do not establish this functional requirement.",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/final-mvp-2026-11-13/README.md"
+      ]
+    },
+    {
+      "id": "F03-b",
+      "phase": 1,
+      "module": "Stores & Branches (Multi-Location)",
+      "title": "Edit Branch Settings",
+      "status": "NOT FUNCTIONALLY RETESTED IN H",
+      "evidence": "Historical evidence only. H02 module reads/navigation do not establish this functional requirement.",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/final-mvp-2026-11-13/README.md"
+      ]
+    },
+    {
+      "id": "F03-c",
+      "phase": 1,
+      "module": "Stores & Branches (Multi-Location)",
+      "title": "Independent Branch Stock Levels",
+      "status": "SCOPED CURRENT EVIDENCE / INCOMPLETE",
+      "evidence": "H-C1/H-C2 stock setup, independent branch reads and movement reconciliation; G04 final-unit probe",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/final-mvp-2026-11-13/README.md"
+      ]
+    },
+    {
+      "id": "F03-d",
+      "phase": 1,
+      "module": "Stores & Branches (Multi-Location)",
+      "title": "Switch Active Branch",
+      "status": "NOT FUNCTIONALLY RETESTED IN H",
+      "evidence": "Historical evidence only. H02 module reads/navigation do not establish this functional requirement.",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/final-mvp-2026-11-13/README.md"
+      ]
+    },
+    {
+      "id": "F03-e",
+      "phase": 2,
+      "module": "Stores & Branches (Multi-Location)",
+      "title": "Branch Staff Assignment",
+      "status": "NOT FUNCTIONALLY RETESTED IN H",
+      "evidence": "Historical evidence only. H02 module reads/navigation do not establish this functional requirement.",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/release-verification-2026-11-04/README.md"
+      ]
+    },
+    {
+      "id": "F03-f",
+      "phase": 2,
+      "module": "Stores & Branches (Multi-Location)",
+      "title": "Deactivate / Close Branch",
+      "status": "NOT FUNCTIONALLY RETESTED IN H",
+      "evidence": "Historical evidence only. H02 module reads/navigation do not establish this functional requirement.",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/release-verification-2026-11-04/README.md"
+      ]
+    },
+    {
+      "id": "F03-g",
+      "phase": 3,
+      "module": "Stores & Branches (Multi-Location)",
+      "title": "Comparative Branch Performance Analytics",
+      "status": "NOT FUNCTIONALLY RETESTED IN H",
+      "evidence": "Historical evidence only. H02 module reads/navigation do not establish this functional requirement.",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/phase3/REQUIREMENT-STATUS.md"
+      ]
+    },
+    {
+      "id": "F04-a",
+      "phase": 1,
+      "module": "Stock Adjustments",
+      "title": "Create Stock Adjustment",
+      "status": "SCOPED CURRENT EVIDENCE / INCOMPLETE",
+      "evidence": "H-C1/H-C2 stock setup, independent branch reads and movement reconciliation; G04 final-unit probe",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/final-mvp-2026-11-13/README.md"
+      ]
+    },
+    {
+      "id": "F04-b",
+      "phase": 1,
+      "module": "Stock Adjustments",
+      "title": "Reason Code Tracking",
+      "status": "SCOPED CURRENT EVIDENCE / INCOMPLETE",
+      "evidence": "H-C1/H-C2 stock setup, independent branch reads and movement reconciliation; G04 final-unit probe",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/final-mvp-2026-11-13/README.md"
+      ]
+    },
+    {
+      "id": "F04-c",
+      "phase": 1,
+      "module": "Stock Adjustments",
+      "title": "Inventory Valuation Impact",
+      "status": "NOT FUNCTIONALLY RETESTED IN H",
+      "evidence": "Historical evidence only. H02 module reads/navigation do not establish this functional requirement.",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/final-mvp-2026-11-13/README.md"
+      ]
+    },
+    {
+      "id": "F04-d",
+      "phase": 1,
+      "module": "Stock Adjustments",
+      "title": "Adjustment History & Audit Trail",
+      "status": "SCOPED CURRENT EVIDENCE / INCOMPLETE",
+      "evidence": "H-C1/H-C2 stock setup, independent branch reads and movement reconciliation; G04 final-unit probe",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/final-mvp-2026-11-13/README.md"
+      ]
+    },
+    {
+      "id": "F04-e",
+      "phase": 3,
+      "module": "Stock Adjustments",
+      "title": "Multi-Item Batch Adjustment Vouchers",
+      "status": "NOT FUNCTIONALLY RETESTED IN H",
+      "evidence": "Historical evidence only. H02 module reads/navigation do not establish this functional requirement.",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/phase3/REQUIREMENT-STATUS.md",
+        "data/retest-2026-11-19-review.json"
+      ]
+    },
+    {
+      "id": "F05-a",
+      "phase": 2,
+      "module": "Stock Transfers (Inter-Branch)",
+      "title": "Create Transfer Request",
+      "status": "SCOPED CURRENT EVIDENCE / INCOMPLETE",
+      "evidence": "H-C1/H-C2 E5 transfer/discrepancy/dispute/PDF chain; monetary/independent-manager limits retained",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/release-verification-2026-11-04/README.md"
+      ]
+    },
+    {
+      "id": "F05-b",
+      "phase": 2,
+      "module": "Stock Transfers (Inter-Branch)",
+      "title": "In-Transit Workflow Tracking",
+      "status": "SCOPED CURRENT EVIDENCE / INCOMPLETE",
+      "evidence": "H-C1/H-C2 E5 transfer/discrepancy/dispute/PDF chain; monetary/independent-manager limits retained",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/release-verification-2026-11-04/README.md"
+      ]
+    },
+    {
+      "id": "F05-c",
+      "phase": 2,
+      "module": "Stock Transfers (Inter-Branch)",
+      "title": "Receiving Stock Transfer",
+      "status": "SCOPED CURRENT EVIDENCE / INCOMPLETE",
+      "evidence": "H-C1/H-C2 E5 transfer/discrepancy/dispute/PDF chain; monetary/independent-manager limits retained",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/release-verification-2026-11-04/README.md"
+      ]
+    },
+    {
+      "id": "F05-d",
+      "phase": 2,
+      "module": "Stock Transfers (Inter-Branch)",
+      "title": "Transfer Ledger & Audit History",
+      "status": "SCOPED CURRENT EVIDENCE / INCOMPLETE",
+      "evidence": "H-C1/H-C2 E5 transfer/discrepancy/dispute/PDF chain; monetary/independent-manager limits retained",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/release-verification-2026-11-04/README.md"
+      ]
+    },
+    {
+      "id": "F05-e",
+      "phase": 3,
+      "module": "Stock Transfers (Inter-Branch)",
+      "title": "Printable Dispatch Manifests & Delivery Slips",
+      "status": "SCOPED CURRENT EVIDENCE / INCOMPLETE",
+      "evidence": "H-C1/H-C2 E5 transfer/discrepancy/dispute/PDF chain; monetary/independent-manager limits retained",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/phase3/REQUIREMENT-STATUS.md",
+        "data/retest-2026-11-25-review.json"
+      ]
+    },
+    {
+      "id": "F05-f",
+      "phase": 3,
+      "module": "Stock Transfers (Inter-Branch)",
+      "title": "Transit Damage & Discrepancy Dispute Logging",
+      "status": "SCOPED CURRENT EVIDENCE / INCOMPLETE",
+      "evidence": "H-C1/H-C2 E5 transfer/discrepancy/dispute/PDF chain; monetary/independent-manager limits retained",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/phase3/REQUIREMENT-STATUS.md",
+        "data/retest-2026-11-25-review.json"
+      ]
+    },
+    {
+      "id": "F06-a",
+      "phase": 2,
+      "module": "Stock Counts (Physical Inventory Audits)",
+      "title": "Physical Stock Count Entry",
+      "status": "NOT FUNCTIONALLY RETESTED IN H",
+      "evidence": "Historical evidence only. H02 module reads/navigation do not establish this functional requirement.",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/release-verification-2026-11-04/README.md"
+      ]
+    },
+    {
+      "id": "F06-b",
+      "phase": 2,
+      "module": "Stock Counts (Physical Inventory Audits)",
+      "title": "Discrepancy & Variance Calculation",
+      "status": "NOT FUNCTIONALLY RETESTED IN H",
+      "evidence": "Historical evidence only. H02 module reads/navigation do not establish this functional requirement.",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/release-verification-2026-11-04/README.md"
+      ]
+    },
+    {
+      "id": "F06-c",
+      "phase": 2,
+      "module": "Stock Counts (Physical Inventory Audits)",
+      "title": "One-Click Reconciliation",
+      "status": "NOT FUNCTIONALLY RETESTED IN H",
+      "evidence": "Historical evidence only. H02 module reads/navigation do not establish this functional requirement.",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/release-verification-2026-11-04/README.md"
+      ]
+    },
+    {
+      "id": "F06-d",
+      "phase": 3,
+      "module": "Stock Counts (Physical Inventory Audits)",
+      "title": "Scheduled Cycle Count Audits by Category",
+      "status": "BLOCKED OR PARTIAL EXTENSION",
+      "evidence": "H07 / Stage F: actual scheduler or controlled delivery/receiver resources unavailable",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/phase3/REQUIREMENT-STATUS.md",
+        "data/retest-2026-11-25-review.json"
+      ]
+    },
+    {
+      "id": "F06-e",
+      "phase": 3,
+      "module": "Stock Counts (Physical Inventory Audits)",
+      "title": "Live Barcode Scanner Count Auditing",
+      "status": "NOT FUNCTIONALLY RETESTED IN H",
+      "evidence": "Historical evidence only. H02 module reads/navigation do not establish this functional requirement.",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/phase3/REQUIREMENT-STATUS.md",
+        "data/retest-2026-11-25-review.json"
+      ]
+    },
+    {
+      "id": "F07-a",
+      "phase": 3,
+      "module": "Shelf Life & Expiry Tracking (Batches & Lots)",
+      "title": "Batch / Lot Number Assignment",
+      "status": "SCOPED CURRENT EVIDENCE / INCOMPLETE",
+      "evidence": "H-C1/H-C2 E6 received lots, sale allocation and owner disposal; natural ageing/two-actor limits retained",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/phase3/REQUIREMENT-STATUS.md",
+        "data/retest-2026-11-19-review.json",
+        "data/retest-2026-11-25-review.json"
+      ]
+    },
+    {
+      "id": "F07-b",
+      "phase": 3,
+      "module": "Shelf Life & Expiry Tracking (Batches & Lots)",
+      "title": "Expiry Date Tracking",
+      "status": "SCOPED CURRENT EVIDENCE / INCOMPLETE",
+      "evidence": "H-C1/H-C2 E6 received lots, sale allocation and owner disposal; natural ageing/two-actor limits retained",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/phase3/REQUIREMENT-STATUS.md",
+        "data/retest-2026-11-19-review.json"
+      ]
+    },
+    {
+      "id": "F07-c",
+      "phase": 3,
+      "module": "Shelf Life & Expiry Tracking (Batches & Lots)",
+      "title": "Expiry Warning System",
+      "status": "NOT FUNCTIONALLY RETESTED IN H",
+      "evidence": "Historical evidence only. H02 module reads/navigation do not establish this functional requirement.",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/phase3/REQUIREMENT-STATUS.md"
+      ]
+    },
+    {
+      "id": "F07-d",
+      "phase": 3,
+      "module": "Shelf Life & Expiry Tracking (Batches & Lots)",
+      "title": "FIFO / FEFO Inventory Rules",
+      "status": "SCOPED CURRENT EVIDENCE / INCOMPLETE",
+      "evidence": "H-C1/H-C2 E6 received lots, sale allocation and owner disposal; natural ageing/two-actor limits retained",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/phase3/REQUIREMENT-STATUS.md"
+      ]
+    },
+    {
+      "id": "F07-e",
+      "phase": 3,
+      "module": "Shelf Life & Expiry Tracking (Batches & Lots)",
+      "title": "Expired Stock Disposal Workflow",
+      "status": "SCOPED CURRENT EVIDENCE / INCOMPLETE",
+      "evidence": "H-C1/H-C2 E6 received lots, sale allocation and owner disposal; natural ageing/two-actor limits retained",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/phase3/REQUIREMENT-STATUS.md",
+        "data/retest-2026-11-28-review.json"
+      ]
+    },
+    {
+      "id": "F08-a",
+      "phase": 1,
+      "module": "Point of Sale (POS) & Checkout",
+      "title": "High-Speed Barcode Scanning & Search",
+      "status": "SCOPED CURRENT EVIDENCE / INCOMPLETE",
+      "evidence": "H-C1/H-C2 E2 native search/cart, one discount/tax/split-tender/change control",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/final-mvp-2026-11-13/README.md"
+      ]
+    },
+    {
+      "id": "F08-b",
+      "phase": 1,
+      "module": "Point of Sale (POS) & Checkout",
+      "title": "Visual Product Grid",
+      "status": "SCOPED CURRENT EVIDENCE / INCOMPLETE",
+      "evidence": "H-C1/H-C2 E2 native search/cart, one discount/tax/split-tender/change control",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/final-mvp-2026-11-13/README.md"
+      ]
+    },
+    {
+      "id": "F08-c",
+      "phase": 1,
+      "module": "Point of Sale (POS) & Checkout",
+      "title": "Cart Operations",
+      "status": "SCOPED CURRENT EVIDENCE / INCOMPLETE",
+      "evidence": "H-C1/H-C2 E2 native search/cart, one discount/tax/split-tender/change control",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/final-mvp-2026-11-13/README.md"
+      ]
+    },
+    {
+      "id": "F08-d",
+      "phase": 1,
+      "module": "Point of Sale (POS) & Checkout",
+      "title": "Customer Linking",
+      "status": "NOT FUNCTIONALLY RETESTED IN H",
+      "evidence": "Historical evidence only. H02 module reads/navigation do not establish this functional requirement.",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/final-mvp-2026-11-13/README.md"
+      ]
+    },
+    {
+      "id": "F08-e",
+      "phase": 1,
+      "module": "Point of Sale (POS) & Checkout",
+      "title": "Discounts & Promotions",
+      "status": "SCOPED CURRENT EVIDENCE / INCOMPLETE",
+      "evidence": "H-C1/H-C2 E2 native search/cart, one discount/tax/split-tender/change control",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/final-mvp-2026-11-13/README.md"
+      ]
+    },
+    {
+      "id": "F08-f",
+      "phase": 1,
+      "module": "Point of Sale (POS) & Checkout",
+      "title": "Tax Engine",
+      "status": "SCOPED CURRENT EVIDENCE / INCOMPLETE",
+      "evidence": "H-C1/H-C2 E2 native search/cart, one discount/tax/split-tender/change control",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/final-mvp-2026-11-13/README.md"
+      ]
+    },
+    {
+      "id": "F08-g",
+      "phase": 1,
+      "module": "Point of Sale (POS) & Checkout",
+      "title": "Multi-Tender Payments",
+      "status": "SCOPED CURRENT EVIDENCE / INCOMPLETE",
+      "evidence": "H-C1/H-C2 E2 native search/cart, one discount/tax/split-tender/change control",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/final-mvp-2026-11-13/README.md"
+      ]
+    },
+    {
+      "id": "F08-h",
+      "phase": 1,
+      "module": "Point of Sale (POS) & Checkout",
+      "title": "Change Calculator",
+      "status": "SCOPED CURRENT EVIDENCE / INCOMPLETE",
+      "evidence": "H-C1/H-C2 E2 native search/cart, one discount/tax/split-tender/change control",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/final-mvp-2026-11-13/README.md"
+      ]
+    },
+    {
+      "id": "F08-i",
+      "phase": 1,
+      "module": "Point of Sale (POS) & Checkout",
+      "title": "Thermal Receipt Printing",
+      "status": "PHYSICAL SKIPPED / SOFTWARE SCOPE ONLY",
+      "evidence": "Explicit user physical-device skip; software PDFs/print dispatch are separate evidence",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/final-mvp-2026-11-13/README.md"
+      ]
+    },
+    {
+      "id": "F08-j",
+      "phase": 2,
+      "module": "Point of Sale (POS) & Checkout",
+      "title": "Park / Hold Orders",
+      "status": "NOT FUNCTIONALLY RETESTED IN H",
+      "evidence": "Historical evidence only. H02 module reads/navigation do not establish this functional requirement.",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/release-verification-2026-11-04/README.md"
+      ]
+    },
+    {
+      "id": "F08-k",
+      "phase": 2,
+      "module": "Point of Sale (POS) & Checkout",
+      "title": "Cash Sale vs Invoice Conversion",
+      "status": "NOT FUNCTIONALLY RETESTED IN H",
+      "evidence": "Historical evidence only. H02 module reads/navigation do not establish this functional requirement.",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/release-verification-2026-11-04/README.md"
+      ]
+    },
+    {
+      "id": "F08-l",
+      "phase": 3,
+      "module": "Point of Sale (POS) & Checkout",
+      "title": "Offline Resilience (IndexedDB)",
+      "status": "SCOPED CURRENT EVIDENCE / INCOMPLETE",
+      "evidence": "Stage G G01-G03 adjacent fresh offline/replay evidence; not a repeated H feature pass",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/phase3/REQUIREMENT-STATUS.md",
+        "data/retest-2026-11-25-review.json"
+      ]
+    },
+    {
+      "id": "F08-m",
+      "phase": 3,
+      "module": "Point of Sale (POS) & Checkout",
+      "title": "Customer Loyalty Points Redemptions at POS",
+      "status": "NOT FUNCTIONALLY RETESTED IN H",
+      "evidence": "Historical evidence only. H02 module reads/navigation do not establish this functional requirement.",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/phase3/REQUIREMENT-STATUS.md",
+        "data/retest-2026-11-25-review.json"
+      ]
+    },
+    {
+      "id": "F09-a",
+      "phase": 2,
+      "module": "Cash Register & Shift Management",
+      "title": "Open Register / Shift",
+      "status": "SCOPED CURRENT EVIDENCE / INCOMPLETE",
+      "evidence": "H-C1/H-C2 E2 shift movements, reconciliation and software X/Z PDFs; physical output excluded",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/release-verification-2026-11-04/README.md"
+      ]
+    },
+    {
+      "id": "F09-b",
+      "phase": 2,
+      "module": "Cash Register & Shift Management",
+      "title": "Cash In / Cash Out (Pay-Ins & Pay-Outs)",
+      "status": "SCOPED CURRENT EVIDENCE / INCOMPLETE",
+      "evidence": "H-C1/H-C2 E2 shift movements, reconciliation and software X/Z PDFs; physical output excluded",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/release-verification-2026-11-04/README.md"
+      ]
+    },
+    {
+      "id": "F09-c",
+      "phase": 2,
+      "module": "Cash Register & Shift Management",
+      "title": "Close Register / Shift",
+      "status": "SCOPED CURRENT EVIDENCE / INCOMPLETE",
+      "evidence": "H-C1/H-C2 E2 shift movements, reconciliation and software X/Z PDFs; physical output excluded",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/release-verification-2026-11-04/README.md"
+      ]
+    },
+    {
+      "id": "F09-d",
+      "phase": 2,
+      "module": "Cash Register & Shift Management",
+      "title": "Thermal X-Reports & Z-Reports",
+      "status": "SCOPED CURRENT EVIDENCE / INCOMPLETE",
+      "evidence": "H-C1/H-C2 E2 shift movements, reconciliation and software X/Z PDFs; physical output excluded",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/release-verification-2026-11-04/README.md"
+      ]
+    },
+    {
+      "id": "F09-e",
+      "phase": 2,
+      "module": "Cash Register & Shift Management",
+      "title": "Shift Reconciliation History",
+      "status": "SCOPED CURRENT EVIDENCE / INCOMPLETE",
+      "evidence": "H-C1/H-C2 E2 shift movements, reconciliation and software X/Z PDFs; physical output excluded",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/release-verification-2026-11-04/README.md"
+      ]
+    },
+    {
+      "id": "F10-a",
+      "phase": 3,
+      "module": "Orders Queue (Workshop / Kitchen Processing)",
+      "title": "Live Order Queue Display",
+      "status": "SCOPED CURRENT EVIDENCE / INCOMPLETE",
+      "evidence": "H-C1/H-C2 E7 processing sale/queue/assignment/history/software ticket; distinct technician/physical output unverified",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/phase3/REQUIREMENT-STATUS.md",
+        "data/retest-2026-11-19-review.json"
+      ]
+    },
+    {
+      "id": "F10-b",
+      "phase": 3,
+      "module": "Orders Queue (Workshop / Kitchen Processing)",
+      "title": "Ticket Assignment",
+      "status": "SCOPED CURRENT EVIDENCE / INCOMPLETE",
+      "evidence": "H-C1/H-C2 E7 processing sale/queue/assignment/history/software ticket; distinct technician/physical output unverified",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/phase3/REQUIREMENT-STATUS.md",
+        "data/retest-2026-11-25-review.json"
+      ]
+    },
+    {
+      "id": "F10-c",
+      "phase": 3,
+      "module": "Orders Queue (Workshop / Kitchen Processing)",
+      "title": "Kitchen / Work Order Thermal Printing",
+      "status": "SCOPED CURRENT EVIDENCE / INCOMPLETE",
+      "evidence": "H-C1/H-C2 E7 processing sale/queue/assignment/history/software ticket; distinct technician/physical output unverified",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/phase3/REQUIREMENT-STATUS.md",
+        "data/retest-2026-11-25-review.json"
+      ]
+    },
+    {
+      "id": "F11-a",
+      "phase": 2,
+      "module": "Quotations & Cost Estimates",
+      "title": "Create Quotation",
+      "status": "SCOPED CURRENT EVIDENCE / INCOMPLETE",
+      "evidence": "H-C1/H-C2 E3 quotation/font/PDF/status/conversion, plus Stage G G05 duplicate conversion",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/release-verification-2026-11-04/README.md"
+      ]
+    },
+    {
+      "id": "F11-b",
+      "phase": 2,
+      "module": "Quotations & Cost Estimates",
+      "title": "Negotiated Pricing & Commercial Terms",
+      "status": "NOT FUNCTIONALLY RETESTED IN H",
+      "evidence": "Historical evidence only. H02 module reads/navigation do not establish this functional requirement.",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/release-verification-2026-11-04/README.md"
+      ]
+    },
+    {
+      "id": "F11-c",
+      "phase": 2,
+      "module": "Quotations & Cost Estimates",
+      "title": "Branded PDF Generation & Printing",
+      "status": "SCOPED CURRENT EVIDENCE / INCOMPLETE",
+      "evidence": "H-C1/H-C2 E3 quotation/font/PDF/status/conversion, plus Stage G G05 duplicate conversion",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/release-verification-2026-11-04/README.md"
+      ]
+    },
+    {
+      "id": "F11-d",
+      "phase": 2,
+      "module": "Quotations & Cost Estimates",
+      "title": "Status Pipeline",
+      "status": "SCOPED CURRENT EVIDENCE / INCOMPLETE",
+      "evidence": "H-C1/H-C2 E3 quotation/font/PDF/status/conversion, plus Stage G G05 duplicate conversion",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/release-verification-2026-11-04/README.md"
+      ]
+    },
+    {
+      "id": "F11-e",
+      "phase": 2,
+      "module": "Quotations & Cost Estimates",
+      "title": "One-Click Conversion",
+      "status": "SCOPED CURRENT EVIDENCE / INCOMPLETE",
+      "evidence": "H-C1/H-C2 E3 quotation/font/PDF/status/conversion, plus Stage G G05 duplicate conversion",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/release-verification-2026-11-04/README.md"
+      ]
+    },
+    {
+      "id": "F12-a",
+      "phase": 1,
+      "module": "Invoicing & Commercial Sales Billing",
+      "title": "Create Tax Invoice",
+      "status": "SCOPED CURRENT EVIDENCE / INCOMPLETE",
+      "evidence": "H-C1/H-C2 E3/E4 native drafts, issue, collections, custom text/font and PDF",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/final-mvp-2026-11-13/README.md"
+      ]
+    },
+    {
+      "id": "F12-b",
+      "phase": 1,
+      "module": "Invoicing & Commercial Sales Billing",
+      "title": "Installment & Partial Payments",
+      "status": "SCOPED CURRENT EVIDENCE / INCOMPLETE",
+      "evidence": "H-C1/H-C2 E3/E4 native drafts, issue, collections, custom text/font and PDF",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/final-mvp-2026-11-13/README.md"
+      ]
+    },
+    {
+      "id": "F12-c",
+      "phase": 1,
+      "module": "Invoicing & Commercial Sales Billing",
+      "title": "Due Dates & Commercial Payment Terms",
+      "status": "SCOPED CURRENT EVIDENCE / INCOMPLETE",
+      "evidence": "H-C1/H-C2 E3/E4 native drafts, issue, collections, custom text/font and PDF",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/final-mvp-2026-11-13/README.md"
+      ]
+    },
+    {
+      "id": "F12-d",
+      "phase": 1,
+      "module": "Invoicing & Commercial Sales Billing",
+      "title": "Invoice Lifecycle Tracking",
+      "status": "SCOPED CURRENT EVIDENCE / INCOMPLETE",
+      "evidence": "H-C1/H-C2 E3/E4 native drafts, issue, collections, custom text/font and PDF",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/final-mvp-2026-11-13/README.md"
+      ]
+    },
+    {
+      "id": "F12-e",
+      "phase": 1,
+      "module": "Invoicing & Commercial Sales Billing",
+      "title": "Branded PDF Export & Print",
+      "status": "SCOPED CURRENT EVIDENCE / INCOMPLETE",
+      "evidence": "H-C1/H-C2 E3/E4 native drafts, issue, collections, custom text/font and PDF",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/final-mvp-2026-11-13/README.md"
+      ]
+    },
+    {
+      "id": "F12-f",
+      "phase": 3,
+      "module": "Invoicing & Commercial Sales Billing",
+      "title": "Automated Recurring Invoicing",
+      "status": "BLOCKED OR PARTIAL EXTENSION",
+      "evidence": "H07 / Stage F: actual scheduler or controlled delivery/receiver resources unavailable",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/phase3/REQUIREMENT-STATUS.md",
+        "data/retest-2026-11-25-review.json"
+      ]
+    },
+    {
+      "id": "F12-g",
+      "phase": 3,
+      "module": "Invoicing & Commercial Sales Billing",
+      "title": "Multi-Currency Billing",
+      "status": "NOT FUNCTIONALLY RETESTED IN H",
+      "evidence": "Historical evidence only. H02 module reads/navigation do not establish this functional requirement.",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/phase3/REQUIREMENT-STATUS.md",
+        "data/retest-2026-11-25-review.json"
+      ]
+    },
+    {
+      "id": "F12-h",
+      "phase": 3,
+      "module": "Invoicing & Commercial Sales Billing",
+      "title": "Automated Overdue Payment Email Reminders",
+      "status": "BLOCKED OR PARTIAL EXTENSION",
+      "evidence": "H07 / Stage F: actual scheduler or controlled delivery/receiver resources unavailable",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/phase3/REQUIREMENT-STATUS.md"
+      ]
+    },
+    {
+      "id": "F13-a",
+      "phase": 2,
+      "module": "Credit Notes",
+      "title": "Issue Credit Note",
+      "status": "SCOPED CURRENT EVIDENCE / INCOMPLETE",
+      "evidence": "H-C1/H-C2 E4 return/credit/restock/allocation/refund; H03 exempt ceiling and Stage G G06 issue overlap",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/release-verification-2026-11-04/README.md"
+      ]
+    },
+    {
+      "id": "F13-b",
+      "phase": 2,
+      "module": "Credit Notes",
+      "title": "Return Reason Logging",
+      "status": "SCOPED CURRENT EVIDENCE / INCOMPLETE",
+      "evidence": "H-C1/H-C2 E4 return/credit/restock/allocation/refund; H03 exempt ceiling and Stage G G06 issue overlap",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/release-verification-2026-11-04/README.md"
+      ]
+    },
+    {
+      "id": "F13-c",
+      "phase": 2,
+      "module": "Credit Notes",
+      "title": "Inventory Restock Integration",
+      "status": "SCOPED CURRENT EVIDENCE / INCOMPLETE",
+      "evidence": "H-C1/H-C2 E4 return/credit/restock/allocation/refund; H03 exempt ceiling and Stage G G06 issue overlap",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/release-verification-2026-11-04/README.md"
+      ]
+    },
+    {
+      "id": "F13-d",
+      "phase": 2,
+      "module": "Credit Notes",
+      "title": "Credit Allocation",
+      "status": "SCOPED CURRENT EVIDENCE / INCOMPLETE",
+      "evidence": "H-C1/H-C2 E4 return/credit/restock/allocation/refund; H03 exempt ceiling and Stage G G06 issue overlap",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/release-verification-2026-11-04/README.md"
+      ]
+    },
+    {
+      "id": "F13-e",
+      "phase": 2,
+      "module": "Credit Notes",
+      "title": "Credit Note PDF Export & Print",
+      "status": "SCOPED CURRENT EVIDENCE / INCOMPLETE",
+      "evidence": "H12 Credit/Debit Classic software print secondary colour/letterhead only; H11 native Cash refund drawer/X-Z control complements E4",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/release-verification-2026-11-04/README.md"
+      ]
+    },
+    {
+      "id": "F13-f",
+      "phase": 3,
+      "module": "Credit Notes",
+      "title": "Standalone Credit Notes without Invoice Link",
+      "status": "SCOPED CURRENT EVIDENCE / INCOMPLETE",
+      "evidence": "H-C1/H-C2 E4 return/credit/restock/allocation/refund; H03 exempt ceiling and Stage G G06 issue overlap",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/phase3/REQUIREMENT-STATUS.md",
+        "data/retest-2026-11-19-review.json"
+      ]
+    },
+    {
+      "id": "F14-a",
+      "phase": 3,
+      "module": "Debit Notes",
+      "title": "Issue Debit Note",
+      "status": "BLOCKED OR PARTIAL EXTENSION",
+      "evidence": "H-C1/H-C2 E3B: draft exercised; issued accounting/dispatch/policy extension blocked",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/phase3/REQUIREMENT-STATUS.md"
+      ]
+    },
+    {
+      "id": "F14-b",
+      "phase": 3,
+      "module": "Debit Notes",
+      "title": "Invoice Reference Linking",
+      "status": "SCOPED CURRENT EVIDENCE / INCOMPLETE",
+      "evidence": "H-C1/H-C2 E3B linked service debit draft/software PDF only; issued/dispatch extension blocked",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/phase3/REQUIREMENT-STATUS.md"
+      ]
+    },
+    {
+      "id": "F14-c",
+      "phase": 3,
+      "module": "Debit Notes",
+      "title": "PDF Generation & Dispatch",
+      "status": "SCOPED CURRENT EVIDENCE / INCOMPLETE",
+      "evidence": "H-C1/H-C2 E3B linked service debit draft/software PDF only; issued/dispatch extension blocked",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/phase3/REQUIREMENT-STATUS.md"
+      ]
+    },
+    {
+      "id": "F15-a",
+      "phase": 2,
+      "module": "Purchasing & Purchase Orders (PO)",
+      "title": "Create Purchase Order",
+      "status": "SCOPED CURRENT EVIDENCE / INCOMPLETE",
+      "evidence": "H-C1/H-C2 E1/E6 PO/receipts/bill/match/settlement and lots; provider/independent-role limits retained",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/release-verification-2026-11-04/README.md"
+      ]
+    },
+    {
+      "id": "F15-b",
+      "phase": 2,
+      "module": "Purchasing & Purchase Orders (PO)",
+      "title": "Status Lifecycle",
+      "status": "SCOPED CURRENT EVIDENCE / INCOMPLETE",
+      "evidence": "H-C1/H-C2 E1/E6 PO/receipts/bill/match/settlement and lots; provider/independent-role limits retained",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/release-verification-2026-11-04/README.md"
+      ]
+    },
+    {
+      "id": "F15-c",
+      "phase": 2,
+      "module": "Purchasing & Purchase Orders (PO)",
+      "title": "Purchase Order PDF Export",
+      "status": "NOT FUNCTIONALLY RETESTED IN H",
+      "evidence": "Historical evidence only. H02 module reads/navigation do not establish this functional requirement.",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/release-verification-2026-11-04/README.md"
+      ]
+    },
+    {
+      "id": "F15-d",
+      "phase": 2,
+      "module": "Purchasing & Purchase Orders (PO)",
+      "title": "Fulfillment Tracking",
+      "status": "SCOPED CURRENT EVIDENCE / INCOMPLETE",
+      "evidence": "H-C1/H-C2 E1/E6 PO/receipts/bill/match/settlement and lots; provider/independent-role limits retained",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/release-verification-2026-11-04/README.md"
+      ]
+    },
+    {
+      "id": "F15-e",
+      "phase": 3,
+      "module": "Purchasing & Purchase Orders (PO)",
+      "title": "Automated Low-Stock Reordering",
+      "status": "BLOCKED OR PARTIAL EXTENSION",
+      "evidence": "H07 / Stage F: actual scheduler or controlled delivery/receiver resources unavailable",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/phase3/REQUIREMENT-STATUS.md",
+        "data/retest-2026-11-25-review.json"
+      ]
+    },
+    {
+      "id": "F15-f",
+      "phase": 3,
+      "module": "Purchasing & Purchase Orders (PO)",
+      "title": "Direct Supplier Email Transmission",
+      "status": "BLOCKED OR PARTIAL EXTENSION",
+      "evidence": "H07 / Stage F: actual scheduler or controlled delivery/receiver resources unavailable",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/phase3/REQUIREMENT-STATUS.md",
+        "data/retest-2026-11-25-review.json"
+      ]
+    },
+    {
+      "id": "F16-a",
+      "phase": 2,
+      "module": "Goods Receipt Notes (GRN)",
+      "title": "Receive Goods",
+      "status": "SCOPED CURRENT EVIDENCE / INCOMPLETE",
+      "evidence": "H-C1/H-C2 E1/E6 PO/receipts/bill/match/settlement and lots; provider/independent-role limits retained",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/release-verification-2026-11-04/README.md"
+      ]
+    },
+    {
+      "id": "F16-b",
+      "phase": 2,
+      "module": "Goods Receipt Notes (GRN)",
+      "title": "Partial Shipment Support",
+      "status": "SCOPED CURRENT EVIDENCE / INCOMPLETE",
+      "evidence": "H-C1/H-C2 E1/E6 PO/receipts/bill/match/settlement and lots; provider/independent-role limits retained",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/release-verification-2026-11-04/README.md"
+      ]
+    },
+    {
+      "id": "F16-c",
+      "phase": 2,
+      "module": "Goods Receipt Notes (GRN)",
+      "title": "Automatic Inventory Increment",
+      "status": "SCOPED CURRENT EVIDENCE / INCOMPLETE",
+      "evidence": "H-C1/H-C2 E1/E6 PO/receipts/bill/match/settlement and lots; provider/independent-role limits retained",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/release-verification-2026-11-04/README.md"
+      ]
+    },
+    {
+      "id": "F16-d",
+      "phase": 2,
+      "module": "Goods Receipt Notes (GRN)",
+      "title": "Damage & Shortage Logging",
+      "status": "NOT FUNCTIONALLY RETESTED IN H",
+      "evidence": "Historical evidence only. H02 module reads/navigation do not establish this functional requirement.",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/release-verification-2026-11-04/README.md"
+      ]
+    },
+    {
+      "id": "F16-e",
+      "phase": 3,
+      "module": "Goods Receipt Notes (GRN)",
+      "title": "Batch & Expiry Capture at Ingestion",
+      "status": "SCOPED CURRENT EVIDENCE / INCOMPLETE",
+      "evidence": "H-C1/H-C2 E1/E6 PO/receipts/bill/match/settlement and lots; provider/independent-role limits retained",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/phase3/REQUIREMENT-STATUS.md",
+        "data/retest-2026-11-25-review.json"
+      ]
+    },
+    {
+      "id": "F17-a",
+      "phase": 2,
+      "module": "Bills & Accounts Payable (AP)",
+      "title": "Create Vendor Bill",
+      "status": "SCOPED CURRENT EVIDENCE / INCOMPLETE",
+      "evidence": "H-C1/H-C2 E1/E6 PO/receipts/bill/match/settlement and lots; provider/independent-role limits retained",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/release-verification-2026-11-04/README.md"
+      ]
+    },
+    {
+      "id": "F17-b",
+      "phase": 2,
+      "module": "Bills & Accounts Payable (AP)",
+      "title": "Record Bill Payments",
+      "status": "SCOPED CURRENT EVIDENCE / INCOMPLETE",
+      "evidence": "H-C1/H-C2 E1/E6 PO/receipts/bill/match/settlement and lots; provider/independent-role limits retained",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/release-verification-2026-11-04/README.md"
+      ]
+    },
+    {
+      "id": "F17-c",
+      "phase": 2,
+      "module": "Bills & Accounts Payable (AP)",
+      "title": "Payables Aging & Due Dates",
+      "status": "SCOPED CURRENT EVIDENCE / INCOMPLETE",
+      "evidence": "H04 native net-margin/AR/AP-aging PDF action/download/parse only; full numerical parity not repeated",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/release-verification-2026-11-04/README.md"
+      ]
+    },
+    {
+      "id": "F17-d",
+      "phase": 3,
+      "module": "Bills & Accounts Payable (AP)",
+      "title": "3-Way Reconciliation (PO vs GRN vs Bill)",
+      "status": "SCOPED CURRENT EVIDENCE / INCOMPLETE",
+      "evidence": "H-C1/H-C2 E1/E6 PO/receipts/bill/match/settlement and lots; provider/independent-role limits retained",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/phase3/REQUIREMENT-STATUS.md",
+        "data/retest-2026-11-25-review.json"
+      ]
+    },
+    {
+      "id": "F18-a",
+      "phase": 1,
+      "module": "Suppliers & Vendor Management",
+      "title": "Add Supplier",
+      "status": "SCOPED CURRENT EVIDENCE / INCOMPLETE",
+      "evidence": "H-C1/H-C2 E1 owned supplier/history/statement PDF and recovery",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/final-mvp-2026-11-13/README.md"
+      ]
+    },
+    {
+      "id": "F18-b",
+      "phase": 1,
+      "module": "Suppliers & Vendor Management",
+      "title": "Edit / Deactivate Supplier",
+      "status": "SCOPED CURRENT EVIDENCE / INCOMPLETE",
+      "evidence": "H-C1/H-C2 E1 owned supplier/history/statement PDF and recovery",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/final-mvp-2026-11-13/README.md"
+      ]
+    },
+    {
+      "id": "F18-c",
+      "phase": 1,
+      "module": "Suppliers & Vendor Management",
+      "title": "Credit Terms & Payment Conditions",
+      "status": "NOT FUNCTIONALLY RETESTED IN H",
+      "evidence": "Historical evidence only. H02 module reads/navigation do not establish this functional requirement.",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/final-mvp-2026-11-13/README.md"
+      ]
+    },
+    {
+      "id": "F18-d",
+      "phase": 2,
+      "module": "Suppliers & Vendor Management",
+      "title": "Supplier Transaction History",
+      "status": "SCOPED CURRENT EVIDENCE / INCOMPLETE",
+      "evidence": "H-C1/H-C2 E1 owned supplier/history/statement PDF and recovery",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/release-verification-2026-11-04/README.md"
+      ]
+    },
+    {
+      "id": "F18-e",
+      "phase": 3,
+      "module": "Suppliers & Vendor Management",
+      "title": "Supplier Product Catalogs & Preferred Vendor SKUs",
+      "status": "NOT FUNCTIONALLY RETESTED IN H",
+      "evidence": "Historical evidence only. H02 module reads/navigation do not establish this functional requirement.",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/phase3/REQUIREMENT-STATUS.md",
+        "data/retest-2026-11-19-review.json"
+      ]
+    },
+    {
+      "id": "F18-f",
+      "phase": 3,
+      "module": "Suppliers & Vendor Management",
+      "title": "Supplier Account Statement Export",
+      "status": "SCOPED CURRENT EVIDENCE / INCOMPLETE",
+      "evidence": "H-C1/H-C2 E1 owned supplier/history/statement PDF and recovery",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/phase3/REQUIREMENT-STATUS.md",
+        "data/retest-2026-11-25-review.json"
+      ]
+    },
+    {
+      "id": "F19-a",
+      "phase": 1,
+      "module": "Customers & Accounts Receivable (AR)",
+      "title": "Add Customer",
+      "status": "SCOPED CURRENT EVIDENCE / INCOMPLETE",
+      "evidence": "H-C1/H-C2 owned customer/collections/statement and inactive-zero recovery",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/final-mvp-2026-11-13/README.md"
+      ]
+    },
+    {
+      "id": "F19-b",
+      "phase": 1,
+      "module": "Customers & Accounts Receivable (AR)",
+      "title": "Edit / Archive Customer",
+      "status": "SCOPED CURRENT EVIDENCE / INCOMPLETE",
+      "evidence": "H-C1/H-C2 owned customer/collections/statement and inactive-zero recovery",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/final-mvp-2026-11-13/README.md"
+      ]
+    },
+    {
+      "id": "F19-c",
+      "phase": 1,
+      "module": "Customers & Accounts Receivable (AR)",
+      "title": "Outstanding Balances & Statements",
+      "status": "SCOPED CURRENT EVIDENCE / INCOMPLETE",
+      "evidence": "H-C1/H-C2 owned customer/collections/statement and inactive-zero recovery",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/final-mvp-2026-11-13/README.md"
+      ]
+    },
+    {
+      "id": "F19-d",
+      "phase": 1,
+      "module": "Customers & Accounts Receivable (AR)",
+      "title": "Complete Purchase History",
+      "status": "NOT FUNCTIONALLY RETESTED IN H",
+      "evidence": "Historical evidence only. H02 module reads/navigation do not establish this functional requirement.",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/final-mvp-2026-11-13/README.md"
+      ]
+    },
+    {
+      "id": "F19-e",
+      "phase": 3,
+      "module": "Customers & Accounts Receivable (AR)",
+      "title": "Customer Groups & Tiers (Retail, Wholesale, VIP)",
+      "status": "NOT FUNCTIONALLY RETESTED IN H",
+      "evidence": "Historical evidence only. H02 module reads/navigation do not establish this functional requirement.",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/phase3/REQUIREMENT-STATUS.md",
+        "data/retest-2026-11-25-review.json"
+      ]
+    },
+    {
+      "id": "F19-f",
+      "phase": 3,
+      "module": "Customers & Accounts Receivable (AR)",
+      "title": "Strict Credit Limit Blocking",
+      "status": "NOT FUNCTIONALLY RETESTED IN H",
+      "evidence": "Historical evidence only. H02 module reads/navigation do not establish this functional requirement.",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/phase3/REQUIREMENT-STATUS.md",
+        "data/retest-2026-11-19-review.json"
+      ]
+    },
+    {
+      "id": "F20-a",
+      "phase": 2,
+      "module": "Reports & Business Intelligence",
+      "title": "Sales Summary Reports",
+      "status": "NOT FUNCTIONALLY RETESTED IN H",
+      "evidence": "Historical evidence only. H02 module reads/navigation do not establish this functional requirement.",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/release-verification-2026-11-04/README.md"
+      ]
+    },
+    {
+      "id": "F20-b",
+      "phase": 2,
+      "module": "Reports & Business Intelligence",
+      "title": "Product Sales Performance Reports",
+      "status": "NOT FUNCTIONALLY RETESTED IN H",
+      "evidence": "Historical evidence only. H02 module reads/navigation do not establish this functional requirement.",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/release-verification-2026-11-04/README.md"
+      ]
+    },
+    {
+      "id": "F20-c",
+      "phase": 2,
+      "module": "Reports & Business Intelligence",
+      "title": "Inventory Valuation Reports",
+      "status": "NOT FUNCTIONALLY RETESTED IN H",
+      "evidence": "Historical evidence only. H02 module reads/navigation do not establish this functional requirement.",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/release-verification-2026-11-04/README.md"
+      ]
+    },
+    {
+      "id": "F20-d",
+      "phase": 2,
+      "module": "Reports & Business Intelligence",
+      "title": "Low Stock & Stockout Reports",
+      "status": "NOT FUNCTIONALLY RETESTED IN H",
+      "evidence": "Historical evidence only. H02 module reads/navigation do not establish this functional requirement.",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/release-verification-2026-11-04/README.md"
+      ]
+    },
+    {
+      "id": "F20-e",
+      "phase": 2,
+      "module": "Reports & Business Intelligence",
+      "title": "Tax & Fiscal VAT Reports",
+      "status": "NOT FUNCTIONALLY RETESTED IN H",
+      "evidence": "Historical evidence only. H02 module reads/navigation do not establish this functional requirement.",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/release-verification-2026-11-04/README.md"
+      ]
+    },
+    {
+      "id": "F20-f",
+      "phase": 2,
+      "module": "Reports & Business Intelligence",
+      "title": "Data Export Formats",
+      "status": "SCOPED CURRENT EVIDENCE / INCOMPLETE",
+      "evidence": "H04 native net-margin/AR/AP-aging PDF action/download/parse only; full numerical parity not repeated",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/release-verification-2026-11-04/README.md"
+      ]
+    },
+    {
+      "id": "F20-g",
+      "phase": 3,
+      "module": "Reports & Business Intelligence",
+      "title": "Gross Profit & Net Margin Deep-Dive",
+      "status": "SCOPED CURRENT EVIDENCE / INCOMPLETE",
+      "evidence": "H04 native net-margin/AR/AP-aging PDF action/download/parse only; full numerical parity not repeated",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/phase3/REQUIREMENT-STATUS.md",
+        "data/retest-2026-11-25-review.json"
+      ]
+    },
+    {
+      "id": "F20-h",
+      "phase": 3,
+      "module": "Reports & Business Intelligence",
+      "title": "Stock Movement & Velocity Ledger",
+      "status": "NOT FUNCTIONALLY RETESTED IN H",
+      "evidence": "Historical evidence only. H02 module reads/navigation do not establish this functional requirement.",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/phase3/REQUIREMENT-STATUS.md"
+      ]
+    },
+    {
+      "id": "F20-i",
+      "phase": 3,
+      "module": "Reports & Business Intelligence",
+      "title": "Customer & Supplier Aging Debtors/Creditors Analysis",
+      "status": "SCOPED CURRENT EVIDENCE / INCOMPLETE",
+      "evidence": "H04 native net-margin/AR/AP-aging PDF action/download/parse only; full numerical parity not repeated",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/phase3/REQUIREMENT-STATUS.md",
+        "data/retest-2026-11-25-review.json"
+      ]
+    },
+    {
+      "id": "F21-a",
+      "phase": 3,
+      "module": "Custom Report Builder & Scheduled Delivery",
+      "title": "Visual Custom Report Builder",
+      "status": "NOT FUNCTIONALLY RETESTED IN H",
+      "evidence": "Historical evidence only. H02 module reads/navigation do not establish this functional requirement.",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/phase3/REQUIREMENT-STATUS.md",
+        "data/retest-2026-11-25-review.json"
+      ]
+    },
+    {
+      "id": "F21-b",
+      "phase": 3,
+      "module": "Custom Report Builder & Scheduled Delivery",
+      "title": "Saved Report Templates",
+      "status": "NOT FUNCTIONALLY RETESTED IN H",
+      "evidence": "Historical evidence only. H02 module reads/navigation do not establish this functional requirement.",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/phase3/REQUIREMENT-STATUS.md",
+        "data/retest-2026-11-19-review.json"
+      ]
+    },
+    {
+      "id": "F21-c",
+      "phase": 3,
+      "module": "Custom Report Builder & Scheduled Delivery",
+      "title": "Automated Scheduled Reports via Cron Email",
+      "status": "BLOCKED OR PARTIAL EXTENSION",
+      "evidence": "H07 / Stage F: actual scheduler or controlled delivery/receiver resources unavailable",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/phase3/REQUIREMENT-STATUS.md"
+      ]
+    },
+    {
+      "id": "F22-a",
+      "phase": 2,
+      "module": "Document Builder & Visual Template Designer",
+      "title": "Brand Theme Customization",
+      "status": "SCOPED CURRENT EVIDENCE / INCOMPLETE",
+      "evidence": "H12 Credit/Debit Classic software print secondary colour/letterhead only; H11 native Cash refund drawer/X-Z control complements E4",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/release-verification-2026-11-04/README.md",
+        "data/retest-2026-11-19-review.json"
+      ]
+    },
+    {
+      "id": "F22-b",
+      "phase": 2,
+      "module": "Document Builder & Visual Template Designer",
+      "title": "Header & Footer Notes",
+      "status": "NOT FUNCTIONALLY RETESTED IN H",
+      "evidence": "Historical evidence only. H02 module reads/navigation do not establish this functional requirement.",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/release-verification-2026-11-04/README.md"
+      ]
+    },
+    {
+      "id": "F22-c",
+      "phase": 2,
+      "module": "Document Builder & Visual Template Designer",
+      "title": "Standard Template Presets",
+      "status": "SCOPED CURRENT EVIDENCE / INCOMPLETE",
+      "evidence": "H12 Credit/Debit Classic software print secondary colour/letterhead only; H11 native Cash refund drawer/X-Z control complements E4",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/release-verification-2026-11-04/README.md"
+      ]
+    },
+    {
+      "id": "F22-d",
+      "phase": 2,
+      "module": "Document Builder & Visual Template Designer",
+      "title": "Real-Time Document Preview",
+      "status": "NOT FUNCTIONALLY RETESTED IN H",
+      "evidence": "Historical evidence only. H02 module reads/navigation do not establish this functional requirement.",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/release-verification-2026-11-04/README.md",
+        "data/retest-2026-11-19-review.json"
+      ]
+    },
+    {
+      "id": "F22-e",
+      "phase": 3,
+      "module": "Document Builder & Visual Template Designer",
+      "title": "Drag-and-Drop Visual Canvas Designer",
+      "status": "NOT FUNCTIONALLY RETESTED IN H",
+      "evidence": "Historical evidence only. H02 module reads/navigation do not establish this functional requirement.",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/phase3/REQUIREMENT-STATUS.md",
+        "data/retest-2026-11-28-review.json"
+      ]
+    },
+    {
+      "id": "F22-f",
+      "phase": 3,
+      "module": "Document Builder & Visual Template Designer",
+      "title": "Custom Font Upload & Management",
+      "status": "SCOPED CURRENT EVIDENCE / INCOMPLETE",
+      "evidence": "H-C1/H-C2 E3 select an existing uploaded font and inspect painted PDF face; new upload/management not repeated",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/phase3/REQUIREMENT-STATUS.md",
+        "data/retest-2026-11-19-review.json"
+      ]
+    },
+    {
+      "id": "F23-a",
+      "phase": 2,
+      "module": "Users, Roles & Access Control (RBAC)",
+      "title": "Invite / Add Users",
+      "status": "BLOCKED OR PARTIAL EXTENSION",
+      "evidence": "H06: isolated identities/tenant/security recovery resources unavailable",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/release-verification-2026-11-04/README.md"
+      ]
+    },
+    {
+      "id": "F23-b",
+      "phase": 2,
+      "module": "Users, Roles & Access Control (RBAC)",
+      "title": "Edit User Profiles & Password Reset",
+      "status": "BLOCKED OR PARTIAL EXTENSION",
+      "evidence": "H06: isolated identities/tenant/security recovery resources unavailable",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/release-verification-2026-11-04/README.md"
+      ]
+    },
+    {
+      "id": "F23-c",
+      "phase": 2,
+      "module": "Users, Roles & Access Control (RBAC)",
+      "title": "Deactivate / Revoke User Access",
+      "status": "BLOCKED OR PARTIAL EXTENSION",
+      "evidence": "H06: isolated identities/tenant/security recovery resources unavailable",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/release-verification-2026-11-04/README.md"
+      ]
+    },
+    {
+      "id": "F23-d",
+      "phase": 2,
+      "module": "Users, Roles & Access Control (RBAC)",
+      "title": "Built-In Predefined Roles",
+      "status": "BLOCKED OR PARTIAL EXTENSION",
+      "evidence": "H06: isolated identities/tenant/security recovery resources unavailable",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/release-verification-2026-11-04/README.md"
+      ]
+    },
+    {
+      "id": "F23-e",
+      "phase": 2,
+      "module": "Users, Roles & Access Control (RBAC)",
+      "title": "Branch-Level Scoping",
+      "status": "BLOCKED OR PARTIAL EXTENSION",
+      "evidence": "H06: isolated identities/tenant/security recovery resources unavailable",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/release-verification-2026-11-04/README.md"
+      ]
+    },
+    {
+      "id": "F23-f",
+      "phase": 3,
+      "module": "Users, Roles & Access Control (RBAC)",
+      "title": "Granular Custom Permission Matrix Builder",
+      "status": "BLOCKED OR PARTIAL EXTENSION",
+      "evidence": "H06: isolated identities/tenant/security recovery resources unavailable",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/phase3/REQUIREMENT-STATUS.md",
+        "data/retest-2026-11-25-review.json"
+      ]
+    },
+    {
+      "id": "F24-a",
+      "phase": 1,
+      "module": "Security, Sessions & Authentication",
+      "title": "Secure Authentication & Password Policies",
+      "status": "SCOPED CURRENT EVIDENCE / INCOMPLETE",
+      "evidence": "H05 own login/reload/logout/ended-token/anonymous denial; full password policy and inactivity clock not repeated",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/final-mvp-2026-11-13/README.md"
+      ]
+    },
+    {
+      "id": "F24-b",
+      "phase": 1,
+      "module": "Security, Sessions & Authentication",
+      "title": "Password Reset & Update",
+      "status": "BLOCKED OR PARTIAL EXTENSION",
+      "evidence": "H06: isolated identities/tenant/security recovery resources unavailable",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/final-mvp-2026-11-13/README.md"
+      ]
+    },
+    {
+      "id": "F24-c",
+      "phase": 1,
+      "module": "Security, Sessions & Authentication",
+      "title": "Session Inactivity Timeout",
+      "status": "SCOPED CURRENT EVIDENCE / INCOMPLETE",
+      "evidence": "H05 own login/reload/logout/ended-token/anonymous denial; full password policy and inactivity clock not repeated",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/final-mvp-2026-11-13/README.md"
+      ]
+    },
+    {
+      "id": "F24-d",
+      "phase": 3,
+      "module": "Security, Sessions & Authentication",
+      "title": "Two-Factor Authentication (2FA / TOTP)",
+      "status": "BLOCKED OR PARTIAL EXTENSION",
+      "evidence": "H06: isolated identities/tenant/security recovery resources unavailable",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/phase3/REQUIREMENT-STATUS.md"
+      ]
+    },
+    {
+      "id": "F24-e",
+      "phase": 3,
+      "module": "Security, Sessions & Authentication",
+      "title": "Backup Recovery Codes",
+      "status": "BLOCKED OR PARTIAL EXTENSION",
+      "evidence": "H06: isolated identities/tenant/security recovery resources unavailable",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/phase3/REQUIREMENT-STATUS.md"
+      ]
+    },
+    {
+      "id": "F24-f",
+      "phase": 3,
+      "module": "Security, Sessions & Authentication",
+      "title": "Remote Active Session Revocation",
+      "status": "BLOCKED OR PARTIAL EXTENSION",
+      "evidence": "H06: isolated identities/tenant/security recovery resources unavailable",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/phase3/REQUIREMENT-STATUS.md",
+        "data/retest-2026-11-19-review.json"
+      ]
+    },
+    {
+      "id": "F25-a",
+      "phase": 2,
+      "module": "Audit Logs & System Activity",
+      "title": "Comprehensive Activity Stream",
+      "status": "NOT FUNCTIONALLY RETESTED IN H",
+      "evidence": "Historical evidence only. H02 module reads/navigation do not establish this functional requirement.",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/release-verification-2026-11-04/README.md"
+      ]
+    },
+    {
+      "id": "F25-b",
+      "phase": 2,
+      "module": "Audit Logs & System Activity",
+      "title": "Filtering & Search",
+      "status": "NOT FUNCTIONALLY RETESTED IN H",
+      "evidence": "Historical evidence only. H02 module reads/navigation do not establish this functional requirement.",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/release-verification-2026-11-04/README.md"
+      ]
+    },
+    {
+      "id": "F25-c",
+      "phase": 3,
+      "module": "Audit Logs & System Activity",
+      "title": "Before-and-After Value Diffs",
+      "status": "NOT FUNCTIONALLY RETESTED IN H",
+      "evidence": "Historical evidence only. H02 module reads/navigation do not establish this functional requirement.",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/phase3/REQUIREMENT-STATUS.md"
+      ]
+    },
+    {
+      "id": "F25-d",
+      "phase": 3,
+      "module": "Audit Logs & System Activity",
+      "title": "Compliance Export (CSV/JSON)",
+      "status": "NOT FUNCTIONALLY RETESTED IN H",
+      "evidence": "Historical evidence only. H02 module reads/navigation do not establish this functional requirement.",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/phase3/REQUIREMENT-STATUS.md"
+      ]
+    },
+    {
+      "id": "F26-a",
+      "phase": 3,
+      "module": "Integrations, REST API & Webhooks",
+      "title": "API Key Management",
+      "status": "NOT FUNCTIONALLY RETESTED IN H",
+      "evidence": "Historical evidence only. H02 module reads/navigation do not establish this functional requirement.",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/phase3/REQUIREMENT-STATUS.md"
+      ]
+    },
+    {
+      "id": "F26-b",
+      "phase": 3,
+      "module": "Integrations, REST API & Webhooks",
+      "title": "Scoped Permissions per Key",
+      "status": "NOT FUNCTIONALLY RETESTED IN H",
+      "evidence": "Historical evidence only. H02 module reads/navigation do not establish this functional requirement.",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/phase3/REQUIREMENT-STATUS.md"
+      ]
+    },
+    {
+      "id": "F26-c",
+      "phase": 3,
+      "module": "Integrations, REST API & Webhooks",
+      "title": "Full RESTful API Documentation",
+      "status": "NOT FUNCTIONALLY RETESTED IN H",
+      "evidence": "Historical evidence only. H02 module reads/navigation do not establish this functional requirement.",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/phase3/REQUIREMENT-STATUS.md",
+        "data/retest-2026-11-24-review.json"
+      ]
+    },
+    {
+      "id": "F26-d",
+      "phase": 3,
+      "module": "Integrations, REST API & Webhooks",
+      "title": "Real-Time Webhooks",
+      "status": "BLOCKED OR PARTIAL EXTENSION",
+      "evidence": "H07 / Stage F: actual scheduler or controlled delivery/receiver resources unavailable",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/phase3/REQUIREMENT-STATUS.md",
+        "data/retest-2026-11-25-review.json"
+      ]
+    },
+    {
+      "id": "F26-e",
+      "phase": 3,
+      "module": "Integrations, REST API & Webhooks",
+      "title": "Webhook Delivery Logs & Manual Retries",
+      "status": "BLOCKED OR PARTIAL EXTENSION",
+      "evidence": "H07 / Stage F: actual scheduler or controlled delivery/receiver resources unavailable",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/phase3/REQUIREMENT-STATUS.md"
+      ]
+    },
+    {
+      "id": "F27-a",
+      "phase": 1,
+      "module": "Hardware & Printer Configuration",
+      "title": "Browser-Based Thermal Printing",
+      "status": "PHYSICAL SKIPPED / SOFTWARE SCOPE ONLY",
+      "evidence": "Explicit user physical-device skip; software PDFs/print dispatch are separate evidence",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/final-mvp-2026-11-13/README.md"
+      ]
+    },
+    {
+      "id": "F27-b",
+      "phase": 1,
+      "module": "Hardware & Printer Configuration",
+      "title": "Barcode Scanner Compatibility",
+      "status": "PHYSICAL SKIPPED / SOFTWARE SCOPE ONLY",
+      "evidence": "Explicit user physical-device skip; software PDFs/print dispatch are separate evidence",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/final-mvp-2026-11-13/README.md"
+      ]
+    },
+    {
+      "id": "F27-c",
+      "phase": 3,
+      "module": "Hardware & Printer Configuration",
+      "title": "Direct ESC/POS Network & Serial Drivers",
+      "status": "PHYSICAL SKIPPED / SOFTWARE SCOPE ONLY",
+      "evidence": "Explicit user physical-device skip; software PDFs/print dispatch are separate evidence",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/phase3/REQUIREMENT-STATUS.md"
+      ]
+    },
+    {
+      "id": "F27-d",
+      "phase": 3,
+      "module": "Hardware & Printer Configuration",
+      "title": "Cash Drawer RJ11 Auto-Kick Pulse",
+      "status": "PHYSICAL SKIPPED / SOFTWARE SCOPE ONLY",
+      "evidence": "Explicit user physical-device skip; software PDFs/print dispatch are separate evidence",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/phase3/REQUIREMENT-STATUS.md"
+      ]
+    },
+    {
+      "id": "F27-e",
+      "phase": 3,
+      "module": "Hardware & Printer Configuration",
+      "title": "Adhesive Barcode Label Roll Printers",
+      "status": "PHYSICAL SKIPPED / SOFTWARE SCOPE ONLY",
+      "evidence": "Explicit user physical-device skip; software PDFs/print dispatch are separate evidence",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/phase3/REQUIREMENT-STATUS.md",
+        "data/retest-2026-11-25-review.json"
+      ]
+    },
+    {
+      "id": "F28-a",
+      "phase": 1,
+      "module": "System Settings & Localization",
+      "title": "Company Profile & Legal Identity",
+      "status": "NOT FUNCTIONALLY RETESTED IN H",
+      "evidence": "Historical evidence only. H02 module reads/navigation do not establish this functional requirement.",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/final-mvp-2026-11-13/README.md"
+      ]
+    },
+    {
+      "id": "F28-b",
+      "phase": 1,
+      "module": "System Settings & Localization",
+      "title": "Currency & Financial Formatting",
+      "status": "NOT FUNCTIONALLY RETESTED IN H",
+      "evidence": "Historical evidence only. H02 module reads/navigation do not establish this functional requirement.",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/final-mvp-2026-11-13/README.md"
+      ]
+    },
+    {
+      "id": "F28-c",
+      "phase": 1,
+      "module": "System Settings & Localization",
+      "title": "Fiscal Tax Settings",
+      "status": "SCOPED CURRENT EVIDENCE / INCOMPLETE",
+      "evidence": "H-C1/H-C2 E2 one controlled VAT setting/sale; H03 unregistered exempt credit ceiling",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/final-mvp-2026-11-13/README.md"
+      ]
+    },
+    {
+      "id": "F28-d",
+      "phase": 1,
+      "module": "System Settings & Localization",
+      "title": "Theme Settings",
+      "status": "NOT FUNCTIONALLY RETESTED IN H",
+      "evidence": "Historical evidence only. H02 module reads/navigation do not establish this functional requirement.",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/final-mvp-2026-11-13/README.md"
+      ]
+    },
+    {
+      "id": "F28-e",
+      "phase": 1,
+      "module": "System Settings & Localization",
+      "title": "Multi-Language Support (i18n)",
+      "status": "NOT FUNCTIONALLY RETESTED IN H",
+      "evidence": "Historical evidence only. H02 module reads/navigation do not establish this functional requirement.",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/final-mvp-2026-11-13/README.md"
+      ]
+    },
+    {
+      "id": "F28-f",
+      "phase": 3,
+      "module": "System Settings & Localization",
+      "title": "Automated Database Backup & JSON Dump Export",
+      "status": "BLOCKED OR PARTIAL EXTENSION",
+      "evidence": "H07: database backup/restore unverified; Stage F JSON export control is separate",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/phase3/REQUIREMENT-STATUS.md",
+        "data/retest-2026-11-24-review.json",
+        "data/retest-2026-11-19-review.json"
+      ]
+    },
+    {
+      "id": "F29-a",
+      "phase": 2,
+      "module": "Notifications & Alerts Center",
+      "title": "In-App Notification Center",
+      "status": "NOT FUNCTIONALLY RETESTED IN H",
+      "evidence": "Historical evidence only. H02 module reads/navigation do not establish this functional requirement.",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/release-verification-2026-11-04/README.md"
+      ]
+    },
+    {
+      "id": "F29-b",
+      "phase": 2,
+      "module": "Notifications & Alerts Center",
+      "title": "Low Stock & Out-of-Stock Alerts",
+      "status": "NOT FUNCTIONALLY RETESTED IN H",
+      "evidence": "Historical evidence only. H02 module reads/navigation do not establish this functional requirement.",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/release-verification-2026-11-04/README.md"
+      ]
+    },
+    {
+      "id": "F29-c",
+      "phase": 2,
+      "module": "Notifications & Alerts Center",
+      "title": "Overdue Invoice Alerts",
+      "status": "NOT FUNCTIONALLY RETESTED IN H",
+      "evidence": "Historical evidence only. H02 module reads/navigation do not establish this functional requirement.",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/release-verification-2026-11-04/README.md"
+      ]
+    },
+    {
+      "id": "F29-d",
+      "phase": 3,
+      "module": "Notifications & Alerts Center",
+      "title": "Outgoing Email & SMS Gateway Delivery",
+      "status": "BLOCKED OR PARTIAL EXTENSION",
+      "evidence": "H07 / Stage F: actual scheduler or controlled delivery/receiver resources unavailable",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/phase3/REQUIREMENT-STATUS.md"
+      ]
+    },
+    {
+      "id": "F30-a",
+      "phase": 1,
+      "module": "Help Center, Legal & Compliance",
+      "title": "Terms of Service",
+      "status": "BLOCKED OR PARTIAL EXTENSION",
+      "evidence": "H09: approved legal-content acceptance unavailable",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/final-mvp-2026-11-13/README.md"
+      ]
+    },
+    {
+      "id": "F30-b",
+      "phase": 1,
+      "module": "Help Center, Legal & Compliance",
+      "title": "Privacy Policy",
+      "status": "BLOCKED OR PARTIAL EXTENSION",
+      "evidence": "H09: approved legal-content acceptance unavailable",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/final-mvp-2026-11-13/README.md"
+      ]
+    },
+    {
+      "id": "F30-c",
+      "phase": 1,
+      "module": "Help Center, Legal & Compliance",
+      "title": "System Version & Build Information",
+      "status": "SCOPED CURRENT EVIDENCE / INCOMPLETE",
+      "evidence": "H01 visible Help/Advanced metadata and frontend hashes; authoritative backend release comparison absent",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/final-mvp-2026-11-13/README.md"
+      ]
+    },
+    {
+      "id": "F30-d",
+      "phase": 3,
+      "module": "Help Center, Legal & Compliance",
+      "title": "Interactive Searchable Knowledge Base & Video Guides",
+      "status": "BLOCKED OR PARTIAL EXTENSION",
+      "evidence": "H09: video/content acceptance not established",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/phase3/REQUIREMENT-STATUS.md",
+        "data/retest-2026-11-28-review.json"
+      ]
+    },
+    {
+      "id": "F30-e",
+      "phase": 3,
+      "module": "Help Center, Legal & Compliance",
+      "title": "System Changelog & Release Notes Feed",
+      "status": "NOT FUNCTIONALLY RETESTED IN H",
+      "evidence": "Historical evidence only. H02 module reads/navigation do not establish this functional requirement.",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/phase3/REQUIREMENT-STATUS.md"
+      ]
+    },
+    {
+      "id": "F01-b-P3",
+      "phase": 3,
+      "module": "Dashboard & Executive Analytics",
+      "title": "Period-over-period comparative analytics",
+      "status": "NOT FUNCTIONALLY RETESTED IN H",
+      "evidence": "Historical evidence only. H02 module reads/navigation do not establish this functional requirement.",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/phase3/REQUIREMENT-STATUS.md",
+        "data/retest-2026-11-25-review.json"
+      ]
+    },
+    {
+      "id": "F02-a-P3",
+      "phase": 3,
+      "module": "Products & Catalog Management",
+      "title": "Complex assemblies and serialized units",
+      "status": "NOT FUNCTIONALLY RETESTED IN H",
+      "evidence": "Historical evidence only. H02 module reads/navigation do not establish this functional requirement.",
+      "fullRequirementAcceptance": "NOT CERTIFIED",
+      "historicalReferences": [
+        "docs/phase3/REQUIREMENT-STATUS.md",
+        "data/retest-2026-11-25-review.json"
+      ]
+    }
+  ]
+}

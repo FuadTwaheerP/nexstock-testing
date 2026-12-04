@@ -1,0 +1,537 @@
+{
+  "reviewComplete": true,
+  "campaignDate": "25-26 November 2026",
+  "supplemental": [
+    {
+      "id": "preset-custom-text-fonts",
+      "name": "Protected custom-text and selected-font regression",
+      "status": "PASS",
+      "detail": "Invoice 312 and Quotation 42 retain the two saved markers in Modern and Classic PDFs. Per-marker actual PDF font oracles confirm Regular/Italic faces; all rendered pages visually reviewed. No new font upload or all-selector lifecycle is claimed by this supporting check.",
+      "evidence": [
+        "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\retest-2026-11-25\\document-design-2\\results.json",
+        "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\retest-2026-11-25\\document-design-2\\artifacts\\document-design-nov25-rete-e7f71--in-both-preset-PDF-designs-phase3-document-design\\attachments\\modern-protected-invoices-8e224bfc47dc054937b96ba9d0f8260a25536f3b.pdf",
+        "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\retest-2026-11-25\\document-design-2\\artifacts\\document-design-nov25-rete-e7f71--in-both-preset-PDF-designs-phase3-document-design\\attachments\\modern-protected-quotations-46d7297dbbd010ed37fb4f6ed3b65d1b33f0c8f7.pdf",
+        "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\retest-2026-11-25\\document-design-2\\artifacts\\document-design-nov25-rete-e7f71--in-both-preset-PDF-designs-phase3-document-design\\attachments\\classic-protected-invoices-eba7d9998c86b70feef446912efd4280062c07d6.pdf",
+        "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\retest-2026-11-25\\document-design-2\\artifacts\\document-design-nov25-rete-e7f71--in-both-preset-PDF-designs-phase3-document-design\\attachments\\classic-protected-quotations-40d51caee4fc01d7fea5b1436f28d69a55b19328.pdf"
+      ]
+    },
+    {
+      "id": "larastan-ci",
+      "name": "Backend static-analysis change (154 to 116 findings)",
+      "status": "NOT TESTED",
+      "detail": "No backend source checkout or authorized CI run is available in this QA repository. The reported BelongsToCompany/Larastan improvement is not certified by browser/API results.",
+      "evidence": []
+    }
+  ],
+  "unconfirmedObservations": [
+    {
+      "id": "P3-BACKUP-002",
+      "title": "Automated backups and retention remain unverified",
+      "observed": "The prior report treated this as a platform observation, outside the 28 confirmed ticket list. No scheduler/storage/restore evidence is available here.",
+      "basis": "No backup infrastructure, retention policy or restoration environment is accessible in this QA repository. It is not confirmed missing or fixed by the deployed web UI.",
+      "needed": "Review authorized job/storage configuration and demonstrate a recovery in an isolated restore environment.",
+      "evidence": []
+    },
+    {
+      "id": "OBS-TRF-COST-001",
+      "title": "Transfer loss cost basis requires accounting verification",
+      "observed": "The controlled product has catalogue/setup unit cost 3. Its transfer_in, transit_damage and transit_shortage movement records expose unit_cost 0, while the loss quantities correctly total two and the final branch balances reconcile.",
+      "basis": "A zero movement field alone does not establish incorrect inventory valuation or profit/loss recognition. Those before/after valuation controls and the intended transfer-loss cost policy were not independently established. The original receipt/dispute quantity checks passed.",
+      "needed": "Confirm the intended cost basis and reconcile a controlled transfer loss against inventory valuation and the relevant financial report before classifying a monetary defect.",
+      "evidence": [
+        "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\retest-2026-11-25\\transfers-6\\artifacts\\transfers-nov25-retest.ui--a15a1-eipt-and-manager-resolution-phase3-transfers\\attachments\\transfer-stock-movement-ledger-70f09f4b051abfa28914f16df7c4491dacd95373.json"
+      ]
+    }
+  ],
+  "originalTickets": 28,
+  "counts": {
+    "PASS": 18,
+    "FAIL": 1,
+    "PARTIAL": 9,
+    "BLOCKED": 0,
+    "NOT TESTED": 0
+  },
+  "claimedFixes": 28,
+  "claimedCounts": {
+    "PASS": 18,
+    "FAIL": 1,
+    "PARTIAL": 9,
+    "BLOCKED": 0,
+    "NOT TESTED": 0
+  },
+  "openTickets": 3,
+  "newTickets": 1,
+  "modules": 19,
+  "functionalCases": 23,
+  "supportChecks": 44,
+  "functionalCounts": {
+    "PASS": 11,
+    "PARTIAL": 8,
+    "APPLICATION FAIL": 3,
+    "BLOCKED": 1
+  },
+  "rows": [
+    {
+      "id": "P3-DASH-001",
+      "feature": "1 - Dashboard & Executive Analytics",
+      "title": "Dashboard provides no period-over-period comparison configuration or results",
+      "priority": "Medium",
+      "status": "PASS",
+      "detail": "Native previous-period selector and rendered comparison verified; independent current/prior queries reconcile revenue/deltas/percentages for company and branch, empty-period zero baseline and invalid range 422.",
+      "evidence": [
+        "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\retest-2026-11-25\\dashboard-3\\results.json"
+      ],
+      "claimed": true
+    },
+    {
+      "id": "P3-PROD-001",
+      "feature": "2 - Products & Catalog",
+      "title": "Product creation offers no serialized-unit tracking or serial-number assignment",
+      "priority": "Medium",
+      "status": "PASS",
+      "detail": "Tracked product receives three serials, including two entered natively with lot/expiry. Native POS sells unit 1; replay with a fresh valid reference returns 422 serials.not_available. Unit 2 appears on its native Invoice page, draft leaves physical stock unchanged, and issue consumes it. API adjustment writes off unit 3. Fresh statuses, receipt/sale/write-off trace references and serial search reconcile; stock ends at zero.",
+      "evidence": [
+        "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\retest-2026-11-25\\goods-receipts-5\\results.json"
+      ],
+      "claimed": true
+    },
+    {
+      "id": "P3-PROD-005",
+      "feature": "2 - Products & Catalog",
+      "title": "Categories have no dynamic field definitions or schema assignment",
+      "priority": "Medium",
+      "status": "PASS",
+      "detail": "API-created parent text schema and child dropdown inherited by a natively created product; saved category value survives fresh read. Invalid empty dropdown schema returns 422. Owned hierarchy recovered.",
+      "evidence": [
+        "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\retest-2026-11-25\\products-3\\results.json"
+      ],
+      "claimed": true
+    },
+    {
+      "id": "P3-TRF-001",
+      "feature": "5 - Stock Transfers",
+      "title": "Transfers have no printable dispatch manifest or delivery slip",
+      "priority": "Medium",
+      "status": "PASS",
+      "detail": "Native Download delivery slip succeeds at draft, pending, in-transit and completed stages. All four PDFs retain product/branch identity; completed output includes received 1, damaged 1, short 1 and the dispute note. All pages visually reviewed.",
+      "evidence": [
+        "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\retest-2026-11-25\\transfers-6\\results.json",
+        "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\retest-2026-11-25\\transfers-6\\artifacts\\transfers-nov25-retest.ui--a15a1-eipt-and-manager-resolution-phase3-transfers\\attachments\\delivery-slip-draft-b1cceb132c69601d3fe614fa5bfee2f5c5878f46.pdf",
+        "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\retest-2026-11-25\\transfers-6\\artifacts\\transfers-nov25-retest.ui--a15a1-eipt-and-manager-resolution-phase3-transfers\\attachments\\delivery-slip-pending-cb5218e4d9d900b4591f67eca6d12752c787a438.pdf",
+        "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\retest-2026-11-25\\transfers-6\\artifacts\\transfers-nov25-retest.ui--a15a1-eipt-and-manager-resolution-phase3-transfers\\attachments\\delivery-slip-transit-a761184bb0eb474093a8bed4f2c219f67c1eb3f8.pdf",
+        "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\retest-2026-11-25\\transfers-6\\artifacts\\transfers-nov25-retest.ui--a15a1-eipt-and-manager-resolution-phase3-transfers\\attachments\\delivery-slip-completed-428d15f397e5381936684c51802b14213be6ad41.pdf"
+      ],
+      "claimed": true
+    },
+    {
+      "id": "P3-TRF-002",
+      "feature": "5 - Stock Transfers",
+      "title": "In-transit receipt has no damage, shortage or discrepancy dispute entry",
+      "priority": "Medium",
+      "status": "PASS",
+      "detail": "Native receipt records received 1/damaged 1/short 1 from shipped 3, leaving source stock 2 and destination 1. Ledger contains transfer_in +3, transit_damage -1 and transit_shortage -1. Native manager resolution persists and displays its note. Loss monetary valuation is not certified.",
+      "evidence": [
+        "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\retest-2026-11-25\\transfers-6\\results.json",
+        "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\retest-2026-11-25\\transfers-6\\artifacts\\transfers-nov25-retest.ui--a15a1-eipt-and-manager-resolution-phase3-transfers\\attachments\\delivery-slip-draft-b1cceb132c69601d3fe614fa5bfee2f5c5878f46.pdf",
+        "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\retest-2026-11-25\\transfers-6\\artifacts\\transfers-nov25-retest.ui--a15a1-eipt-and-manager-resolution-phase3-transfers\\attachments\\delivery-slip-pending-cb5218e4d9d900b4591f67eca6d12752c787a438.pdf",
+        "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\retest-2026-11-25\\transfers-6\\artifacts\\transfers-nov25-retest.ui--a15a1-eipt-and-manager-resolution-phase3-transfers\\attachments\\delivery-slip-transit-a761184bb0eb474093a8bed4f2c219f67c1eb3f8.pdf",
+        "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\retest-2026-11-25\\transfers-6\\artifacts\\transfers-nov25-retest.ui--a15a1-eipt-and-manager-resolution-phase3-transfers\\attachments\\delivery-slip-completed-428d15f397e5381936684c51802b14213be6ad41.pdf"
+      ],
+      "claimed": true
+    },
+    {
+      "id": "P3-COUNT-001",
+      "feature": "6 - Stock Counts",
+      "title": "Stock counts cannot be scheduled or scoped to a category",
+      "priority": "Medium",
+      "status": "PARTIAL",
+      "detail": "Native category-scoped count produces a frozen category sheet. API-created future inactive weekly schedule saves/reloads and invalid weekday returns 422. Actual nightly generation, catch-up and scheduler idempotence are unverified. No confirmed current application failure.",
+      "evidence": [
+        "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\retest-2026-11-25\\stock-counts-3\\results.json"
+      ],
+      "claimed": true
+    },
+    {
+      "id": "P3-COUNT-002",
+      "feature": "6 - Stock Counts",
+      "title": "Count sheet has no barcode-driven counting workflow",
+      "priority": "Medium",
+      "status": "PASS",
+      "detail": "Native SKU scans increment 1/2, barcode increments 3, unknown scan leaves count unchanged and configured step adds 2. Save/reload retains 5 without moving stock; draft cancelled. Physical scanner skipped.",
+      "evidence": [
+        "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\retest-2026-11-25\\stock-counts-3\\results.json"
+      ],
+      "claimed": true
+    },
+    {
+      "id": "P3-EXP-003",
+      "feature": "7 - Shelf Life",
+      "title": "Expired batches expose delete metadata but no supervised stock disposal workflow",
+      "priority": "Medium",
+      "status": "FAIL",
+      "detail": "Native disposal returned HTTP 500 with {\"message\":\"Server Error\"}; stock before=5, after=5. Oversize quantity 6 was correctly rejected with 422. The valid native request matches the deployed request contract. The fixture is recovered; no physical printer or external service is involved. Disposal ledger creation/value, duplicate approval and staff-to-manager workflow were not reached after the 500 response.",
+      "evidence": [
+        "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\retest-2026-11-25\\shelf-life-2\\results.json",
+        "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\retest-2026-11-25\\shelf-life-2\\artifacts\\shelf-life-nov25-retest.ui-f99a6-er-and-duplicate-prevention-phase3-shelf-life\\P3-EXP-003.png"
+      ],
+      "finding": {
+        "id": "P3-EXP-003",
+        "feature": "7 - Shelf Life",
+        "requirements": [
+          "F07-e"
+        ],
+        "title": "Expired-stock disposal fails with a server error",
+        "steps": [
+          "Create an owned expiry-enabled product with five units in the QA branch and record five units expiring yesterday.",
+          "Open Shelf Life > Expired > Dispose for that batch.",
+          "Enter quantity 2, reason Expired and confirm Dispose now as the QA owner.",
+          "Inspect the captured valid POST response and fresh branch stock; successful disposal ledger/value checks cannot be reached after the server error."
+        ],
+        "expected": "A valid manager disposal returns success, records the approved disposal and writes off exactly two units.",
+        "actual": "Native disposal returned HTTP 500 with {\"message\":\"Server Error\"}; stock before=5, after=5.",
+        "comment": "Oversize quantity 6 was correctly rejected with 422. The valid native request matches the deployed request contract. The fixture is recovered; no physical printer or external service is involved. Inspect the production exception for the captured valid POST /inventory/expiry-batches/{batch}/disposals. Ledger creation/value and duplicate-approval checks were not reached after the server error; no backend root cause is inferred.",
+        "environment": "Production https://nexstock.stylotech.mu/app; Nexstock QA Company; Windows/Chromium/Playwright 1.62.1; 1920 x 1080; 25 November 2026.",
+        "priority": "High",
+        "lastVerified": "2026-11-25T16:27:23.707Z",
+        "stage": "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\retest-2026-11-25\\shelf-life-2",
+        "url": "https://nexstock.stylotech.mu/app/expiry",
+        "attachments": [
+          "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\retest-2026-11-25\\shelf-life-2\\artifacts\\shelf-life-nov25-retest.ui-f99a6-er-and-duplicate-prevention-phase3-shelf-life\\P3-EXP-003.png"
+        ],
+        "test": "NOV25 EXP-003 expired disposal approval stock value ledger and duplicate prevention"
+      },
+      "claimed": true
+    },
+    {
+      "id": "P3-GRN-001",
+      "feature": "16 - Goods Receiving / 7 - Shelf Life",
+      "title": "Goods receiving cannot capture manufacturer lots or lot expiry dates",
+      "priority": "Medium",
+      "status": "PASS",
+      "detail": "Native nonserial receipt saves lot number, quantity 1 and expiry 2030-01-01, creating a Shelf Life batch linked to its GRN. Legacy no-lot receipt is accepted through the API; lot/accepted quantity mismatch returns 422 without stock movement. Stock and lots recovered. Actual phone client not exercised.",
+      "evidence": [
+        "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\retest-2026-11-25\\goods-receipts-4\\results.json"
+      ],
+      "claimed": true
+    },
+    {
+      "id": "P3-POS-001",
+      "feature": "8 - POS",
+      "title": "Offline checkout fails without storing a durable queued sale",
+      "priority": "High",
+      "status": "PASS",
+      "detail": "Offline cash sale persists in IndexedDB with pending panel, no pre-sync server stock move; reconnect synchronizes, repeated payload does not double-withdraw and synced state survives reload.",
+      "evidence": [
+        "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\retest-2026-11-25\\pos-1\\results.json"
+      ],
+      "claimed": true
+    },
+    {
+      "id": "P3-POS-002",
+      "feature": "8 - POS",
+      "title": "POS has no customer loyalty balance or redemption workflow",
+      "priority": "Medium",
+      "status": "PASS",
+      "detail": "Native 100 sale receives a 10% group discount: invoice 90 settles with points 10 plus cash 80. Ledger moves 30 - 10 + 80 = 100. Excessive redemption returns 422 loyalty.insufficient_points and leaves balance 100. Settings restored; customer made inactive and detached. Foreign-currency loyalty accrual remains unverified.",
+      "evidence": [
+        "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\retest-2026-11-25\\customers-4\\results.json"
+      ],
+      "claimed": true
+    },
+    {
+      "id": "P3-QUEUE-001",
+      "feature": "10 - Order Queue",
+      "title": "Processing ticket editor cannot assign a technician, service bay or table",
+      "priority": "Medium",
+      "status": "PASS",
+      "detail": "Native technician/station assignment persists with activity history. Invalid assignee/station IDs are rejected with 422 without changing the saved station. Owned order is cancelled, assignments cleared and station removed. Inactive/cross-tenant and restricted-user checks are unverified.",
+      "evidence": [
+        "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\retest-2026-11-25\\order-queue-3\\results.json"
+      ],
+      "claimed": true
+    },
+    {
+      "id": "P3-QUEUE-002",
+      "feature": "10 - Order Queue",
+      "title": "Order queue has no thermal work-order ticket generation action",
+      "priority": "Medium",
+      "status": "PASS",
+      "detail": "Native work-order ticket includes product, technician, station, reference and literal instructions. Print ticket calls the browser print function once in its actual print iframe. Physical thermal output remains skipped at user request.",
+      "evidence": [
+        "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\retest-2026-11-25\\order-queue-3\\results.json"
+      ],
+      "claimed": true
+    },
+    {
+      "id": "P3-INV-001",
+      "feature": "12 - Invoicing",
+      "title": "Recurring contract billing cannot be configured",
+      "priority": "Medium",
+      "status": "PARTIAL",
+      "detail": "API-created current business-date schedule creates one linked draft and records its next monthly date/history. Repeated runs preserve one occurrence and no duplicate. Actual nightly/catch-up execution is unverified; temporary schedule deleted.",
+      "evidence": [
+        "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\retest-2026-11-25\\invoicing-2\\results.json"
+      ],
+      "claimed": true
+    },
+    {
+      "id": "P3-INV-002",
+      "feature": "12 - Invoicing",
+      "title": "Invoice editor has no per-invoice currency or recorded exchange rate",
+      "priority": "Medium",
+      "status": "PARTIAL",
+      "detail": "Native USD invoice at rate 2.5 saves base total 250. Issuing adds exactly 250 to dashboard, unique product revenue and customer statement balance; attempted issued rate=0 edit leaves original rate/base unchanged. Other cross-invoice aggregates and FX boundaries remain unverified.",
+      "evidence": [
+        "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\retest-2026-11-25\\invoicing-2\\results.json"
+      ],
+      "claimed": true
+    },
+    {
+      "id": "P3-PO-001",
+      "feature": "15 - Purchase Orders",
+      "title": "Low-stock items have no automatic purchase-order reordering workflow",
+      "priority": "Medium",
+      "status": "PARTIAL",
+      "detail": "Manual API automatic run creates a supplier-grouped draft for the owned branch product, reorder point 2 and quantity 5. Repeat run creates none; history persists. Drafts cancelled and config restored. Actual nightly trigger remains unverified.",
+      "evidence": [
+        "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\retest-2026-11-25\\purchase-orders-2\\results.json"
+      ],
+      "claimed": true
+    },
+    {
+      "id": "P3-PO-002",
+      "feature": "15 - Purchase Orders",
+      "title": "Purchase-order detail has no direct supplier email transmission action",
+      "priority": "Medium",
+      "status": "PARTIAL",
+      "detail": "Native Email to supplier composer opens for an Ordered PO and invalid-address submission is rejected with 422. Actual valid transmission, sent/failed history, PDF in inbox and delivery remain unverified without a controlled inbox; no valid email dispatch was attempted.",
+      "evidence": [
+        "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\retest-2026-11-25\\bills-payable-3\\results.json"
+      ],
+      "claimed": true
+    },
+    {
+      "id": "P3-AP-001",
+      "feature": "17 - Bills & AP",
+      "title": "Bill entry provides PO linking but no three-way receipt reconciliation",
+      "priority": "Medium",
+      "status": "PASS",
+      "detail": "Exact three-way match reconciles three ordered/received/billed units at 25. Native New Bill pre-fills the received PO line; a bill at price 50 produces a 100% price variance against zero tolerance. Manager approval persists; native list displays variance and unpaid bill fixtures are deleted. Restricted non-manager denial is unverified.",
+      "evidence": [
+        "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\retest-2026-11-25\\bills-payable-3\\results.json"
+      ],
+      "claimed": true
+    },
+    {
+      "id": "P3-SUP-001",
+      "feature": "18 - Suppliers",
+      "title": "Supplier export downloads profile fields rather than an account statement",
+      "priority": "Medium",
+      "status": "PASS",
+      "detail": "Controlled overdue bill of MUR 100 reconciles supplier statement running/closing balance and AP 1–30 day bucket delta. Native statement/AP pages, CSV and PDF checked; deleting unpaid fixture restores balance.",
+      "evidence": [
+        "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\retest-2026-11-25\\reports-4\\results.json"
+      ],
+      "claimed": true
+    },
+    {
+      "id": "P3-CUST-001",
+      "feature": "19 - Customers",
+      "title": "Customer groups and automatic pricing tiers cannot be configured",
+      "priority": "Medium",
+      "status": "PASS",
+      "detail": "API-created 10% customer group/membership is selected in native POS and automatically discounts 100 to 90. Forging only group_discount=99 on the otherwise valid native payload returns 422 pos.group_discount_mismatch with expected 10; no extra sale/points change. Owned group deleted after detaching its inactive customer.",
+      "evidence": [
+        "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\retest-2026-11-25\\customers-4\\results.json"
+      ],
+      "claimed": true
+    },
+    {
+      "id": "P3-REP-001",
+      "feature": "20 - Reports",
+      "title": "Profit report exposes gross product profit but no net-margin deep dive",
+      "priority": "Medium",
+      "status": "PASS",
+      "detail": "Expense 37.50 and native sale 100 at unit cost 3 reconcile net-margin arithmetic. Changing catalogue cost to 7 preserves recorded COGS 3; native report checked and expense restored.",
+      "evidence": [
+        "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\retest-2026-11-25\\reports-4\\results.json"
+      ],
+      "claimed": true
+    },
+    {
+      "id": "P3-REP-002",
+      "feature": "20 - Reports",
+      "title": "Aging reports provide receivables but no supplier/creditor aging analysis",
+      "priority": "Medium",
+      "status": "PASS",
+      "detail": "Controlled overdue bill of MUR 100 reconciles supplier statement running/closing balance and AP 1–30 day bucket delta. Native statement/AP pages, CSV and PDF checked; deleting unpaid fixture restores balance.",
+      "evidence": [
+        "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\retest-2026-11-25\\reports-4\\results.json"
+      ],
+      "claimed": true
+    },
+    {
+      "id": "P3-RPT-001",
+      "feature": "21 - Custom Reports",
+      "title": "Report builder only saves predefined report choices rather than custom dimensions and metrics",
+      "priority": "Medium",
+      "status": "PASS",
+      "detail": "Whitelisted report schema and native Run produce rows/totals; arithmetic and CSV verified. Invalid dimension, metric, filter and sort rejected with 422.",
+      "evidence": [
+        "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\retest-2026-11-25\\custom-reports-2\\results.json"
+      ],
+      "claimed": true
+    },
+    {
+      "id": "P3-DOC-001",
+      "feature": "22 - Document Design",
+      "title": "Document Builder has presets and form controls but no drag-and-drop design canvas",
+      "priority": "Medium",
+      "status": "PARTIAL",
+      "detail": "Native Canvas text addition/dragging, coordinate change, save/reload, default Items table and invoice/quotation literal/merge output pass. Customer-text regression remains, grouped once under new RET-CANVAS-001; the original missing Canvas capability is implemented.",
+      "evidence": [
+        "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\retest-2026-11-25\\document-design-2\\results.json",
+        "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\retest-2026-11-25\\document-design-2\\artifacts\\document-design-nov25-rete-c76da--and-invoice-quotation-PDFs-phase3-document-design\\attachments\\canvas-invoices-9205450b4b0e4bc74fc1f994ddedd996a7231029.pdf",
+        "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\retest-2026-11-25\\document-design-2\\artifacts\\document-design-nov25-rete-c76da--and-invoice-quotation-PDFs-phase3-document-design\\attachments\\canvas-quotations-9f3a8d8226129d3b870389213847e5cb2ede43ff.pdf"
+      ],
+      "relatedFindings": [
+        "RET-CANVAS-001"
+      ],
+      "claimed": true
+    },
+    {
+      "id": "P3-RBAC-001",
+      "feature": "23 - Roles",
+      "title": "Users & Roles has no custom role or granular permission matrix editor",
+      "priority": "Medium",
+      "status": "PARTIAL",
+      "detail": "Native unused custom role saves and reloads matrix. Attempted users/settings over-grants are normalized to false and remain false on fresh read. Effective server permission narrowing under an assigned restricted user is unverified.",
+      "evidence": [
+        "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\retest-2026-11-25\\roles-2\\results.json"
+      ],
+      "claimed": true
+    },
+    {
+      "id": "P3-WEB-001",
+      "feature": "26 - Integrations",
+      "title": "Webhook subscriptions omit the three events required by the specification",
+      "priority": "Medium",
+      "status": "PARTIAL",
+      "detail": "All three required event names (order.created, stock.low, invoice.paid) now appear and native New endpoint form opens. No endpoint registered; actual send/signature/retry/after-commit delivery remains unverified without a receiver.",
+      "evidence": [
+        "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\retest-2026-11-25\\integrations-1\\results.json"
+      ],
+      "claimed": true
+    },
+    {
+      "id": "P3-HW-001",
+      "feature": "27 - Hardware",
+      "title": "Adhesive barcode label generation is explicitly unavailable",
+      "priority": "Medium",
+      "status": "PASS",
+      "detail": "Native label dialog produces a two-copy Code128 PDF and Zebra ZPL through its actual buttons/downloads. Product, price, numeric barcode, two-page PDF, ZPL commands and invalid size/copy 422 checked. Physical printing/decoding skipped.",
+      "evidence": [
+        "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\retest-2026-11-25\\hardware-3\\results.json"
+      ],
+      "claimed": true
+    },
+    {
+      "id": "P3-HELP-001",
+      "feature": "30 - Help",
+      "title": "Help provides searchable FAQs but no video guides",
+      "priority": "Medium",
+      "status": "PARTIAL",
+      "detail": "Video guides tab/empty-state support is implemented, but the catalogue says No video guides yet and publishes no player/link. Developer acknowledges the guides are still to be recorded. Actual playback is therefore untested; this is a content dependency, not a confirmed player regression.",
+      "finding": {
+        "id": "P3-HELP-001",
+        "feature": "30 - Help Center",
+        "requirements": [
+          "F30-d"
+        ],
+        "title": "Video guide tab is implemented but no playable guides are published",
+        "steps": [
+          "Open Help Center and select Video guides.",
+          "Inspect the catalogue and try to open a video walkthrough."
+        ],
+        "expected": "At least one accessible playable video guide supports the video-guide requirement.",
+        "actual": "The tab displays No video guides yet and offers no video player or linked walkthrough.",
+        "comment": "Partially implemented: the tab and empty-state support exist. The developer explicitly states the videos are still to be recorded. This is an outstanding content dependency, not a regression in the new player support.",
+        "environment": "Production https://nexstock.stylotech.mu/app; Nexstock QA Company; Windows/Chromium/Playwright 1.62.1; 1920 x 1080; 26 November 2026.",
+        "priority": "Medium",
+        "lastVerified": "2026-11-25T22:31:00.711Z",
+        "stage": "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\retest-2026-11-25\\help-2",
+        "url": "https://nexstock.stylotech.mu/app/help-center",
+        "attachments": [
+          "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\retest-2026-11-25\\help-2\\artifacts\\help-nov25-retest.ui-NOV25-26259-and-actual-playable-content-phase3-help\\P3-HELP-001.png"
+        ],
+        "test": "NOV25 HELP-001 video guide support and actual playable content"
+      },
+      "evidence": [
+        "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\retest-2026-11-25\\help-2\\results.json",
+        "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\retest-2026-11-25\\help-2\\artifacts\\help-nov25-retest.ui-NOV25-26259-and-actual-playable-content-phase3-help\\P3-HELP-001.png"
+      ],
+      "claimed": true
+    }
+  ],
+  "newRows": [
+    {
+      "id": "RET-CANVAS-001",
+      "status": "FAIL",
+      "priority": "High",
+      "detail": "Canvas adds, drags, saves/reloads and prints the added literal/merge text, but its default Items table omits both saved customer-text values in Invoice 312 (INV-QZKMJB) and Quotation 42 (QUO-V9FAGW). Both markers remain present and paint with the selected fonts in all four Modern/Classic PDF controls.",
+      "finding": {
+        "id": "RET-CANVAS-001",
+        "feature": "22 - Document Design",
+        "requirements": [
+          "F22-e"
+        ],
+        "title": "Canvas PDF omits previously saved customer custom text",
+        "steps": [
+          "Open QA Invoice 312 (INV-QZKMJB) and Quotation 42 (QUO-V9FAGW), each containing QA Engraving and QA Signature customer fields with independently selected Regular/Italic fonts.",
+          "Switch Document Builder to Canvas: its default Items table remains in the layout.",
+          "Add and drag a text element, save and reload the canvas.",
+          "Download both document PDFs and compare their item descriptions with the saved customer text."
+        ],
+        "expected": "Both customer-text values remain in the item table of the Invoice and Quotation Canvas PDFs alongside the added canvas element.",
+        "actual": "Both `QAREGMWUWZOC5 Émile & Co <b>QA</b>` and `QAITALICMWUWZOC5 Personalised gift & <tag>` are absent from each Canvas PDF. The item name, quantity/total and the newly added QA25CANVAS literal/merge element still render. The same stored values remain visible with their selected fonts in the Modern/Classic control PDFs.",
+        "comment": "The default Items table is explicitly verified present before export. Modern and Classic positive controls are tested separately; no saved document content or font catalogue is changed. Suggested correction: render saved custom fields inside the Canvas Items table with the same escaping and tenant-font ownership rules used by the preset item rows. Retest both document types with two independently selected fonts and literal tags. The backend source is unavailable here, so no exact backend file or root cause is asserted.",
+        "environment": "Production https://nexstock.stylotech.mu/app; Nexstock QA Company; Windows/Chromium/Playwright 1.62.1; 1920 x 1080; 26 November 2026.",
+        "priority": "High",
+        "lastVerified": "2026-11-25T21:58:23.278Z",
+        "stage": "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\retest-2026-11-25\\document-design-2",
+        "url": "https://nexstock.stylotech.mu/app/business/document-builder",
+        "attachments": [
+          "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\retest-2026-11-25\\document-design-2\\artifacts\\document-design-nov25-rete-c76da--and-invoice-quotation-PDFs-phase3-document-design\\RET-CANVAS-001.png"
+        ],
+        "test": "NOV25 DOC-001 native canvas text drag save reload merge fields and invoice quotation PDFs"
+      },
+      "evidence": [
+        "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\retest-2026-11-25\\document-design-2\\results.json",
+        "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\retest-2026-11-25\\document-design-2\\artifacts\\document-design-nov25-rete-c76da--and-invoice-quotation-PDFs-phase3-document-design\\attachments\\canvas-invoices-9205450b4b0e4bc74fc1f994ddedd996a7231029.pdf",
+        "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\retest-2026-11-25\\document-design-2\\artifacts\\document-design-nov25-rete-c76da--and-invoice-quotation-PDFs-phase3-document-design\\attachments\\canvas-quotations-9f3a8d8226129d3b870389213847e5cb2ede43ff.pdf",
+        "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\retest-2026-11-25\\pdf-visual-review\\2c5e0d31258f-canvas-invoices-1.png",
+        "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\retest-2026-11-25\\pdf-visual-review\\753194f0168b-canvas-quotations-1.png"
+      ],
+      "claimed": false
+    }
+  ],
+  "initialFrontend": {
+    "path": "/app/assets/index-Bl_2NHW0.js",
+    "bytes": 4802454,
+    "sha256": "5e605f6c5f4fcf5aa198845d3d9359004addf86a518f0d7d591dc35a0ee4ad0f"
+  },
+  "finalFrontend": {
+    "path": "/app/assets/index-Bl_2NHW0.js",
+    "bytes": 4802454,
+    "sha256": "5e605f6c5f4fcf5aa198845d3d9359004addf86a518f0d7d591dc35a0ee4ad0f"
+  },
+  "limits": [
+    "Physical printers, scanners, cash drawer and other device output skipped at user request. Software PDF/ZPL and keyboard scan checks are separate.",
+    "No controlled email/SMS inbox or webhook receiver: actual PO delivery, attachments in inbox, webhook delivery/signatures/logs/retries and after-commit timing are unverified.",
+    "No separate activated restricted member or authorized second tenant: effective-role denial, cross-tenant isolation, non-manager disposal/variance approval, inactive assignee and concurrent-user controls are unverified.",
+    "No backend source, migration/CI results or scheduler-host access: actual nightly jobs, catch-up scheduling and production backend commit are unverified.",
+    "FX checks sample dashboard, product revenue and customer statement; every cross-invoice aggregate and foreign-currency loyalty accrual are not exhaustively certified.",
+    "This campaign exercises Chromium desktop at 1920 x 1080; mobile clients and other browsers were not rerun.",
+    "Transfer receipt/loss quantities and dispute resolution pass; monetary loss valuation is not certified. Zero unit_cost fields are recorded separately as OBS-TRF-COST-001, not a confirmed bug."
+  ]
+}

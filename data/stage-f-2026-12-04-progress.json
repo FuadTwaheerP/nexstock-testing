@@ -1,0 +1,34 @@
+{
+  "stage": "F only",
+  "date": "2026-12-04",
+  "status": "Available controls completed; actual Stage F acceptance INCOMPLETE / resource BLOCKED",
+  "archive": "blob-report/archive/stage-f-2026-12-04",
+  "runner": "node scripts/run-stage-f.mjs --authorized-stage-f",
+  "pending": [],
+  "expectedBlocked": [
+    "F05 nightly recurring",
+    "F06 scheduled reorders",
+    "F07 scheduled counts",
+    "F08 scheduled report email",
+    "F09 document email delivery",
+    "F10 reminder/notification email",
+    "F11 SMS delivery",
+    "F12 webhook delivery/signature/retries",
+    "F13 database backup/retention",
+    "F14 isolated restore/RPO/RTO"
+  ],
+  "privateRecovery": "test-results/stage-f-current.json",
+  "reviewInput": "data/stage-f-2026-12-04-review.json",
+  "laterStagesExecuted": false,
+  "counts": {
+    "functional": 14,
+    "PASS": 4,
+    "PARTIAL": 0,
+    "APPLICATION FAIL": 0,
+    "BLOCKED": 10,
+    "supportPASS": 3
+  },
+  "confirmedBugs": 0,
+  "recoveryVerified": true,
+  "reportVerified": true
+}

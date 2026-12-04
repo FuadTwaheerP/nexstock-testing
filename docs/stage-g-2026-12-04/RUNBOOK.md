@@ -1,0 +1,3 @@
+# Stage G runbook
+
+Use `node scripts/run-stage-g.mjs --list` offline. Authorized live execution: `node scripts/run-stage-g.mjs --authorized-stage-g`. Fixed config, shared live lock, one worker, no automatic mutation retries. Only the explicitly implemented two-request probes overlap. Retain private ledgers and source manifests. Recover owned unpaid invoices with persisted item IDs, credits, shifts, contacts and stock; preserve settings/template/canonical product. No server/worker kill, unbounded load, uncontrolled delivery, production restore or physical device execution. Finish G/recovery before starting H. Credentials, auth state, raw logs/traces and private recovery files stay excluded from reports.

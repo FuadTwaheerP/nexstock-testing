@@ -1,0 +1,22 @@
+{
+  "stage": "B only",
+  "status": "Complete with B08 blocker; reports and evidence verified",
+  "activeSession": null,
+  "scope": "9 smoke cases plus setup/cleanup; no Stage C-H",
+  "expectedBlocker": "B08 restricted identity unavailable",
+  "firstRunRecovery": "Passed: products 298/299 archived zero stock, invoice 331 cancelled, customer 101 inactive and zero statement; settings/template/canonical stock unchanged",
+  "next": "Wait for explicit user authorization; no Stage C-H executed",
+  "results": {
+    "smokePass": 8,
+    "smokeBlocked": 1,
+    "applicationFail": 0,
+    "supportPass": 2,
+    "localChecksPass": 79
+  },
+  "artifacts": {
+    "summary": "docs/stage-b-2026-11-29/SUMMARY.md",
+    "bugs": "docs/stage-b-2026-11-29/APPLICATION-BUGS.md",
+    "pdf": "output/stage-b-2026-11-29/NexStock-Stage-B-Smoke-Summary-2026-11-29.pdf",
+    "zip": "output/stage-b-2026-11-29/NexStock-Stage-B-Smoke-Evidence-2026-11-29.zip"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "stage": "G",
+  "date": "2026-12-04",
+  "status": "Verified complete execution; acceptance incomplete due to partial/blocked scope",
+  "counts": {
+    "functional": 10,
+    "PASS": 6,
+    "PARTIAL": 2,
+    "BLOCKED": 2,
+    "APPLICATION FAIL": 0,
+    "supportPASS": 3
+  },
+  "archive": "blob-report/archive/stage-g-2026-12-04",
+  "privateRecovery": "test-results/stage-g-current.json",
+  "reviewInput": "data/stage-g-2026-12-04-review.json",
+  "noBeyondH": true,
+  "noDeploymentCommitPush": true,
+  "confirmedApplicationBugs": 0,
+  "recoveredVerified": true,
+  "deliveryVerified": true,
+  "liveSessionsEnded": true,
+  "liveLockReleased": true,
+  "serialRuns": 2,
+  "recoveryCheckpoints": 10,
+  "archivedProducts": 8
+}

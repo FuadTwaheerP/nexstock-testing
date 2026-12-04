@@ -1,0 +1,109 @@
+{
+  "reviewComplete": true,
+  "counts": {
+    "PASS": 6,
+    "PARTIAL": 2,
+    "APPLICATION FAIL": 0,
+    "BLOCKED": 2
+  },
+  "supportChecks": 3,
+  "confirmedBugs": 0,
+  "review": {
+    "complete": true,
+    "functionalDenominator": 10,
+    "title": "Resilience and Bounded Concurrency",
+    "bugs": [],
+    "outcome": "Stage G finished before Stage H. Six functional cases PASS, two PARTIAL and two BLOCKED; three support/discovery checks PASS. No confirmed application bugs were reproduced. The offline guard error was corrected and G01/G03 reran successfully. Stage G acceptance remains INCOMPLETE for offline cold bootstrap, agreed performance and unavailable infrastructure/failure-recovery evidence.",
+    "ticketResults": [
+      {
+        "id": "G01",
+        "status": "PARTIAL",
+        "detail": "Offline queued sale survived reload/reconnect, synchronized once and stayed synced after online reload. Cold offline bootstrap not certified."
+      },
+      {
+        "id": "G02",
+        "status": "PASS",
+        "detail": "Real sale committed, acknowledgement dropped, queued retry/reload and explicit replay returned one invoice/payment/stock decrement."
+      },
+      {
+        "id": "G03",
+        "status": "PASS",
+        "detail": "Two existing replays and two first submissions of one new reference: one invoice per reference, one payment/withdrawal."
+      },
+      {
+        "id": "G04",
+        "status": "PASS",
+        "detail": "Two distinct sale references compete for one unit: one success, one 422 and final stock zero."
+      },
+      {
+        "id": "G05",
+        "status": "PASS",
+        "detail": "Two quotation conversions: one invoice identity and one withdrawal, duplicate handled safely."
+      },
+      {
+        "id": "G06",
+        "status": "PASS",
+        "detail": "Two credit-note issue requests: one returned-unit restock and credit value 200."
+      },
+      {
+        "id": "G07",
+        "status": "PASS",
+        "detail": "Inconsistent total 1 against lines/subtotal 200 rejected with 422; balance and stock unchanged."
+      },
+      {
+        "id": "G08",
+        "status": "PARTIAL",
+        "detail": "Ten paced sequential API reads succeeded. Timing baseline only; no approved SLA or load-capacity acceptance."
+      },
+      {
+        "id": "G09",
+        "status": "BLOCKED",
+        "detail": "No receiver/worker access for actual after-commit/rollback webhook delivery and recovery."
+      },
+      {
+        "id": "G10",
+        "status": "BLOCKED",
+        "detail": "No isolated fault/load target, approved workload or wider concurrent financial-policy oracle."
+      }
+    ],
+    "verified": [
+      "G01: one native MUR 10 cash sale was durably queued in IndexedDB while offline, with server stock unchanged at 3. Pending data survived a failed offline page bootstrap; reconnection synchronized it once. A sequential replay returned the same committed sale; stock was 2 and one payment of 10 existed. Online reload retained synced state.",
+      "G02: a real native POS POST reached the server and committed, then its browser acknowledgement was deliberately dropped. The app queued that reference and recovered it on reload; a fresh replay returned the same invoice. Stock changed 3 to 2 and invoice total/paid/due were 10/10/0 with one payment.",
+      "G03: paired existing-reference replays returned the original G01 invoice unchanged. Two first submissions sharing one new reference produced one additional invoice identity; sequential replay agreed. Fresh stock moved by one additional unit only, from 2 to 1, with one payment on that new invoice.",
+      "G04: with negative stock disabled, two overlapping sales with distinct references competed for one available unit. Exactly one succeeded and one returned 422; stock was zero. Concurrency was two requests only.",
+      "G05/G06: paired quotation conversions produced one invoice/withdrawal, while paired credit-note issue requests produced exactly one returned-unit restock. Each was verified with fresh product/document reads and recorded dispatch timings.",
+      "G07: a draft request with subtotal/lines 200 but total 1 returned 422. The owned customer statement balance and selected product stock were unchanged. G08 all ten sequential authenticated read responses were successful."
+    ],
+    "limits": [
+      "G01 distinguishes a durably queued offline sale surviving a reload/reconnection from cold-start offline application bootstrap. The latter has no agreed support requirement and remains an observation rather than a confirmed software bug. The interception-based QA guard disables normal HTTP caching, so this is not proof of ordinary browser cold-start-offline behavior.",
+      "Two-request probes record client dispatch overlap, result identity and fresh balances. They do not prove database lock contention, all interleavings, stress capacity or every concurrent refund/allocation/credit-limit policy.",
+      "G08 measures ten sequential API reads with mandatory client pacing included. No approved latency/SLA, workload, volume or isolated load target is available; these observations cannot pass performance/capacity acceptance.",
+      "G09 is blocked without a controlled webhook receiver/event log and worker access. After-commit delivery versus rollback suppression, retry and worker-fault recovery remain unverified.",
+      "G10 is blocked without a separate disposable failure/load target and approved workload. Production server/process termination, DB/queue outages and sustained load were not attempted.",
+      "No additional roles, second disposable tenant, physical devices or provider destinations were supplied. Physical checks remain skipped; no real bank/gateway charge or uncontrolled email/SMS/webhook dispatch was attempted."
+    ],
+    "corrections": [
+      "Initial G01 hit the QA company guard after offline reload removed the workspace header. The corrected script establishes one narrow owned-POS write scope before going offline and keeps it through reload/reconnect. G01 and the dependent G03 must rerun after teardown; the timeout is an automation error, not a software ticket.",
+      "Concurrency is explicitly bounded to two authenticated requests against owned records with zero automatic mutation retries. API requests, dispatch start/end offsets, unique business IDs and fresh stock/money reads are preserved. No broad parallel live suites run.",
+      "79 local safety/assessment checks passed. Raw auth, credentials, console logs/traces and private recovery ledgers are excluded; report pages are rendered/inspected and portable package links/hashes/secrets checked.",
+      "The focused rerun also verifies the faster owned-only cleanup path: fresh zero-stock checks and the same status-only archive PUT as the native UI, identified in the deployed frontend asset. No cleanup validation or baseline differences remain."
+    ],
+    "recovery": [
+      "Final recovery passed after both serial runs. All 10 owned document/contact journal records are checkpointed; all eight Stage G products are archived at zero stock. The owned customer is inactive with zero statement balance; unpaid owned invoices are cancelled and the issued credit is exhausted through a synthetic recorded refund. Paid cash-sale and stock/audit histories are retained.",
+      "Settings, document-template content and canonical product 4 stock equal the captured baselines. No physical-device, provider charge, real delivery, production restore, server/worker kill or sustained load was attempted. Owned sessions ended and the shared live lock is released.",
+      "The final latest-case composite spans runs 1-2. G01 and dependent G03 reran after correcting scope handling; the new-reference first-submission probe also passed. Independent closure assertions, 79 local checks and two dispatch guards passed."
+    ],
+    "evidence": [
+      "blob-report/archive/stage-g-2026-12-04/closure-verification.json",
+      "blob-report/archive/stage-g-2026-12-04/offline-verification.json",
+      "blob-report/archive/stage-g-2026-12-04/run-1/source-manifest.json",
+      "blob-report/archive/stage-g-2026-12-04/run-2/source-manifest.json",
+      "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\stage-g-2026-12-04\\run-1\\artifacts\\cleanup.teardown.ts-SUPPOR-696cc-ures-and-end-owned-sessions-stage-g-cleanup\\attachments\\final-campaign-recovery-e29ba285c8d5c8b11f6925622d26ade9664b1808.json"
+    ],
+    "pdfCorrections": [
+      "Initial G01 hit the QA company guard after offline reload removed the workspace header. The corrected script establishes one narrow owned-POS write scope before going offline and keeps it through reload/reconnect. G01 and the dependent G03 must rerun after teardown; the timeout is an automation error, not a software ticket.",
+      "Corrected G01 and dependent G03 reran successfully, including two first submissions of a new idempotency reference. Final owned-only cleanup and independent closure assertions passed.",
+      "79 local safety/assessment checks and two dispatch guards passed. Portable evidence contains redacted JSON/screenshots and hashes; raw credentials, auth, console/traces and private recovery ledgers are excluded."
+    ]
+  }
+}

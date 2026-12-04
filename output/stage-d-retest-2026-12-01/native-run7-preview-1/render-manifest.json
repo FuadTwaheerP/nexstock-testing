@@ -1,0 +1,38 @@
+[
+  {
+    "source": "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\stage-d-retest-2026-12-01\\run-7\\artifacts\\documents.ui-B01-SD-DOC-00-10c03-nce-preview-and-preset-PDFs-chromium-stage-d\\canvas-invoice.pdf",
+    "pages": [
+      "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\output\\stage-d-retest-2026-12-01\\native-run7-preview-1\\01-canvas-invoice-1.png"
+    ]
+  },
+  {
+    "source": "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\stage-d-retest-2026-12-01\\run-7\\artifacts\\documents.ui-B01-SD-DOC-00-10c03-nce-preview-and-preset-PDFs-chromium-stage-d\\canvas-quotation.pdf",
+    "pages": [
+      "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\output\\stage-d-retest-2026-12-01\\native-run7-preview-1\\02-canvas-quotation-1.png"
+    ]
+  },
+  {
+    "source": "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\stage-d-retest-2026-12-01\\run-7\\artifacts\\documents.ui-B01-SD-DOC-00-10c03-nce-preview-and-preset-PDFs-chromium-stage-d\\classic-invoice.pdf",
+    "pages": [
+      "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\output\\stage-d-retest-2026-12-01\\native-run7-preview-1\\03-classic-invoice-1.png"
+    ]
+  },
+  {
+    "source": "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\stage-d-retest-2026-12-01\\run-7\\artifacts\\documents.ui-B01-SD-DOC-00-10c03-nce-preview-and-preset-PDFs-chromium-stage-d\\classic-quotation.pdf",
+    "pages": [
+      "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\output\\stage-d-retest-2026-12-01\\native-run7-preview-1\\04-classic-quotation-1.png"
+    ]
+  },
+  {
+    "source": "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\stage-d-retest-2026-12-01\\run-7\\artifacts\\documents.ui-B01-SD-DOC-00-10c03-nce-preview-and-preset-PDFs-chromium-stage-d\\modern-invoice.pdf",
+    "pages": [
+      "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\output\\stage-d-retest-2026-12-01\\native-run7-preview-1\\05-modern-invoice-1.png"
+    ]
+  },
+  {
+    "source": "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\stage-d-retest-2026-12-01\\run-7\\artifacts\\documents.ui-B01-SD-DOC-00-10c03-nce-preview-and-preset-PDFs-chromium-stage-d\\modern-quotation.pdf",
+    "pages": [
+      "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\output\\stage-d-retest-2026-12-01\\native-run7-preview-1\\06-modern-quotation-1.png"
+    ]
+  }
+]

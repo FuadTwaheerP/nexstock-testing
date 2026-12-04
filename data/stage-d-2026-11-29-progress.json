@@ -1,0 +1,31 @@
+{
+  "stage": "D only",
+  "status": "execution, recovery and delivery complete; acceptance failed/incomplete",
+  "functionalCases": 26,
+  "counts": {
+    "PASS": 4,
+    "PARTIAL": 4,
+    "APPLICATION FAIL": 11,
+    "BLOCKED": 7
+  },
+  "supportPassed": 2,
+  "offlineChecksPassed": 79,
+  "confirmedBugs": 11,
+  "historicalCapabilityGaps": 10,
+  "newFinancialDefects": 1,
+  "reclassifiedAutomationCandidates": [
+    "SD-DASH-002",
+    "SD-STOCK-001"
+  ],
+  "recovery": {
+    "productsArchivedZeroStock": 6,
+    "customersInactiveZeroBalance": 3,
+    "invoicesAudited": 15,
+    "cancelledInvoices": 7,
+    "settledPaidInvoices": 8
+  },
+  "summaryPagesReviewed": 4,
+  "laterStagesExecuted": false,
+  "physicalChecks": "skipped per user instruction",
+  "committedOrPushed": false
+}

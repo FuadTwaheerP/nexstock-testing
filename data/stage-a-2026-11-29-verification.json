@@ -1,0 +1,18 @@
+{
+  "verified": true,
+  "date": "29 November 2026",
+  "requirements": 177,
+  "featurePhaseCounts": [
+    51,
+    65,
+    61
+  ],
+  "populatedCollectionSelections": 58,
+  "emptyCapabilities": 6,
+  "localChecksPassed": 79,
+  "automationCorrections": 1,
+  "newApplicationBugs": 0,
+  "liveTests": 0,
+  "documentLinksVerified": 19,
+  "sourceFingerprintsVerified": 11
+}

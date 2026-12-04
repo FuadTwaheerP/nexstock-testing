@@ -1,0 +1,57 @@
+{
+  "date": "29 November 2026",
+  "reviewComplete": true,
+  "counts": {
+    "PASS": 4,
+    "PARTIAL": 3,
+    "APPLICATION FAIL": 0,
+    "BLOCKED": 8
+  },
+  "functionalCases": 15,
+  "supportChecks": 2,
+  "confirmedBugs": 0,
+  "review": {
+    "date": "29 November 2026",
+    "complete": true,
+    "confirmedIds": [],
+    "resolvedIds": [],
+    "reclassifiedIds": [],
+    "offlineChecks": 79,
+    "verified": [
+      "Anonymous API requests to Products, Customers, Invoices, Roles and Company Members returned 401 while valid owner positive controls returned 200. Protected Products, Users & Roles and Settings pages returned to login.",
+      "Malformed and signature-tampered access tokens returned 401 for auth/me and Products; the real owner token remained usable.",
+      "A new owned secondary session refreshed successfully without duplicating its listing row. Targeted remote revocation removed its row; both access and refresh replay returned 401. The primary session remained active.",
+      "Native logout of another newly created own session removed its listing row and rejected access/refresh replay with 401; protected navigation returned to login.",
+      "Empty login/reset forms displayed field-level required errors and aria-invalid=true; malformed reset email was rejected. No invalid submission was dispatched. All three change-password fields were masked and empty; Cancel preserved the shared credentials.",
+      "An unassigned staff custom role persisted its Products View permission. Attempted Users/Settings over-grants were normalized to false and remained false on a fresh read.",
+      "A session-free client using the owned API key could read product 302. Anonymous/invalid keys returned 401; read-only PUT returned 403 without changing the name. Enabling write allowed the name change, verified by a fresh read. Rotation rejected the old key (401), allowed the new one (200), and revocation rejected the new key (401)."
+    ],
+    "limits": [
+      "The user confirmed no additional QA resources are available. C08-C15 are BLOCKED, not passed or confirmed software defects.",
+      "Effective built-in/custom-role access, member deactivation/revocation, branch restrictions and cross-company reads/writes/references require activated restricted identities and a second disposable company. Owner role configuration does not establish these protections.",
+      "Full password reset/change, old-credential and reset-token reuse controls, actual 30-minute PIN locking/unlock/API protection, TOTP enrollment/time-window/replay and one-use recovery-code behavior require an isolated security account and controlled reset inbox.",
+      "Backend bcrypt and server password-policy enforcement remain unverified; frontend controls alone are insufficient. No backend implementation repository/audit evidence was available for this check.",
+      "C05-C07 are partial cases: password UI only, unassigned role configuration only, and global API-key lifecycle/read-write controls only. No restricted-user or foreign-company key-administration acceptance is claimed.",
+      "Chromium desktop only. Physical checks remain skipped as instructed. No external delivery, mobile/cross-browser certification, load testing, GitHub CI or Stages D-H execution. Stage C is not fully accepted and does not establish a release stability percentage.",
+      "The acceptance index uses the latest completed execution of each exact case. Blocked checks intentionally appear as failed in raw Playwright output; their prerequisite reason is reviewed separately and is not counted as an application failure."
+    ],
+    "corrections": [
+      "C05 initially assumed native HTML email invalidity; its first correction still omitted the deployed field-level signal. Safe guest-page evidence shows \"This field is required\" with aria-invalid=true. The final assertion accepts native invalidity or visible/ARIA validation signals and separately requires zero dispatched invalid submissions. The focused rerun passed, including masked untouched change-password fields. These were automation-oracle errors, not application defects.",
+      "The first focused selection used ^C05, but Playwright matches the combined project/file/test title. It collected no tests and made no live requests. The corrected C05 selection reruns the intended check with setup and recovery.",
+      "Before live execution, the refresh-row oracle was scoped to observed old/new owned session IDs rather than the total shared session count, avoiding unrelated-session activity as a false failure. Dynamic generated credentials are redacted and excluded from delivery."
+    ],
+    "recovery": [
+      "Temporary custom role 3 and API key 7 were deleted. The temporary product name was restored, and service product 302 was archived with zero stock. No sale, payment or stock movement was created.",
+      "Newly owned secondary sessions 825 and 826 were ended. Each executed run also ended its setup and cleanup sessions; unrelated existing sessions were preserved.",
+      "Fresh full settings, member/invitation projections, stable identity/factor fields and role/key ID lists match their captured baselines. No shared password, PIN, TOTP factor, member role or invitation was changed."
+    ],
+    "evidence": [
+      "blob-report/archive/stage-c-2026-11-29/authorization-preflight.json",
+      "blob-report/archive/stage-c-2026-11-29/configuration-scope-control.json",
+      "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\stage-c-2026-11-29\\run-1\\artifacts\\cleanup.teardown.ts-SUPPOR-2e18e-ecovery-and-session-cleanup-stage-c-cleanup\\final-stage-c-recovery.json",
+      "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\stage-c-2026-11-29\\run-3\\artifacts\\cleanup.teardown.ts-SUPPOR-2e18e-ecovery-and-session-cleanup-stage-c-cleanup\\final-stage-c-recovery.json",
+      "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\stage-c-2026-11-29\\offline-checks-summary.json",
+      "C:\\Users\\amiirah\\Documents\\Projects\\nexstock-testing\\blob-report\\archive\\stage-c-2026-11-29\\pdf-review\\summary-review.json"
+    ]
+  }
+}

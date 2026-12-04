@@ -6,11 +6,14 @@ import {openAdjustments} from '../../phase1/stock-adjustments/support/adjustment
 const file='test-results/phase3-catalog-recovery.json';
 const entries=()=>existsSync(file)?JSON.parse(readFileSync(file,'utf8')):[];
 export function remember(value:any){const rows=entries(),i=rows.findIndex((r:any)=>r.id===value.id);if(i>=0)rows[i]={...rows[i],...value};else rows.push(value);writeFileSync(file,JSON.stringify(rows,null,2));}
-export async function createProduct(page:Page,info:TestInfo,label:string,price=100,options:{processing?:boolean;expiry?:boolean;service?:boolean;customFields?:string[]}={}){
+export async function createProduct(page:Page,info:TestInfo,label:string,price=100,options:{processing?:boolean;expiry?:boolean;service?:boolean;customFields?:string[];serial?:boolean;category?:string;categoryValues?:Record<string,string>;barcode?:string}={}){
  const token=Date.now().toString(36),name='QA P3 '+label+' '+token,sku='QA-P3-'+label.toUpperCase().replace(/[^A-Z0-9]/g,'').slice(0,10)+'-'+token;
  await route(page,'/products');await main(page).getByRole('button',{name:'New Product',exact:true}).click();const form=page.getByRole('dialog',{name:'Add New Product',exact:true});
  await form.getByLabel('Product Name *',{exact:true}).fill(name);await form.getByLabel('SKU *',{exact:true}).fill(sku);
- for(const [field,option]of [[/^Category/,'QA Automation'],[/^Unit of Measurement/,'Piece']]){await form.getByLabel(field as RegExp).click();await page.getByRole('option').filter({hasText:option as string}).first().click();}
+ for(const [field,option]of [[/^Category/,options.category||'QA Automation'],[/^Unit of Measurement/,'Piece']]){await form.getByLabel(field as RegExp).click();await page.getByRole('option').filter({hasText:option as string}).first().click();}
+ if(options.barcode){await form.getByRole('button',{name:'Manual',exact:true}).click();await form.getByLabel('Barcode',{exact:true}).fill(options.barcode);}
+ if(options.categoryValues)for(const [name,value]of Object.entries(options.categoryValues))await form.getByLabel(name,{exact:false}).fill(value);
+ if(options.serial)await form.getByRole('checkbox',{name:'Track serial numbers',exact:true}).check();
  if(options.expiry)await form.getByRole('checkbox',{name:'This product has an expiry date',exact:true}).check();
  if(options.processing){await form.getByRole('combobox',{name:'Product type',exact:true}).click();await page.getByRole('option',{name:/^Processing/}).click();}
  if(options.service){await form.getByRole('combobox',{name:'Product type',exact:true}).click();await page.getByRole('option',{name:/^Service/}).click();}
